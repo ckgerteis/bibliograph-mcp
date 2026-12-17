@@ -42,7 +42,8 @@ def _emit(env: dict) -> str:
     return M.emit(_rids.finish(env))
 from ... import namematch as NM
 
-__version__ = "3.3.1"
+__version__ = "3.4.0"
+M.register_server("cinii", __version__)
 
 
 def _silence_http_logging() -> None:
@@ -479,7 +480,7 @@ def _item_from_record(d: dict) -> dict:
         year = int(mm.group(1)) if mm else None
 
     doi_v = d.get("prism:doi")
-    doi = _lit(doi_v) if doi_v else None
+    doi = _lit(doi_v) if doi_v else _doi_from_identifier(d)
     at = d.get("@id") or ""
     crid = at.split("/crid/")[-1].replace(".json", "").strip("/") if "/crid/" in at else None
     url = at.replace(".json", "") if at else None
@@ -493,6 +494,22 @@ def _item_from_record(d: dict) -> dict:
         year=year, doi=doi, crid=crid, naid=naid, issn=issn, url_ja=url,
         matched_in="metadata", record_type=record_type, extra=extra,
     )
+
+
+def _doi_from_identifier(raw: dict) -> Optional[str]:
+    """The DOI CiNii carries in dc:identifier ({"@type": "cir:DOI", ...}).
+
+    CiNii's search results put the DOI there and leave prism:doi empty, so a
+    reader of prism:doi alone reported searched articles as having no DOI.
+    Ported from the public cinii-mcp 3.3.1 (27 Nov 2026), where all 90 records
+    of a live search for 在日コリアン アイデンティティ lacked one; a live test
+    against bibliograph 1.12.0 on 17 Dec 2026 found 33 of 90 records with a DOI that
+    bibliograph missed. prism:doi still wins where CiNii fills it."""
+    ids = raw.get("dc:identifier")
+    for e in ids if isinstance(ids, list) else []:
+        if isinstance(e, dict) and e.get("@type") == "cir:DOI" and e.get("@value"):
+            return str(e["@value"])
+    return None
 
 
 def _first(v):
@@ -528,7 +545,7 @@ def _item_from_cinii(raw: dict, record_type: str, per_item_type: bool = False) -
     ym = re.search(r"(\d{4})", str(date))
     year = int(ym.group(1)) if ym else None
 
-    doi = _first(raw.get("prism:doi"))
+    doi = _first(raw.get("prism:doi")) or _doi_from_identifier(raw)
     link = raw.get("@id") or (raw.get("link", {}) or {}).get("@id")
     crid = link.split("/crid/")[-1].strip("/") if (link and "/crid/" in link) else None
 
@@ -1042,7 +1059,7 @@ _CONTROL = re.compile(r"[\x00-\x1f\x7f]")
 
 class RecordLookupInput(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid", str_max_length=QUERY_MAX)
-    record_url: str = Field(..., description="Full CiNii URL or CRID", min_length=1, max_length=QUERY_MAX)
+    record_url: str = Field(..., description="CRID, NCID or full CiNii URL", min_length=1, max_length=QUERY_MAX)
 
     @field_validator("record_url")
     @classmethod
@@ -1360,37 +1377,112 @@ async def cinii_search_libraries(params: LibrarySearchInput) -> str:
     return M.emit(_rids.finish(env, _library_receipt_id))
 
 
+_NCID = re.compile(r"^[A-Z]{2}[0-9A-Z]{8}$")
+
+
+def _record_ident(raw: str) -> tuple[str, str]:
+    """('crid' | 'ncid', identifier) from a CRID, an NCID or a CiNii URL."""
+    raw = raw.strip()
+    for kind in ("crid", "ncid"):
+        mark = f"/{kind}/"
+        if mark in raw:
+            # A pasted URL may carry ?lang=en or a fragment; neither is part of the id.
+            path = urlsplit(raw).path if "://" in raw else raw.split("?", 1)[0].split("#", 1)[0]
+            ident = path.rsplit(mark, 1)[-1].strip("/")
+            return kind, (ident[:-5] if ident.endswith(".json") else ident)
+    return ("ncid" if _NCID.match(raw) else "crid"), raw
+
+
+def _challenged(resp) -> bool:
+    """CiNii's bot challenge: AWS WAF answers 202 with an empty body and an
+    x-amzn-waf-action header in place of the record (seen from 4 Dec 2026)."""
+    return bool(resp.headers.get("x-amzn-waf-action")) or (
+        resp.status_code == 202 and not (resp.content or b"").strip())
+
+
+def _ncids_of(raw: dict) -> set[str]:
+    ids = raw.get("dc:identifier")
+    return {str(e.get("@value")) for e in (ids if isinstance(ids, list) else [])
+            if isinstance(e, dict) and e.get("@type") == "cir:NCID"}
+
+
+async def _record_by_search(kind: str, ident: str) -> tuple[Optional[dict], Optional[dict]]:
+    """The search-result form of one record, found by searching its identifier.
+
+    The search API is not behind the challenge, and a query on a CRID or an
+    NCID returns the record that carries it (with, sometimes, others that
+    merely mention the number, so the match is on the identifier itself).
+    """
+    data, err = await _run("all", {"q": ident, "count": 20})
+    if err:
+        return None, err
+    for raw in data.get("items") or []:
+        if not isinstance(raw, dict):
+            continue
+        link = raw.get("@id") if isinstance(raw.get("@id"), str) else ""
+        if (kind == "crid" and link.rstrip("/").endswith(f"/crid/{ident}")) or (
+                kind == "ncid" and ident in _ncids_of(raw)):
+            return raw, None
+    return None, None
+
+
 @mcp.tool(name="cinii_get_record", annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True})
 async def cinii_get_record(params: RecordLookupInput) -> str:
-    """Fetch a single CiNii record by URL or CRID. Returns the unified envelope (operation 'get_record')."""
-    raw = params.record_url.strip()
-    if "/crid/" in raw:
-        # A pasted URL may carry ?lang=en or a fragment; neither is part of the CRID.
-        raw = urlsplit(raw).path if "://" in raw else raw.split("?", 1)[0].split("#", 1)[0]
-    crid = raw.rsplit("/crid/", 1)[-1].strip("/") if "/crid/" in raw else raw
-    # Encoded so a CRID cannot rewrite the request path (public cinii 3.2.0:
-    # "../opensearch/v2/articles?q=x#" fetched a search page as a record).
-    url = f"{BASE_URL}/crid/{quote(crid, safe='')}.json"  # JSON-LD record; the bare /crid/ page is HTML
-    record, err = None, None
-    try:
-        async with httpx.AsyncClient(timeout=TIMEOUT, follow_redirects=False) as client:
-            resp = await client.get(url, params={"appid": CINII_APPID, "format": "json"})
-        if resp.status_code >= 400:
-            err = M.diag("error", "API_ERROR", f"CiNii returned HTTP {resp.status_code} for this record.", "Check the CRID and retry.")
-        else:
-            try:
-                record = resp.json()
-            except ValueError:
-                err = M.diag("error", "API_ERROR", "CiNii did not return a JSON record for this identifier.", "Confirm the CRID identifies an indexed record.")
-    except Exception as exc:  # noqa: BLE001
-        err = _transport_diag(exc)
+    """Fetch a single CiNii record by CRID, NCID or CiNii URL. Returns the unified envelope (operation 'get_record').
+
+    When CiNii answers the record page with its browser challenge, the record
+    is returned in its search-result form instead, with a RECORD_FROM_SEARCH
+    warning: the same record, with fewer fields than the record page gives."""
+    kind, crid = _record_ident(params.record_url)
+    record, err, blocked = None, None, kind == "ncid"
+    if kind == "crid":
+        # Encoded so a CRID cannot rewrite the request path (public cinii 3.2.0:
+        # "../opensearch/v2/articles?q=x#" fetched a search page as a record).
+        url = f"{BASE_URL}/crid/{quote(crid, safe='')}.json"  # JSON-LD record; the bare /crid/ page is HTML
+        try:
+            async with httpx.AsyncClient(timeout=TIMEOUT, follow_redirects=False) as client:
+                resp = await client.get(url, params={"appid": CINII_APPID, "format": "json"})
+            if _challenged(resp):
+                blocked = True
+            elif resp.status_code >= 400:
+                err = M.diag("error", "API_ERROR", f"CiNii returned HTTP {resp.status_code} for this record.", "Check the CRID and retry.")
+            else:
+                try:
+                    record = resp.json()
+                except ValueError:
+                    err = M.diag("error", "API_ERROR", "CiNii did not return a JSON record for this identifier.", "Confirm the CRID identifies an indexed record.")
+        except Exception as exc:  # noqa: BLE001
+            err = _transport_diag(exc)
 
     # A JSON-LD record names itself in @id. Anything else ({}, null, an error
     # object) used to come back as "Single record resolved."
-    if err is None and not (isinstance(record, dict) and isinstance(record.get("@id"), str)):
+    if not blocked and err is None and not (isinstance(record, dict) and isinstance(record.get("@id"), str)):
         err, record = _not_shape("a JSON-LD record", record), None
     items = []
-    if isinstance(record, dict):
+    note = None
+    if blocked:
+        why = ("CiNii answered the record page with a browser challenge (HTTP 202), which this tool does not try to pass"
+               if kind == "crid" else "An NCID has no record page in CiNii Research")
+        raw, err = await _record_by_search(kind, crid)
+        if raw is not None:
+            try:
+                items = [_item_from_cinii(raw, "article", per_item_type=True)]
+                note = M.diag(
+                    "warning", "RECORD_FROM_SEARCH",
+                    f"{why}. This is the same record in its search-result form, found by searching its identifier.",
+                    "It has fewer fields than the record page (no abstract, fewer identifiers). "
+                    "Open the record's URL in a browser for the rest.")
+            except Exception as exc:  # noqa: BLE001
+                err = M.diag("error", "API_ERROR",
+                             f"CiNii's record had an unexpected shape ({type(exc).__name__}).",
+                             "Report the identifier; do not treat the record as absent.")
+        elif err is None:
+            err = M.diag(
+                "error", "RECORD_PAGE_BLOCKED" if kind == "crid" else "RECORD_NOT_FOUND_BY_SEARCH",
+                f"{why}, and a search on the identifier returned no record carrying it.",
+                "This does not show the record is absent: not every record answers a search on its "
+                "own identifier. Open https://cir.nii.ac.jp/crid/<CRID> in a browser, or search by title.")
+    elif isinstance(record, dict):
         try:
             items = [_item_from_record(record)]
         except Exception as exc:  # noqa: BLE001
@@ -1401,7 +1493,7 @@ async def cinii_get_record(params: RecordLookupInput) -> str:
         err = M.diag("error", "API_ERROR", "CiNii returned a body that is not a JSON object.",
                      "Confirm the CRID identifies an indexed record.")
     total = 1 if items else 0
-    ds = [err] if err else [M.diag("info", "OK", "Single record resolved.", None)]
+    ds = [err] if err else [note or M.diag("info", "OK", "Single record resolved.", None)]
     env = M.build_envelope(
         server="cinii", operation="get_record", input_terms=params.record_url, normalized=crid,
         params={"record_url": params.record_url}, matching_mode=MATCHING_MODE, total=total, start=1,

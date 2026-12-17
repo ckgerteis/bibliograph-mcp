@@ -225,7 +225,7 @@ All eight return one typed JSON response envelope — see [Response format](#res
 
 ## Response format
 
-Every tool returns one JSON response envelope, built by `mediation.py` and defined in [`response-schema.json`](response-schema.json). Schema version 2.3.0. The same module and schema are vendored byte-identically across the server family, so an envelope from one server can be read by a consumer written for another.
+Every tool returns one JSON response envelope, built by `mediation.py` and defined in [`response-schema.json`](response-schema.json). Schema version 2.4.0. The same module and schema are vendored byte-identically across the server family, so an envelope from one server can be read by a consumer written for another.
 
 The envelope reports how the search was made, not only what it found:
 

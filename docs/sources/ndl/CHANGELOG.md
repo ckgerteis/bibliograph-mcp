@@ -7,6 +7,15 @@ the text and, where a version DOI exists, cited by it.
 Releases earlier than those below are on the repository's releases page; this
 file begins where the record is precise enough to be worth writing down.
 
+## 1.5.3 — 2026-12-08
+
+Released in bibliograph 1.7.3. From the receipt ledgers of 5 to 7 December, where about one NDL call in four failed.
+
+- **The read timeout is 60 s, not 30 s, and one read timeout is retried once.** Measured on 7 December: some queries NDL had not answered recently took 33 to 36 seconds, and the same query repeated was immediate. Under 30 s those answers were lost as `TRANSPORT_ERROR`. A second silence is still reported, not pressed. A failure to connect is given 15 s and is not retried.
+- **A second 429 buys a second, longer backoff (25 s after the first 10 s).** NDL answered 429 to about a quarter of requests at six seconds' spacing, with no `Retry-After`. One backoff was often not enough. After the second the server stops and reports `RATE_LIMITED` as before.
+- **Never more than three sends for one request**, whatever the mixture of timeouts and 429s. Requests stay serial and at least one second apart; nothing here raises the rate.
+- A call that fails this way can now take up to about two and a half minutes before it says so.
+
 ## 1.5.2 — 2026-10-30
 
 Ports the public ndl-mcp 1.2.3 stress-test repairs (12 Oct 2026), adapted to bibliograph's declared set and identifiers in `extra`.

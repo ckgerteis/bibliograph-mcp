@@ -61,9 +61,107 @@ server.
     cite Ylonen, "Wiktextract: Wiktionary as Machine-Readable Structured
     Data", LREC 2022.
 
+  - Diet minutes (kokkai) - National Diet Library: 国会会議録検索システム
+    (kokkai.ndl.go.jp) and 帝国議会会議録検索システム
+    (teikokugikai-i.ndl.go.jp). The database and NDL staff speeches are
+    NDL's copyright; every other speech is its speaker's, usable without
+    permission only within the Copyright Act's exceptions (NDL API
+    specification, section 4). Read live; nothing is redistributed.
+
+  - IRDB (irdb) - National Institute of Informatics (NII): 学術機関リポジトリ
+    データベース (irdb.nii.ac.jp). Metadata is harvested by NII from Japan's
+    institutional repositories; each record's full text, where there is one,
+    is held and licensed by its own repository. Read live; nothing is
+    redistributed.
+
+  - Reference Kyōdō Database (crd) - National Diet Library: レファレンス
+    協同データベース (crd.ndl.go.jp), through its API 2.0. Use is permitted
+    only where no economic return is received. Each record's copyright
+    belongs to the library that contributed it, named with the record.
+    Read live; nothing is redistributed.
+
+Adapted work
+
+  - src/bibliograph/sources/kokkai draws its endpoint and field knowledge from
+    jp-lit-mcp 0.19.2, src/sources/kokkai (https://github.com/itarunnn/jp-lit-mcp),
+    used under the MIT licence:
+
+      Copyright (c) 2026 itarun
+
+      Permission is hereby granted, free of charge, to any person obtaining a
+      copy of this software and associated documentation files (the
+      "Software"), to deal in the Software without restriction, including
+      without limitation the rights to use, copy, modify, merge, publish,
+      distribute, sublicense, and/or sell copies of the Software, and to
+      permit persons to whom the Software is furnished to do so, subject to
+      the following conditions:
+
+      The above copyright notice and this permission notice shall be included
+      in all copies or substantial portions of the Software.
+
+      THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+      OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+      MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+      IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+      CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+      TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+      SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+  - src/bibliograph/sources/irdb draws its endpoint and field knowledge from
+    jp-lit-mcp 0.19.2, src/sources/irdb (https://github.com/itarunnn/jp-lit-mcp),
+    used under the MIT licence:
+
+      Copyright (c) 2026 itarun
+
+      Permission is hereby granted, free of charge, to any person obtaining a
+      copy of this software and associated documentation files (the
+      "Software"), to deal in the Software without restriction, including
+      without limitation the rights to use, copy, modify, merge, publish,
+      distribute, sublicense, and/or sell copies of the Software, and to
+      permit persons to whom the Software is furnished to do so, subject to
+      the following conditions:
+
+      The above copyright notice and this permission notice shall be included
+      in all copies or substantial portions of the Software.
+
+      THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+      OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+      MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+      IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+      CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+      TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+      SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+  - src/bibliograph/sources/crd draws its endpoint and field knowledge from
+    jp-lit-mcp 0.19.2, src/sources/crd (https://github.com/itarunnn/jp-lit-mcp),
+    used under the MIT licence:
+
+      Copyright (c) 2026 itarun
+
+      Permission is hereby granted, free of charge, to any person obtaining a
+      copy of this software and associated documentation files (the
+      "Software"), to deal in the Software without restriction, including
+      without limitation the rights to use, copy, modify, merge, publish,
+      distribute, sublicense, and/or sell copies of the Software, and to
+      permit persons to whom the Software is furnished to do so, subject to
+      the following conditions:
+
+      The above copyright notice and this permission notice shall be included
+      in all copies or substantial portions of the Software.
+
+      THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+      OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+      MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+      IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+      CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+      TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+      SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
 bibliograph ships no dictionary or lexical data. Running the names source
 requires building a local index with `bibliograph-build-names`
 (src/bibliograph/sources/names/build_index.py), which downloads and reshapes the
 EDRDG and, optionally, Wiktionary sources listed above. The SQLite index it
 produces on your machine carries the same attribution and licence terms as
 its sources and is not distributed in, or by, this repository.
+

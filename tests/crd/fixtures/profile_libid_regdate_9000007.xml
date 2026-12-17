@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<hit_num>1</hit_num>
+	<results_get_position>1</results_get_position>
+	<results_num>200</results_num>
+	<results_cd>0</results_cd>
+<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>川崎市公文書館</lib-name>
+			<abbr>川崎市公文書館</abbr>
+			<pro-key>カワサキシコウブンショカン</pro-key>
+			<zip-code>211-0051</zip-code>
+			<add-pref>神奈川県</add-pref>
+			<add-city>川崎市中原区</add-city>
+			<add-street>宮内４丁目１番１号</add-street>
+			<tel1>044-733-3933</tel1>
+			<fax>044-733-2400</fax>
+			<lib-url>http://</lib-url>
+			<isil>JP-3000042</isil>
+			<system>
+				<reg-date>20261014101338</reg-date>
+				<lst-date>20261021190152</lst-date>
+				<lib-id>9000007</lib-id>
+				<lib-name>川崎市公文書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=9000007</url>
+		</profile>
+	</result>
+</result_set>

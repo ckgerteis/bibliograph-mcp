@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:lang="ja">
+  <title>IRDB OpenSearch | 引揚 引揚</title>
+  <id>https://irdb.nii.ac.jp/opensearch/search?q=%E5%BC%95%E6%8F%9A&amp;count=20&amp;start=7&amp;format=atom</id>
+  <updated>2026-12-13T15:55:57Z</updated>
+  <opensearch:totalResults>297</opensearch:totalResults>
+  <opensearch:startIndex>7</opensearch:startIndex>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <link href="https://irdb.nii.ac.jp/opensearch/search?q=%E5%BC%95%E6%8F%9A&amp;amp;count=20&amp;amp;start=7&amp;amp;format=atom"/>
+  <entry>
+    <title>引揚者状況. 方面別引揚者数 (昭和20-27年) : 日本統計年鑑 5 (昭和28年) 表21A</title>
+    <link href="https://irdb.nii.ac.jp/06924/0007467548"/>
+    <id>https://irdb.nii.ac.jp/06924/0007467548</id>
+    <author>
+      <name>引揚援護庁援護局引揚課</name>
+    </author>
+    <author>
+      <name>Japan. Repatriation Relief Agency. Relief Bureau. Repatriation Section</name>
+    </author>
+    <contributor>一橋大学経済研究所</contributor>
+    <contributor>Institute of Economic Research, Hitotsubashi University</contributor>
+    <subject>人口移動</subject>
+    <subject>統計</subject>
+    <subject>経済</subject>
+    <subject>Statistics</subject>
+    <subject>Economics</subject>
+    <subject>Migration</subject>
+    <subject>人口移動</subject>
+    <subject>Migration</subject>
+    <language>jpn</language>
+    <publisher>総理府統計局</publisher>
+    <publisher>Japan. Prime Minister's Office. Statistics Bureau</publisher>
+    <URI>https://d-repo.ier.hit-u.ac.jp/records/2037487</URI>
+    <prism:publicationName lang="ja">日本統計年鑑</prism:publicationName>
+    <prism:volume>5</prism:volume>
+    <prism:startingPage>50</prism:startingPage>
+    <prism:endingPage>51</prism:endingPage>
+    <prism:publicationDate>1954-05-20</prism:publicationDate>
+    <content type="text">公的統計: 集計データ、統計表</content>
+    <irname>一橋大学</irname>
+    <updated>2026-08-09</updated>
+  </entry>
+  <entry>
+    <title>引揚者状況. 府県別引揚申告者数及び職業別, 産業別14才以上就業中の引揚申告者数 (昭和25年) : 日本統計年鑑 5 (昭和28年) 表21B</title>
+    <link href="https://irdb.nii.ac.jp/06924/0007467549"/>
+    <id>https://irdb.nii.ac.jp/06924/0007467549</id>
+    <author>
+      <name>総理府統計局</name>
+    </author>
+    <author>
+      <name>Japan. Prime Minister's Office. Statistics Bureau</name>
+    </author>
+    <contributor>一橋大学経済研究所</contributor>
+    <contributor>Institute of Economic Research, Hitotsubashi University</contributor>
+    <subject>人口移動</subject>
+    <subject>統計</subject>
+    <subject>経済</subject>
+    <subject>Statistics</subject>
+    <subject>Economics</subject>
+    <subject>Migration</subject>
+    <subject>人口移動</subject>
+    <subject>Migration</subject>
+    <language>jpn</language>
+    <publisher>総理府統計局</publisher>
+    <publisher>Japan. Prime Minister's Office. Statistics Bureau</publisher>
+    <URI>https://d-repo.ier.hit-u.ac.jp/records/2037488</URI>
+    <prism:publicationName lang="ja">日本統計年鑑</prism:publicationName>
+    <prism:volume>5</prism:volume>
+    <prism:startingPage>50</prism:startingPage>
+    <prism:endingPage>51</prism:endingPage>
+    <prism:publicationDate>1954-05-20</prism:publicationDate>
+    <content type="text">公的統計: 集計データ、統計表</content>
+    <irname>一橋大学</irname>
+    <updated>2026-08-09</updated>
+  </entry>
+  <entry>
+    <title>陸海軍及一般居留民方面別引揚数 (昭和22年6月-23年3月) : 日本統計年鑑 1 (昭和24年) 表58</title>
+    <link href="https://irdb.nii.ac.jp/06924/0007393092"/>
+    <id>https://irdb.nii.ac.jp/06924/0007393092</id>
+    <author>
+      <name>外務省</name>
+    </author>
+    <author>
+      <name>Japan. Ministry of Foreign Affairs</name>
+    </author>
+    <contributor>一橋大学経済研究所</contributor>
+    <contributor>Institute of Economic Research, Hitotsubashi University</contributor>
+    <subject>人口移動</subject>
+    <subject>統計</subject>
+    <subject>経済</subject>
+    <subject>Statistics</subject>
+    <subject>Economics</subject>
+    <subject>Migration</subject>
+    <subject>人口移動</subject>
+    <subject>Migration</subject>
+    <language>jpn</language>
+    <publisher>総理府統計局</publisher>
+    <publisher>Japan. Prime Minister's Office. Statistics Bureau</publisher>
+    <URI>https://d-repo.ier.hit-u.ac.jp/records/2035881</URI>
+    <prism:publicationName lang="ja">日本統計年鑑</prism:publicationName>
+    <prism:volume>1</prism:volume>
+    <prism:startingPage>124</prism:startingPage>
+    <prism:endingPage>125</prism:endingPage>
+    <prism:publicationDate>1949-10-05</prism:publicationDate>
+    <content type="text">公的統計: 集計データ、統計表</content>
+    <irname>一橋大学</irname>
+    <updated>2026-07-19</updated>
+  </entry>
+  <entry>
+    <title>方面別引揚者数 (昭和21年6月-23年3月) : 日本統計年鑑 1 (昭和24年) 表59</title>
+    <link href="https://irdb.nii.ac.jp/06924/0007393093"/>
+    <id>https://irdb.nii.ac.jp/06924/0007393093</id>
+    <author>
+      <name>外務省</name>
+    </author>
+    <author>
+      <name>Japan. Ministry of Foreign Affairs</name>
+    </author>
+    <contributor>一橋大学経済研究所</contributor>
+    <contributor>Institute of Economic Research, Hitotsubashi University</contributor>
+    <subject>人口移動</subject>
+    <subject>統計</subject>
+    <subject>経済</subject>
+    <subject>Statistics</subject>
+    <subject>Economics</subject>
+    <subject>Migration</subject>
+    <subject>人口移動</subject>
+    <subject>Migration</subject>
+    <language>jpn</language>
+    <publisher>総理府統計局</publisher>
+    <publisher>Japan. Prime Minister's Office. Statistics Bureau</publisher>
+    <URI>https://d-repo.ier.hit-u.ac.jp/records/2035882</URI>
+    <prism:publicationName lang="ja">日本統計年鑑</prism:publicationName>
+    <prism:volume>1</prism:volume>
+    <prism:startingPage>126</prism:startingPage>
+    <prism:endingPage>128</prism:endingPage>
+    <prism:publicationDate>1949-10-05</prism:publicationDate>
+    <content type="text">公的統計: 集計データ、統計表</content>
+    <irname>一橋大学</irname>
+    <updated>2026-07-19</updated>
+  </entry>
+  <entry>
+    <title>日本社会における「引揚者」に関する認識の考察 : 行政側と当事者側の相互交渉を手がかりに</title>
+    <link href="https://irdb.nii.ac.jp/01484/0007372004"/>
+    <id>https://irdb.nii.ac.jp/01484/0007372004</id>
+    <author>
+      <name>劉, 罡</name>
+    </author>
+    <language>jpn</language>
+    <publisher>愛知工業大学</publisher>
+    <URI>http://hdl.handle.net/11133/4588</URI>
+    <prism:issn>1883-3217</prism:issn>
+    <prism:publicationName>愛知工業大学研究報告 = Bulletin of Aichi Institute of Technology</prism:publicationName>
+    <prism:volume>61</prism:volume>
+    <prism:startingPage>1</prism:startingPage>
+    <prism:endingPage>8</prism:endingPage>
+    <prism:publicationDate>2026-03-31</prism:publicationDate>
+    <content type="text">This paper examines how “repatriates” (hikiagesha) were perceived and treated in the early postwar years through an analysis of government policies and the responses of the repatriates themselves. Focusing on the implementation of repatriation policies as part of Japan’s postwar reconstruction, it clarifies how the state sought to reintegrate large numbers of returnees from former colonies into society while categorizing them administratively as “recipients of relief.” At the same time, many repatriates rejected this passive label and emphasized their contributions to the empire, demanding public recognition as competent and deserving citizens. By juxtaposing the administrative recognition of repatriates with the self-understandings of the returnees, this study reveals the dynamics between state and individual in early postwar Japan and highlights the tensions surrounding notions of welfare, merit, and responsibility. It also points to the risk that emphasizing victimhood or contribution may obscure the negative legacy of Japan’s colonial rule．</content>
+    <irname>愛知工業大学</irname>
+    <updated>2026-04-28</updated>
+  </entry>
+  <entry>
+    <title>戦後復興体験の語りによる高齢者教育の意義に関する研究 -南種子町長谷地区開拓事業における南方引揚者の生涯学習実践を通して-</title>
+    <link href="https://irdb.nii.ac.jp/00835/0007367385"/>
+    <id>https://irdb.nii.ac.jp/00835/0007367385</id>
+    <author>
+      <name>久保田, 治助</name>
+    </author>
+    <author>
+      <name>Kubota, Harusuke</name>
+    </author>
+    <language>jpn</language>
+    <publisher>早稲田大学大学院文学研究科</publisher>
+    <URI>https://waseda.repo.nii.ac.jp/records/2007853</URI>
+    <prism:issn>2432-7344</prism:issn>
+    <prism:publicationName lang="ja">早稲田大学大学院文学研究科紀要</prism:publicationName>
+    <prism:volume>71</prism:volume>
+    <prism:startingPage>201</prism:startingPage>
+    <prism:endingPage>212</prism:endingPage>
+    <prism:publicationDate>2026-03-15</prism:publicationDate>
+    <irname>早稲田大学</irname>
+    <updated>2026-07-20</updated>
+  </entry>
+  <entry>
+    <title>引揚港調査記 : 広島・大竹港</title>
+    <link href="https://irdb.nii.ac.jp/01276/0007320066"/>
+    <id>https://irdb.nii.ac.jp/01276/0007320066</id>
+    <author>
+      <name>西井, 麻里奈</name>
+    </author>
+    <language>jpn</language>
+    <publisher>「満洲の記憶」研究会</publisher>
+    <URI>https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=KO32003001-20251200-0084</URI>
+    <prism:issn>2189-390X</prism:issn>
+    <prism:publicationName>満洲の記憶</prism:publicationName>
+    <prism:volume>11</prism:volume>
+    <prism:startingPage>84</prism:startingPage>
+    <prism:endingPage>108</prism:endingPage>
+    <prism:publicationDate>2025-12</prism:publicationDate>
+    <content type="text">はじめに
+1. フィールドワーク報告
+2. 東栄地区港湾緑地の整備と、探知講堂の保存
+3. 「ストーンアート事業」の背景
+4. 大竹の歴史を描く
+おわりに</content>
+    <irname>慶應義塾大学</irname>
+    <updated>2026-09-04</updated>
+  </entry>
+  <entry>
+    <title>2025年度大会参加記② : 戦後の引揚港を媒介項とする戦争記憶・記念化の問い直し</title>
+    <link href="https://irdb.nii.ac.jp/01276/0007320068"/>
+    <id>https://irdb.nii.ac.jp/01276/0007320068</id>
+    <author>
+      <name>劉, 罡</name>
+    </author>
+    <language>jpn</language>
+    <publisher>「満洲の記憶」研究会</publisher>
+    <URI>https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=KO32003001-20251200-0111</URI>
+    <prism:issn>2189-390X</prism:issn>
+    <prism:publicationName>満洲の記憶</prism:publicationName>
+    <prism:volume>11</prism:volume>
+    <prism:startingPage>111</prism:startingPage>
+    <prism:endingPage>113</prism:endingPage>
+    <prism:publicationDate>2025-12</prism:publicationDate>
+    <irname>慶應義塾大学</irname>
+    <updated>2026-09-04</updated>
+  </entry>
+  <entry>
+    <title>戦後日本における引揚者人口の地域分布 : 統計資料にみる都道府県別の定着傾向の分析</title>
+    <link href="https://irdb.nii.ac.jp/01040/0006928939"/>
+    <id>https://irdb.nii.ac.jp/01040/0006928939</id>
+    <author>
+      <name>西崎, 純代</name>
+    </author>
+    <author>
+      <name>Nishizaki, Sumiyo</name>
+    </author>
+    <subject>引揚</subject>
+    <subject>人口移動</subject>
+    <subject>統計分析</subject>
+    <language>jpn</language>
+    <publisher>立教大学経済学研究会</publisher>
+    <URI>https://rikkyo.repo.nii.ac.jp/records/2001923</URI>
+    <prism:issn>0035-5356</prism:issn>
+    <prism:publicationName lang="ja">立教經濟學研究</prism:publicationName>
+    <prism:volume>79</prism:volume>
+    <prism:number>1</prism:number>
+    <prism:startingPage>33</prism:startingPage>
+    <prism:endingPage>61</prism:endingPage>
+    <prism:publicationDate>2025-07-25</prism:publicationDate>
+    <content type="text">論文</content>
+    <irname>立教大学</irname>
+    <updated>2026-06-01</updated>
+  </entry>
+  <entry>
+    <title>戦時非常体制下における沖縄出身南洋移民女性の戦時引揚：性別役割分業の変容についての再考</title>
+    <link href="https://irdb.nii.ac.jp/01075/0006788143"/>
+    <id>https://irdb.nii.ac.jp/01075/0006788143</id>
+    <author>
+      <name>川島　淳</name>
+    </author>
+    <language>jpn</language>
+    <publisher>沖縄国際大学南島文化研究所</publisher>
+    <URI>https://okiu1972.repo.nii.ac.jp/records/2000213</URI>
+    <prism:issn>03886484</prism:issn>
+    <prism:publicationName lang="ja">南島文化</prism:publicationName>
+    <prism:number>47</prism:number>
+    <prism:startingPage>35</prism:startingPage>
+    <prism:endingPage>60</prism:endingPage>
+    <prism:publicationDate>2025-03-31</prism:publicationDate>
+    <irname>沖縄国際大学</irname>
+    <updated>2026-06-01</updated>
+  </entry>
+  <entry>
+    <title>地域における継承的アーカイブを活用した「次世代の平和教育」の構築⑶　－京都府舞鶴市を事例として－</title>
+    <link href="https://irdb.nii.ac.jp/01474/0006843050"/>
+    <id>https://irdb.nii.ac.jp/01474/0006843050</id>
+    <author>
+      <name>外池, 智</name>
+    </author>
+    <author>
+      <name>TONOIKE, Satoshi</name>
+    </author>
+    <subject>京都府舞鶴市</subject>
+    <subject>戦争遺跡</subject>
+    <subject>平和博物館</subject>
+    <subject>舞鶴引揚記念館</subject>
+    <language>jpn</language>
+    <publisher>秋田大学教育文化学部附属教職高度化センター</publisher>
+    <URI>https://air.repo.nii.ac.jp/records/2001567</URI>
+    <prism:issn>2432-8871</prism:issn>
+    <prism:publicationName lang="ja">秋田大学教育文化学部教育実践研究紀要</prism:publicationName>
+    <prism:volume>47</prism:volume>
+    <prism:startingPage>1</prism:startingPage>
+    <prism:endingPage>15</prism:endingPage>
+    <prism:publicationDate>2025-03-31</prism:publicationDate>
+    <irname>秋田大学</irname>
+    <updated>2026-06-05</updated>
+  </entry>
+  <entry>
+    <title>吉田知子の文学における〈糞〉と〈幽霊〉 : 「終りのない夜」「引揚者収容所」「恩珠」を中心に</title>
+    <link href="https://irdb.nii.ac.jp/00926/0006761013"/>
+    <id>https://irdb.nii.ac.jp/00926/0006761013</id>
+    <author>
+      <name>長嶋, 皓太</name>
+    </author>
+    <language>jpn</language>
+    <publisher>言語態研究会</publisher>
+    <URI>https://repository.dl.itc.u-tokyo.ac.jp/records/2013510</URI>
+    <prism:issn>13487418</prism:issn>
+    <prism:publicationName lang="ja">言語態</prism:publicationName>
+    <prism:volume>19</prism:volume>
+    <prism:startingPage>47</prism:startingPage>
+    <prism:endingPage>67</prism:endingPage>
+    <prism:publicationDate>2025-03-31</prism:publicationDate>
+    <irname>東京大学</irname>
+    <updated>2026-07-23</updated>
+  </entry>
+  <entry>
+    <title>龍井からの引揚経験者の記憶  ―戦後70年目に書かれた回想記録より―</title>
+    <link href="https://irdb.nii.ac.jp/01487/0006855141"/>
+    <id>https://irdb.nii.ac.jp/01487/0006855141</id>
+    <author>
+      <name>大野, 絢也</name>
+    </author>
+    <author>
+      <name>オオノ, ジュンヤ</name>
+    </author>
+    <author>
+      <name>OHNO, Junya</name>
+    </author>
+    <language>jpn</language>
+    <language>eng</language>
+    <publisher>静岡県立大学国際関係学部</publisher>
+    <URI>https://u-shizuoka-ken.repo.nii.ac.jp/records/2000315</URI>
+    <prism:issn>13481231</prism:issn>
+    <prism:publicationName lang="ja">国際関係・比較文化研究</prism:publicationName>
+    <prism:volume>23</prism:volume>
+    <prism:number>2</prism:number>
+    <prism:startingPage>163</prism:startingPage>
+    <prism:endingPage>178</prism:endingPage>
+    <prism:publicationDate>2025-03-28</prism:publicationDate>
+    <content type="text">application/pdf</content>
+    <irname>静岡県立大学</irname>
+    <updated>2026-06-04</updated>
+  </entry>
+  <entry>
+    <title>｢米海軍第21工兵大隊 The blackjack の翻訳—沖縄最大の引揚港となった久場崎港の歴史(中)｣</title>
+    <link href="https://irdb.nii.ac.jp/00846/0006715574"/>
+    <id>https://irdb.nii.ac.jp/00846/0006715574</id>
+    <author>
+      <name>中村, 春菜</name>
+    </author>
+    <language>jpn</language>
+    <publisher>琉球大学人文社会学部琉球アジア文化学科</publisher>
+    <URI>https://u-ryukyu.repo.nii.ac.jp/records/2021222</URI>
+    <prism:issn>2188-8043</prism:issn>
+    <prism:publicationName lang="ja">琉球アジア文化論集 : 琉球大学人文社会学部紀要</prism:publicationName>
+    <prism:number>11</prism:number>
+    <prism:startingPage>31</prism:startingPage>
+    <prism:endingPage>45</prism:endingPage>
+    <prism:publicationDate>2025-03-21</prism:publicationDate>
+    <irname>琉球大学</irname>
+    <updated>2026-05-29</updated>
+  </entry>
+  <entry>
+    <title>北京の居間で迎えた「8・15」 :</title>
+    <link href="https://irdb.nii.ac.jp/01456/0006697937"/>
+    <id>https://irdb.nii.ac.jp/01456/0006697937</id>
+    <author>
+      <name>楊, 韜</name>
+    </author>
+    <language>jpn</language>
+    <publisher>佛教大学</publisher>
+    <URI>https://bukkyo.alma.exlibrisgroup.com/discovery/fulldisplay?context=L&amp;vid=81BU_INST:Services&amp;docid=alma991007273361806201</URI>
+    <prism:issn>24364770</prism:issn>
+    <prism:publicationName lang="ja">文学部論集</prism:publicationName>
+    <prism:volume>109</prism:volume>
+    <prism:startingPage>19</prism:startingPage>
+    <prism:endingPage>39</prism:endingPage>
+    <prism:publicationDate>2025-03-01</prism:publicationDate>
+    <content type="text">本稿では、戦後直後に真船豊が創作し、千田是也の演出によって舞台化された『中橋公館』を対象とし、その内容および舞台化の意図を分析し、敗戦記憶とその再現の実態ならびにその演劇的継承や共鳴をめぐる背景を考察した。『中橋公館』の原作から舞台化へのプロセスを「連動」の視点で喩えるなら、真船から千田への「敗戦記憶再構築リレー」と称することができる。また、真船豊の個人的体験に基づいて創出された敗戦記憶は、千田是也の舞台化によって集団的記憶として再現・共鳴されていた。一方、『中橋公館』は「引揚文学」系「実験的劇作」としても貴重な存在である。</content>
+    <irname>佛教大学</irname>
+    <updated>2025-04-07</updated>
+  </entry>
+  <entry>
+    <title>中国帰国者の高齢化と支援の考察 : 越境の経験と老いのライフストーリーから</title>
+    <link href="https://irdb.nii.ac.jp/01408/0006766433"/>
+    <id>https://irdb.nii.ac.jp/01408/0006766433</id>
+    <author>
+      <name>牧田, 幸文</name>
+    </author>
+    <author>
+      <name>マキタ, ユキフミ</name>
+    </author>
+    <author>
+      <name>MAKITA, Yukifumi</name>
+    </author>
+    <subject>中国残留邦人</subject>
+    <subject>中国帰国者</subject>
+    <subject>老い</subject>
+    <subject>越境の経験</subject>
+    <subject>ライフストーリー</subject>
+    <subject>Japanese citizens who left behind in China</subject>
+    <subject>Japanese returnees from China</subject>
+    <subject>ging</subject>
+    <subject>transnational experience</subject>
+    <subject>life story</subject>
+    <language>jpn</language>
+    <publisher>福山市立大学都市経営学部</publisher>
+    <URI>https://fcu.repo.nii.ac.jp/records/2000130</URI>
+    <prism:issn>2186-862X</prism:issn>
+    <prism:publicationName lang="ja">都市経営 : 福山市立大学都市経営学部紀要</prism:publicationName>
+    <prism:volume>17</prism:volume>
+    <prism:startingPage>95</prism:startingPage>
+    <prism:endingPage>106</prism:endingPage>
+    <prism:publicationDate>2025-02-28</prism:publicationDate>
+    <content type="text">application/pdf</content>
+    <irname>福山市立大学</irname>
+    <updated>2026-06-05</updated>
+  </entry>
+  <entry>
+    <title>&lt;論説&gt;「嘘」と公文書 --在外財産補償問題を事例として-- (特集 : 嘘)</title>
+    <link href="https://irdb.nii.ac.jp/01221/0006836749"/>
+    <id>https://irdb.nii.ac.jp/01221/0006836749</id>
+    <author>
+      <name>浜井, 和史</name>
+    </author>
+    <author>
+      <name>HAMAI, Kazufumi</name>
+    </author>
+    <subject>compensation for Japanese property overseas</subject>
+    <subject>secret agreement</subject>
+    <subject>public records management</subject>
+    <subject>secrecy of the bureaucracy</subject>
+    <subject>bureaucratic secrecy</subject>
+    <subject>在外財産補償</subject>
+    <subject>密約</subject>
+    <subject>公文書管理</subject>
+    <subject>官僚制の秘密主義</subject>
+    <subject>200</subject>
+    <language>jpn</language>
+    <publisher>史学研究会 (京都大学大学院文学研究科内)</publisher>
+    <publisher>THE SHIGAKU KENKYUKAI (The Society of Historical Research), Kyoto University</publisher>
+    <URI>http://hdl.handle.net/2433/294447</URI>
+    <prism:issn>0386-9369</prism:issn>
+    <prism:publicationName lang="ja">史林</prism:publicationName>
+    <prism:volume>108</prism:volume>
+    <prism:number>1</prism:number>
+    <prism:startingPage>168</prism:startingPage>
+    <prism:endingPage>201</prism:endingPage>
+    <prism:publicationDate>2025-01-31</prism:publicationDate>
+    <content type="text">「密約」問題を典型例として、しばしば日本政府の「嘘」が暴かれる状況が生じており、「嘘」をめぐる問題は、公文書の隠蔽や改竄といった官僚制の秘密主義と公文書管理の問題として捉えることができる。本稿は、在外財産補償問題の政策決定過程について公文書を中心に検証することで、この問題への日本政府の対応とその裏に潜む「嘘」について明らかにする。この問題に対して日本政府は一貫して法的補償義務はないとの立場をとり、政策的措置として引揚者への給付金や特別交付金の支給を行った。その過程において、実際には法的義務の可能性をはらんだ問題が生じていたが、政府はそれを公表しないことで乗り切る方針をとった。本稿の事例は、政府による多くの「嘘」が見過ごされている可能性を示唆するものであるが、他方で、そうした事例が公文書によって歴史的に検証されたことは、適切な公文書管理の重要性が示されたことを意味しているともいえよう。史林 一〇八巻一号 二〇二五年一月</content>
+    <irname>京都大学</irname>
+    <updated>2026-02-18</updated>
+  </entry>
+  <entry>
+    <title>子どもたちの戦争 : 文学作品に描かれる戦後南サハリンの共住生活</title>
+    <link href="https://irdb.nii.ac.jp/01364/0006595801"/>
+    <id>https://irdb.nii.ac.jp/01364/0006595801</id>
+    <author>
+      <name>大谷, 梨乃</name>
+    </author>
+    <author>
+      <name>Otani, Rino</name>
+    </author>
+    <subject>900</subject>
+    <language>jpn</language>
+    <publisher>北海道大学大学院文学院</publisher>
+    <publisher>Graduate School of Humanities and Human Sciences, Hokkaido University</publisher>
+    <URI>https://hdl.handle.net/2115/94028</URI>
+    <prism:issn>2435-2799</prism:issn>
+    <prism:publicationName lang="ja">研究論集</prism:publicationName>
+    <prism:volume>24</prism:volume>
+    <prism:startingPage>97（左）</prism:startingPage>
+    <prism:endingPage>114（左）</prism:endingPage>
+    <prism:publicationDate>2025-01-24</prism:publicationDate>
+    <content type="text">1945年の樺太戦後，サハリン島の南半分が日本領樺太からソ連領サハリン州へと移行し，旧樺太住民の公式引揚が完了するまでの期間において，戦争では敵国どうしであったともいえる日本人住民とロシア人移住者が，同じ家で，同じ地域社会でともに暮らすという特異な時期があった。戦後南サハリンにおける移行期と共住生活は，とりわけその経験者に強烈な印象を残したと考えられ，手記やインタビュー記事などはもちろん，日本とロシアの双方において，作者自身が経験した共住生活をもとに創作された小説も発表されている。本稿では，移行期と共住生活を題材にした2つの小説，ゲンナジー・マシュキン『青い海，白い船』（1965）と渡辺毅「ぼくたちの〈日露〉戦争」（1996）を分析し，戦後の南サハリンやそこでの共住生活が，主に子どもたちの視点からどのように描かれているかを論じる。子どもたちは当初，相手の子どもたちに対して敵意や不信感を抱いているが，共住生活のなかで互いに直にかかわることで感情を変化させ，さらに関係性を築いていく。ときには「疑似戦争」もしながら，子どもたちは子どもたちなりに共住生活やその相手と折り合いをつけ，異なる国や文化の人々と交流しており，2作品からはその様子を読み取ることができるだろう。一方で，作品からもわかるように，共住自体が一筋縄ではいかないのだが，その共住を描くということも，困難さや複雑さをはらんでいる。ソ連対日本という二項対立にもとづくステレオタイプは，表現する側はもとより，作品を享受する側にも影響していると考えられる。また，ソ連の移住者と日本人の旧樺太住民だけでなく，樺太に住んでいた，または大陸から移住してきた，朝鮮人や先住民たちの存在も無視してはならない。戦後80年が経った現在，世界各地で戦争や紛争が絶えない一方で，インターネットやSNS などを通じて世界中の人々が結びつき，広義では「共住」状態にあるといえる。そのような時代だからこそ，戦後南サハリンにおける移行期と共住生活について，あらためて考える意義があるだろう。</content>
+    <irname>北海道大学</irname>
+    <updated>2026-11-28</updated>
+  </entry>
+  <entry>
+    <title>女性記者・安武誠子を追って : 満洲引揚げと熊本での生活再建</title>
+    <link href="https://irdb.nii.ac.jp/01276/0006552543"/>
+    <id>https://irdb.nii.ac.jp/01276/0006552543</id>
+    <author>
+      <name>大石, 茜</name>
+    </author>
+    <language>jpn</language>
+    <publisher>「満洲の記憶」研究会</publisher>
+    <URI>https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=KO32003001-20241200-0144</URI>
+    <prism:issn>2189-390X</prism:issn>
+    <prism:publicationName>満洲の記憶</prism:publicationName>
+    <prism:volume>10</prism:volume>
+    <prism:startingPage>144</prism:startingPage>
+    <prism:endingPage>159</prism:endingPage>
+    <prism:publicationDate>2024-12</prism:publicationDate>
+    <content type="text">1 安武誠子の経歴
+2 熊本における引揚者
+3 日記について</content>
+    <irname>慶應義塾大学</irname>
+    <updated>2026-09-04</updated>
+  </entry>
+  <entry>
+    <title>引揚港調査記 : 博多港引揚げの記憶と記念</title>
+    <link href="https://irdb.nii.ac.jp/01276/0006552544"/>
+    <id>https://irdb.nii.ac.jp/01276/0006552544</id>
+    <author>
+      <name>梅村, 卓</name>
+    </author>
+    <language>jpn</language>
+    <publisher>「満洲の記憶」研究会</publisher>
+    <URI>https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=KO32003001-20241200-0160</URI>
+    <prism:issn>2189-390X</prism:issn>
+    <prism:publicationName>満洲の記憶</prism:publicationName>
+    <prism:volume>10</prism:volume>
+    <prism:startingPage>160</prism:startingPage>
+    <prism:endingPage>180</prism:endingPage>
+    <prism:publicationDate>2024-12</prism:publicationDate>
+    <content type="text">はじめに
+1 記念活動の主体としての「引揚港博多を考える集い」
+2 引揚げの記憶の風化
+3 福岡市のアジアへの眼差しと引揚げの記念
+4 引揚げ記念館の設立をめぐって
+おわりに</content>
+    <irname>慶應義塾大学</irname>
+    <updated>2026-09-04</updated>
+  </entry>
+</feed>

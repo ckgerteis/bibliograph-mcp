@@ -63,7 +63,7 @@ To be safe to load with `--with`, a module must:
    |---|---|
    | `ndl` | `ndl_*` (`ndl_search_books`, `ndl_search_national_bibliography`, `ndl_search_articles`, `ndl_search_digital_open`, `ndl_search_digital`, `ndl_search_warp`, `ndl_search_online_journals`, `ndl_search_all`, `ndl_get_record`) |
    | `ndl_dl` | `ndl_dl_*` (`ndl_dl_fulltext_search`, `ndl_dl_book_fulltext`, `ndl_dl_page_image`) |
-   | `warp` | `warp_*` (`warp_list_captures`, `warp_nearest_capture`, `warp_read_capture`) |
+   | `warp` | `warp_*` (`warp_list_captures`, `warp_nearest_capture`, `warp_read_capture`, `warp_fetch_file`) |
    | `cinii` | `cinii_*` (`cinii_search_articles`, `cinii_search_books`, `cinii_search_dissertations`, `cinii_search_kaken`, `cinii_search_all`, `cinii_search_data`, `cinii_search_projects_and_products`, `cinii_search_researchers`, `cinii_get_record`, `cinii_get_holdings`, `cinii_search_libraries`) |
    | `jstage` | `jstage_*` (`jstage_search_articles`, `jstage_get_article_by_doi`, `jstage_list_issues`) |
    | `jdcat` | `jdcat_*` (`jdcat_search`, `jdcat_get_record`) |
@@ -78,7 +78,7 @@ To be safe to load with `--with`, a module must:
    these. A future outside package should pick a prefix from none of the
    above, `bibliograph_`, `kci_` or `oak_`.
 4. **Return the unified envelope**, at the current `SCHEMA_VERSION`
-   (`mediation.SCHEMA_VERSION`, currently **`"2.3.0"`**), with its
+   (`mediation.SCHEMA_VERSION`, currently **`"2.4.0"`**), with its
    documented top-level keys: `server`, `schema_version`, `operation`,
    `searched_for` (search operations only), `query`, `matching_mode`,
    `result`, `items`, `diagnostics`, `coverage_note`, `receipt`,
@@ -86,7 +86,7 @@ To be safe to load with `--with`, a module must:
    `mediation.build_envelope()` and serialize with `mediation.dumps()` or
    `mediation.emit()`, never a server-composed summary string.
 5. **Deposit through a ledger** at the current `LEDGER_VERSION`
-   (`ledger.LEDGER_VERSION`, currently **`"1.2.0"`**), writing to
+   (`ledger.LEDGER_VERSION`, currently **`"1.3.0"`**), writing to
    `<MCP_RECEIPT_DIR>/<server>.jsonl` (one file per server, chosen by
    `ledger.log_path_for()`), and honouring `MCP_RECEIPT_LOG` (single-file
    fallback when `MCP_RECEIPT_DIR` is unset), `MCP_RECEIPT_SESSION` (a

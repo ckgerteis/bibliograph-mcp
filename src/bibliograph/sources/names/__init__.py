@@ -9,4 +9,4 @@ bibliograph.namematch, for reuse by the other sources. See BUILD_NOTES.md for th
 repair history and the behaviour each tool promises.
 """
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"

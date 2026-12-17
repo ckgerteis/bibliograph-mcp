@@ -1,0 +1,31 @@
+{
+ "captured_at": "2026-12-13T08:11:46+00:00",
+ "user_agent": "shoshi-mcp crd fixture capture (interactive scholarly use; serial requests 2 s apart)",
+ "spacing_seconds": 2.0,
+ "requests": [
+  {
+   "file": "reference_hikiage_n20_p1_sorted.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&sort=fit&sort_order=desc&results_num=20&results_get_position=1",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 79548,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&sort=fit&sort_order=desc&results_num=20&results_get_position=1"
+  },
+  {
+   "file": "reference_exact_hikiagesha.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+%3D+%22%E5%BC%95%E6%8F%9A%E8%80%85%22&sort=fit&sort_order=desc&results_num=20&results_get_position=1",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 64489,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+%3D+%22%E5%BC%95%E6%8F%9A%E8%80%85%22&sort=fit&sort_order=desc&results_num=20&results_get_position=1"
+  },
+  {
+   "file": "reference_hikiage_libid_2300158.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&lib-id=2300158&sort=fit&sort_order=desc&results_num=20&results_get_position=1",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 3699,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&lib-id=2300158&sort=fit&sort_order=desc&results_num=20&results_get_position=1"
+  }
+ ]
+}

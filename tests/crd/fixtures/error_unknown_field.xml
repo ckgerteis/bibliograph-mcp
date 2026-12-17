@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<results_get_position>1</results_get_position>
+	<results_num>20</results_num>
+	<results_cd>1</results_cd>
+	<err_list>
+		<err_item>
+			<err_code>0502(0)</err_code>
+			<err_fld>query(0):nosuchfield</err_fld>
+			<err_msg>存在しない項目名がqueryに指定されています。</err_msg>
+		</err_item>
+	</err_list>
+</result_set>

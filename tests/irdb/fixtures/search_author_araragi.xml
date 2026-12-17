@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:lang="ja">
+  <title>IRDB OpenSearch |  蘭信三 蘭信三</title>
+  <id>https://irdb.nii.ac.jp/opensearch/search?author=%E8%98%AD%E4%BF%A1%E4%B8%89&amp;format=atom</id>
+  <updated>2026-12-13T15:53:20Z</updated>
+  <opensearch:totalResults>22</opensearch:totalResults>
+  <opensearch:startIndex>1</opensearch:startIndex>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <link href="https://irdb.nii.ac.jp/opensearch/search?author=%E8%98%AD%E4%BF%A1%E4%B8%89&amp;amp;format=atom"/>
+  <entry>
+    <title>『なぜ戦争体験を継承するのか　ポスト体験時代の歴史実践』刊行記念シンポジウム</title>
+    <link href="https://irdb.nii.ac.jp/03542/0005901383"/>
+    <id>https://irdb.nii.ac.jp/03542/0005901383</id>
+    <author>
+      <name>蘭,信三</name>
+    </author>
+    <author>
+      <name>アララギ,シンゾウ</name>
+    </author>
+    <author>
+      <name>小倉,康嗣</name>
+    </author>
+    <author>
+      <name>オグラ, ヤスツグ</name>
+    </author>
+    <author>
+      <name>今野,日出晴</name>
+    </author>
+    <author>
+      <name>コンノ,ヒデハル</name>
+    </author>
+    <language>jpn</language>
+    <publisher>大和大学</publisher>
+    <URI>https://yamato-u.repo.nii.ac.jp/records/2000024</URI>
+    <prism:issn>24369748</prism:issn>
+    <prism:publicationName lang="ja">大和大学研究紀要</prism:publicationName>
+    <prism:volume>2</prism:volume>
+    <prism:startingPage>15</prism:startingPage>
+    <prism:endingPage>44</prism:endingPage>
+    <prism:publicationDate>2023-03-15</prism:publicationDate>
+    <irname>大和大学</irname>
+    <updated>2026-06-07</updated>
+  </entry>
+  <entry>
+    <title>帝国のはざまを生きる :  交錯する国境、人の移動、アイデンティティ</title>
+    <link href="https://irdb.nii.ac.jp/01342/0005252773"/>
+    <id>https://irdb.nii.ac.jp/01342/0005252773</id>
+    <contributor>蘭, 信三</contributor>
+    <contributor>ARARAGI, Shinzo</contributor>
+    <contributor>松田, 利彦</contributor>
+    <contributor>MATSUDA, Toshihiko</contributor>
+    <contributor>李, 洪章</contributor>
+    <contributor>LEE, Hongjang</contributor>
+    <contributor>原, 佑介</contributor>
+    <contributor>HARA, Yusuke</contributor>
+    <contributor>坂部, 晶子</contributor>
+    <contributor>SAKABE, Shoko</contributor>
+    <contributor>八尾, 祥平</contributor>
+    <contributor>YAO, Shohei</contributor>
+    <language>jpn</language>
+    <publisher>みずき書林</publisher>
+    <URI>https://nichibun.repo.nii.ac.jp/records/7854</URI>
+    <prism:publicationName lang="ja">帝国のはざまを生きる :  交錯する国境、人の移動、アイデンティティ</prism:publicationName>
+    <prism:publicationDate>2022-03-31</prism:publicationDate>
+    <content type="text">序章　〈帝国のはざまを生きる〉という問い / 蘭信三
+　
+​第I部　移動の経験は世代や境界をいかに「越える」のか
+総説　はざまから「ナショナル」を問い直す / 李洪章
+第1章　「結節点」としての在日コリアン : 日本と朝鮮半島に跨る親族の繋がりと葛藤 / 竹田響
+第2章　「存在しない国」と日本のはざまを生きる : 台湾出身ニューカマー第二世代の事例から / 岡野翔太 (葉翔太)
+第3章　中国帰国者アイデンティティは世代を越えるか : 三世の語りを中心として / 山崎哲
+補論　世代とアイデンティティに関する一考察 : 後続世代の社会的位置と対抗的アイデンティティに関心を持つ立場から / 孫片田晶
+　​
+第II部　朝鮮戦争 : 「帝国のはざま」で起きたポストコロニアル戦争
+総説　朝鮮戦争 : 帝国の戦争から旧植民地の分断へ / 原佑介
+第4章　朝鮮戦争報道と占領期日本 : 映像メディアの分析を中心に / 丁智恵
+第5章　朝鮮戦争におけるマイノリティ兵士の従軍経験 : ポストコロニアル戦争を象徴するもの / 松平けあき
+第6章　ポストコロニアル日本語文学と朝鮮戦争 : 小林勝の反戦運動と麗羅の従軍体験に着目して / 原佑介
+補論　非武装中立「日本」と「朝鮮戦争」物語 : 堀田善衛『広場の孤独』と張赫宙『嗚呼朝鮮』の磁場から / 高榮蘭
+　
+第III部　引揚げの表象 : 植民地を故郷とするということ
+総説　引揚げの表象 : 植民地を故郷とする人びとの視点から / 坂部晶子
+第7章　安部公房『城塞』における満洲表象 / 坂堅太
+第8章　終わりなき旅の物語としての引揚げ文学 : 李恢成の初期作品における「引揚性」をめぐって / ニコラス・ランブレクト
+第9章　湾生映画にみる植民地二世の記憶と表象 / 野入直美
+補論　引揚げ、残留、滞留 / 西成彦
+　
+第IV部　境界を生きる、境界を考える
+総説　〈はざま〉を越え、〈あいだ〉に生きる / 八尾祥平
+第10章　一九五〇年代末～一九六〇年代日本における韓国人の朝鮮統一運動 : 『統一朝鮮新聞』の分析を軸に / 松田利彦
+第11章　戦後日本のジェンダーポリティックスと国土主義 : 在韓日本人妻とその家族をめぐって / 朴裕河
+第12章　在韓日本人女性の「遅れてきた"引揚げ"」 : 戦後日本における帰国政策の誕生 / 玄武岩
+第13章　解放以降における在「満」／在日朝鮮人社会の跨境的諸相 : 包摂と排除の〈あいだ〉 / 権香淑
+第14章　帝国主義的〈境域〉としての八重山・対馬 / 上水流久彦
+第15章　米国人歴史家の生きた東アジアの境界領域 : ジョージ・H・カーと台湾・沖縄 / 泉水英計
+補論　境域における場所の多様な物語をめぐるコンフリクト / 福本拓
+　
+第V部　境界を越えて生きるということ
+総説　「統治されるひとびと」のアジアという問い / 八尾祥平
+第16章　近代朝鮮華僑の中華商会設立とその役割 : 大邱中華商会を中心に / 李正煕
+第17章　マンチュリアにおける満洲人、旗人、満族 / 塚瀬進
+第18章　日本統治期台湾人家族の日本における発展とその商業ネットワーク : 神戸泰安公司陳通ファミリーを中心に / 陳來幸
+　
+あとがき / 松田利彦
+執筆者一覧
+索引</content>
+    <irname>人間文化研究機構国際日本文化研究センター</irname>
+    <updated>2026-06-02</updated>
+  </entry>
+  <entry>
+    <title>Repatriation, Settlement, “Left-behind,” and “Smuggling”: Racial Migrations in East Asia after World War Ⅱ</title>
+    <link href="https://irdb.nii.ac.jp/03542/0005371848"/>
+    <id>https://irdb.nii.ac.jp/03542/0005371848</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>アララギ, シンゾウ</name>
+    </author>
+    <author>
+      <name>ARARAGI, Shinzo</name>
+    </author>
+    <language>eng</language>
+    <publisher>大和大学</publisher>
+    <URI>https://yamato-u.repo.nii.ac.jp/records/274</URI>
+    <prism:issn>24369748</prism:issn>
+    <prism:publicationName lang="ja">大和大学社会学部研究紀要</prism:publicationName>
+    <prism:volume>1</prism:volume>
+    <prism:startingPage>45</prism:startingPage>
+    <prism:endingPage>61</prism:endingPage>
+    <prism:publicationDate>2022-03-15</prism:publicationDate>
+    <irname>大和大学</irname>
+    <updated>2026-06-07</updated>
+  </entry>
+  <entry>
+    <title>II Symposium „Repatriierung, Vertreibung und Zurückbleiben. Internationale vergleichende Studie über ethnische Bevölkerungsverschiebungen nach dem Zweiten Weltkrieg“</title>
+    <link href="https://irdb.nii.ac.jp/00926/0005197520"/>
+    <id>https://irdb.nii.ac.jp/00926/0005197520</id>
+    <author>
+      <name>外村, 大</name>
+    </author>
+    <author>
+      <name>TONOMURA, Masaru</name>
+    </author>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>ARARAGI, Shinzo</name>
+    </author>
+    <author>
+      <name>塩出, 浩之</name>
+    </author>
+    <author>
+      <name>SHIODE, Hiroyuki</name>
+    </author>
+    <author>
+      <name>錦田, 愛子</name>
+    </author>
+    <author>
+      <name>NISHIKIDA, Aiko</name>
+    </author>
+    <author>
+      <name>成田, 龍一</name>
+    </author>
+    <author>
+      <name>NARITA, Ryuichi</name>
+    </author>
+    <author>
+      <name>野村, 真理</name>
+    </author>
+    <author>
+      <name>NOMURA, Mari</name>
+    </author>
+    <author>
+      <name>西, 成彦</name>
+    </author>
+    <author>
+      <name>NISHI, Masahiko</name>
+    </author>
+    <author>
+      <name>川喜田, 敦子</name>
+    </author>
+    <author>
+      <name>KAWAKITA, Atsuko</name>
+    </author>
+    <author>
+      <name>飯島, 真里子</name>
+    </author>
+    <author>
+      <name>IIJIMA, Mariko</name>
+    </author>
+    <language>jpn</language>
+    <publisher>東京大学大学院総合文化研究科附属グローバル地域研究機構ドイツ・ヨーロッパ研究センター</publisher>
+    <URI>https://repository.dl.itc.u-tokyo.ac.jp/records/2002945</URI>
+    <prism:issn>21881804</prism:issn>
+    <prism:publicationName lang="ja">ヨーロッパ研究</prism:publicationName>
+    <prism:volume>21</prism:volume>
+    <prism:startingPage>59</prism:startingPage>
+    <prism:endingPage>87</prism:endingPage>
+    <prism:publicationDate>2021-12-01</prism:publicationDate>
+    <content type="text">II シンポジウム記録『引揚・追放・残留：戦後国際民族移動の比較研究』刊行記念シンポジウム『引揚・追放・残留：戦後国際民族移動の比較研究』刊行記念シンポジウム</content>
+    <irname>東京大学</irname>
+    <updated>2026-07-23</updated>
+  </entry>
+  <entry>
+    <title>「帝国崩壊と人の移動」研究への道程</title>
+    <link href="https://irdb.nii.ac.jp/00968/0006966186"/>
+    <id>https://irdb.nii.ac.jp/00968/0006966186</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>Araragi, Shinzo</name>
+    </author>
+    <author>
+      <name>アララギ, シンゾウ</name>
+    </author>
+    <language>jpn</language>
+    <publisher>上智大学大学院グローバル・スタディーズ研究科国際関係論専攻『コスモポリス』編集委員会</publisher>
+    <URI>https://sophia.repo.nii.ac.jp/records/2003578</URI>
+    <prism:issn>18822967</prism:issn>
+    <prism:publicationName lang="en">Cosmopolis</prism:publicationName>
+    <prism:volume>15</prism:volume>
+    <prism:startingPage>23</prism:startingPage>
+    <prism:endingPage>61</prism:endingPage>
+    <prism:publicationDate>2021-03-22</prism:publicationDate>
+    <content type="text">特別寄稿</content>
+    <irname>上智大学</irname>
+    <updated>2026-06-22</updated>
+  </entry>
+  <entry>
+    <title>方法としてのインタビュー</title>
+    <link href="https://irdb.nii.ac.jp/00968/0006966188"/>
+    <id>https://irdb.nii.ac.jp/00968/0006966188</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>Araragi, Shinzo</name>
+    </author>
+    <author>
+      <name>アララギ, シンゾウ</name>
+    </author>
+    <author>
+      <name>李, 洪章</name>
+    </author>
+    <author>
+      <name>LEE, HongJang</name>
+    </author>
+    <author>
+      <name>リ, ホンヂャン</name>
+    </author>
+    <author>
+      <name>人見, 佐知子</name>
+    </author>
+    <author>
+      <name>Hitomi Sachiko</name>
+    </author>
+    <author>
+      <name>ヒトミ, サチコ</name>
+    </author>
+    <author>
+      <name>福本, 拓</name>
+    </author>
+    <author>
+      <name>Fukumoto, Taku</name>
+    </author>
+    <author>
+      <name>フクモト, タク</name>
+    </author>
+    <author>
+      <name>伊吹, 唯</name>
+    </author>
+    <author>
+      <name>Ibuki, Yui</name>
+    </author>
+    <author>
+      <name>イブキ, ユイ</name>
+    </author>
+    <language>jpn</language>
+    <publisher>上智大学大学院グローバル・スタディーズ研究科国際関係論専攻『コスモポリス』編集委員会</publisher>
+    <URI>https://sophia.repo.nii.ac.jp/records/2003580</URI>
+    <prism:issn>18822967</prism:issn>
+    <prism:publicationName lang="en">Cosmopolis</prism:publicationName>
+    <prism:volume>15</prism:volume>
+    <prism:startingPage>65</prism:startingPage>
+    <prism:endingPage>93</prism:endingPage>
+    <prism:publicationDate>2021-03-22</prism:publicationDate>
+    <content type="text">ワークショップ</content>
+    <irname>上智大学</irname>
+    <updated>2026-06-22</updated>
+  </entry>
+  <entry>
+    <title>近代満洲における技術導入と社会変容：在地社会と植民社会の相互作用に着目して</title>
+    <link href="https://irdb.nii.ac.jp/01272/0005633081"/>
+    <id>https://irdb.nii.ac.jp/01272/0005633081</id>
+    <author>
+      <name>上田, 貴子</name>
+    </author>
+    <author>
+      <name>小都, 晶子</name>
+    </author>
+    <author>
+      <name>猪股, 祐介</name>
+    </author>
+    <author>
+      <name>佐藤, 量</name>
+    </author>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>坂部, 晶子</name>
+    </author>
+    <author>
+      <name>永井, リサ</name>
+    </author>
+    <author>
+      <name>西澤, 泰彦</name>
+    </author>
+    <author>
+      <name>財吉拉胡</name>
+    </author>
+    <author>
+      <name>キン, ウィ</name>
+    </author>
+    <subject>中国東北</subject>
+    <subject>医療</subject>
+    <subject>畜産業</subject>
+    <subject>林業</subject>
+    <subject>少数民族</subject>
+    <subject>技術導入</subject>
+    <subject>人口管理</subject>
+    <subject>植民者</subject>
+    <language>jpn</language>
+    <publisher>近畿大学</publisher>
+    <URI>https://kindai.repo.nii.ac.jp/records/23352</URI>
+    <prism:publicationName>科学研究費助成事業研究成果報告書 (2021)</prism:publicationName>
+    <prism:startingPage>1</prism:startingPage>
+    <prism:endingPage>14</prism:endingPage>
+    <prism:publicationDate>2021</prism:publicationDate>
+    <content type="text">https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-17H02010/</content>
+    <irname>近畿大学</irname>
+    <updated>2026-06-10</updated>
+  </entry>
+  <entry>
+    <title>『戦争と性暴力の比較史に向けて』刊行記念シンポジウム</title>
+    <link href="https://irdb.nii.ac.jp/00968/0006966180"/>
+    <id>https://irdb.nii.ac.jp/00968/0006966180</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>Araragi, Shinzo</name>
+    </author>
+    <author>
+      <name>アララギ, シンゾウ</name>
+    </author>
+    <author>
+      <name>川喜田, 敦子</name>
+    </author>
+    <author>
+      <name>Kawakita, Atsuko</name>
+    </author>
+    <author>
+      <name>カワキタ, アツコ</name>
+    </author>
+    <author>
+      <name>中村, 理香</name>
+    </author>
+    <author>
+      <name>Nakamura, Rika</name>
+    </author>
+    <author>
+      <name>ナカムラ, リカ</name>
+    </author>
+    <author>
+      <name>桜井, 厚</name>
+    </author>
+    <author>
+      <name>Sakurai, Atsushi</name>
+    </author>
+    <author>
+      <name>サクライ, アツシ</name>
+    </author>
+    <author>
+      <name>岡野, 八代</name>
+    </author>
+    <author>
+      <name>Okano, Yayo</name>
+    </author>
+    <author>
+      <name>オカノ, ヤヨ</name>
+    </author>
+    <author>
+      <name>岩崎, 稔</name>
+    </author>
+    <author>
+      <name>Iwasaki, Minoru</name>
+    </author>
+    <author>
+      <name>イワサキ, ミノル</name>
+    </author>
+    <author>
+      <name>上野, 千鶴子</name>
+    </author>
+    <author>
+      <name>Ueno, Chizuko</name>
+    </author>
+    <author>
+      <name>ウエノ, チズコ</name>
+    </author>
+    <author>
+      <name>平井, 和子</name>
+    </author>
+    <author>
+      <name>Hirai, Kazuko</name>
+    </author>
+    <author>
+      <name>ヒライ, カズコ</name>
+    </author>
+    <author>
+      <name>佐藤, 文香</name>
+    </author>
+    <author>
+      <name>Sato, Fumika</name>
+    </author>
+    <author>
+      <name>サトウ, フミカ</name>
+    </author>
+    <language>jpn</language>
+    <publisher>上智大学大学院グローバル・スタディーズ研究科国際関係論専攻『コスモポリス』編集委員会</publisher>
+    <URI>https://sophia.repo.nii.ac.jp/records/2003572</URI>
+    <prism:issn>18822967</prism:issn>
+    <prism:publicationName lang="en">Cosmopolis</prism:publicationName>
+    <prism:volume>14</prism:volume>
+    <prism:startingPage>25</prism:startingPage>
+    <prism:endingPage>64</prism:endingPage>
+    <prism:publicationDate>2020-03-20</prism:publicationDate>
+    <content type="text">特集</content>
+    <irname>上智大学</irname>
+    <updated>2026-06-22</updated>
+  </entry>
+  <entry>
+    <title>吉野耕作さんを偲ぶ</title>
+    <link href="https://irdb.nii.ac.jp/00968/0006971265"/>
+    <id>https://irdb.nii.ac.jp/00968/0006971265</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>Araragi, Shinzo</name>
+    </author>
+    <author>
+      <name>アララギ, シンゾウ</name>
+    </author>
+    <language>jpn</language>
+    <publisher>上智大学社会学科</publisher>
+    <URI>https://sophia.repo.nii.ac.jp/records/2008657</URI>
+    <prism:publicationName lang="ja">上智大学社会学論集</prism:publicationName>
+    <prism:volume>44</prism:volume>
+    <prism:startingPage>39</prism:startingPage>
+    <prism:endingPage>41</prism:endingPage>
+    <prism:publicationDate>2020-03-09</prism:publicationDate>
+    <content type="text">吉野耕作先生追悼</content>
+    <irname>上智大学</irname>
+    <updated>2026-06-22</updated>
+  </entry>
+  <entry>
+    <title>シンポジウム『戦争と性暴力の比較史へ向けて』を読む</title>
+    <link href="https://irdb.nii.ac.jp/01038/0003962211"/>
+    <id>https://irdb.nii.ac.jp/01038/0003962211</id>
+    <author>
+      <name>西, 成彦</name>
+    </author>
+    <author>
+      <name>古久保, さくら</name>
+    </author>
+    <author>
+      <name>栗山, 雄佑</name>
+    </author>
+    <author>
+      <name>中川, 成美</name>
+    </author>
+    <author>
+      <name>井野瀬, 久美惠</name>
+    </author>
+    <author>
+      <name>上野, 千鶴子</name>
+    </author>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>平井, 和子</name>
+    </author>
+    <author>
+      <name>木下, 直子</name>
+    </author>
+    <author>
+      <name>茶園, 敏美</name>
+    </author>
+    <author>
+      <name>猪股, 祐介</name>
+    </author>
+    <author>
+      <name>姫岡, とし子</name>
+    </author>
+    <author>
+      <name>佐藤, 文香</name>
+    </author>
+    <language>jpn</language>
+    <publisher>立命館大学国際言語文化研究所</publisher>
+    <URI>https://ritsumei.repo.nii.ac.jp/records/3164</URI>
+    <prism:issn>0915-7816</prism:issn>
+    <prism:publicationName lang="ja">立命館言語文化研究</prism:publicationName>
+    <prism:volume>30</prism:volume>
+    <prism:number>3</prism:number>
+    <prism:startingPage>1</prism:startingPage>
+    <prism:endingPage>50</prism:endingPage>
+    <prism:publicationDate>2019-02</prism:publicationDate>
+    <irname>立命館大学</irname>
+    <updated>2026-07-15</updated>
+  </entry>
+  <entry>
+    <title>帝国崩壊と戦後日本のなかの「帝国経験」</title>
+    <link href="https://irdb.nii.ac.jp/01038/0002396334"/>
+    <id>https://irdb.nii.ac.jp/01038/0002396334</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>ARARAGI, Shinzo</name>
+    </author>
+    <language>jpn</language>
+    <publisher>立命館大学国際言語文化研究所</publisher>
+    <URI>https://ritsumei.repo.nii.ac.jp/records/3095</URI>
+    <prism:issn>0915-7816</prism:issn>
+    <prism:publicationName lang="ja">立命館言語文化研究</prism:publicationName>
+    <prism:volume>29</prism:volume>
+    <prism:number>3</prism:number>
+    <prism:startingPage>3</prism:startingPage>
+    <prism:endingPage>12</prism:endingPage>
+    <prism:publicationDate>2018-01</prism:publicationDate>
+    <irname>立命館大学</irname>
+    <updated>2026-07-15</updated>
+  </entry>
+  <entry>
+    <title>多様化する中国帰国者: ポストコロニアリズムとグローバリズムとの交錯点</title>
+    <link href="https://irdb.nii.ac.jp/00968/0006966138"/>
+    <id>https://irdb.nii.ac.jp/00968/0006966138</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>Araragi, Shinzo</name>
+    </author>
+    <author>
+      <name>アララギ, シンゾウ</name>
+    </author>
+    <language>jpn</language>
+    <publisher>上智大学大学院グローバル・スタディーズ研究科国際関係論専攻『コスモポリス』編集委員会</publisher>
+    <URI>https://sophia.repo.nii.ac.jp/records/2003530</URI>
+    <prism:issn>18822967</prism:issn>
+    <prism:publicationName lang="en">Cosmopolis</prism:publicationName>
+    <prism:volume>10</prism:volume>
+    <prism:startingPage>1</prism:startingPage>
+    <prism:endingPage>26</prism:endingPage>
+    <prism:publicationDate>2016-03-22</prism:publicationDate>
+    <irname>上智大学</irname>
+    <updated>2026-06-22</updated>
+  </entry>
+  <entry>
+    <title>歴史と記憶とオーラル・ヒストリー</title>
+    <link href="https://irdb.nii.ac.jp/01276/0000620522"/>
+    <id>https://irdb.nii.ac.jp/01276/0000620522</id>
+    <author>
+      <name>有末, 賢</name>
+    </author>
+    <author>
+      <name>都倉, 武之</name>
+    </author>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>大門, 正克</name>
+    </author>
+    <author>
+      <name>柳沢, 遊</name>
+    </author>
+    <author>
+      <name>小林, 多寿子</name>
+    </author>
+    <author>
+      <name>石田, 幸生</name>
+    </author>
+    <language>jpn</language>
+    <publisher>慶應義塾福沢研究センター</publisher>
+    <URI>https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=AN10005325-20160000-0283</URI>
+    <prism:issn>0911-4181</prism:issn>
+    <prism:publicationName>近代日本研究</prism:publicationName>
+    <prism:volume>33</prism:volume>
+    <prism:startingPage>283</prism:startingPage>
+    <prism:endingPage>334</prism:endingPage>
+    <prism:publicationDate>2016</prism:publicationDate>
+    <content type="text">一 『戦争と慶應義塾』をめぐるオーラル・ヒストリー : 記憶とモノを如何に繋ぐか : 都倉武之
+二 ライフストーリーによる社会学的歴史研究の可能性 : 蘭信三
+三 オーラル・ヒストリーによる歴史学的歴史研究の可能性 : 大門正克
+四 コメント, リプライ, 質疑応答</content>
+    <irname>慶應義塾大学</irname>
+    <updated>2026-09-04</updated>
+  </entry>
+  <entry>
+    <title>書評シンポジウム「戦争が生み出す社会」 : 関学先端社会研究所叢書『戦争が生み出す社会』を手がかりに</title>
+    <link href="https://irdb.nii.ac.jp/01235/0002045197"/>
+    <id>https://irdb.nii.ac.jp/01235/0002045197</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>Araragi, Shinzo</name>
+    </author>
+    <language>jpn</language>
+    <URI>https://kwansei.repo.nii.ac.jp/records/24109</URI>
+    <prism:issn>18837042</prism:issn>
+    <prism:publicationName>関西学院大学先端社会研究所紀要 = Annual review of the institute for advanced social research</prism:publicationName>
+    <prism:number>12</prism:number>
+    <prism:startingPage>79</prism:startingPage>
+    <prism:endingPage>80</prism:endingPage>
+    <prism:publicationDate>2015-03-31</prism:publicationDate>
+    <irname>関西学院大学</irname>
+    <updated>2026-06-16</updated>
+  </entry>
+  <entry>
+    <title>戦争がつくった基層構造と記憶と</title>
+    <link href="https://irdb.nii.ac.jp/01235/0002045199"/>
+    <id>https://irdb.nii.ac.jp/01235/0002045199</id>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <author>
+      <name>Araragi, Shinzo</name>
+    </author>
+    <language>jpn</language>
+    <URI>https://kwansei.repo.nii.ac.jp/records/24111</URI>
+    <prism:issn>18837042</prism:issn>
+    <prism:publicationName>関西学院大学先端社会研究所紀要 = Annual review of the institute for advanced social research</prism:publicationName>
+    <prism:number>12</prism:number>
+    <prism:startingPage>86</prism:startingPage>
+    <prism:endingPage>91</prism:endingPage>
+    <prism:publicationDate>2015-03-31</prism:publicationDate>
+    <irname>関西学院大学</irname>
+    <updated>2026-06-16</updated>
+  </entry>
+  <entry>
+    <title>Lost Homeland : Colonial Memories of Manchuria in Okinawa after WWII</title>
+    <link href="https://irdb.nii.ac.jp/00846/0005406977"/>
+    <id>https://irdb.nii.ac.jp/00846/0005406977</id>
+    <author>
+      <name>Araragi, Shinzo</name>
+    </author>
+    <author>
+      <name>蘭, 信三</name>
+    </author>
+    <subject>Okinawa</subject>
+    <subject>Manchuria</subject>
+    <subject>migration</subject>
+    <subject>沖縄</subject>
+    <subject>満洲</subject>
+    <subject>移民</subject>
+    <language>eng</language>
+    <publisher>沖縄移民研究センター</publisher>
+    <publisher>Center for Okinawa Migration Studies</publisher>
+    <URI>https://u-ryukyu.repo.nii.ac.jp/records/2010104</URI>
+    <prism:issn>1881-0829</prism:issn>
+    <prism:publicationName lang="ja">移民研究</prism:publicationName>
+    <prism:number>9</prism:number>
+    <prism:startingPage>169</prism:startingPage>
+    <prism:endingPage>178</prism:endingPage>
+    <prism:publicationDate>2013-09</prism:publicationDate>
+    <content type="text">紀要論文</content>
+    <irname>琉球大学</irname>
+    <updated>2026-05-29</updated>
+  </entry>
+  <entry>
+    <title>日本統治下における台湾先住民の近代経験－北部台湾のタイヤルを中心に－</title>
+    <link href="https://irdb.nii.ac.jp/01221/0000114835"/>
+    <id>https://irdb.nii.ac.jp/01221/0000114835</id>
+    <author>
+      <name>坪田(中西), 美貴</name>
+    </author>
+    <author>
+      <name>Tsubota(Nakanishi), Miki</name>
+    </author>
+    <author>
+      <name>ツボタ(ナカニシ), ミキ</name>
+    </author>
+    <contributor>小山, 静子</contributor>
+    <contributor>山田, 孝子</contributor>
+    <contributor>田邊, 玲子</contributor>
+    <contributor>蘭, 信三</contributor>
+    <subject>361</subject>
+    <language>jpn</language>
+    <publisher>京都大学</publisher>
+    <publisher>Kyoto University</publisher>
+    <URI>http://hdl.handle.net/2433/152009</URI>
+    <prism:publicationDate>2011-11-24</prism:publicationDate>
+    <irname>京都大学</irname>
+    <updated>2026-02-18</updated>
+  </entry>
+  <entry>
+    <title>「中国帰国者」をめぐる包摂と排除の歴史社会学 －表象と実践の境界文化の政治学－</title>
+    <link href="https://irdb.nii.ac.jp/01221/0000105933"/>
+    <id>https://irdb.nii.ac.jp/01221/0000105933</id>
+    <author>
+      <name>梁, 雪江</name>
+    </author>
+    <author>
+      <name>リャン, シェウジャン</name>
+    </author>
+    <contributor>高橋, 由典</contributor>
+    <contributor>岡, 真理</contributor>
+    <contributor>吉田, 純</contributor>
+    <contributor>蘭, 信三</contributor>
+    <subject>361</subject>
+    <language>jpn</language>
+    <publisher>京都大学</publisher>
+    <publisher>Kyoto University</publisher>
+    <URI>http://hdl.handle.net/2433/142571</URI>
+    <prism:publicationDate>2011-05-23</prism:publicationDate>
+    <irname>京都大学</irname>
+    <updated>2026-03-09</updated>
+  </entry>
+  <entry>
+    <title>「満州」農業移民の経営と生活に関する実証的研究 : 共同経営の解体と地主化の論理</title>
+    <link href="https://irdb.nii.ac.jp/01221/0000100528"/>
+    <id>https://irdb.nii.ac.jp/01221/0000100528</id>
+    <author>
+      <name>今井, 良一</name>
+    </author>
+    <author>
+      <name>Imai, Ryoichi</name>
+    </author>
+    <author>
+      <name>イマイ, リョウイチ</name>
+    </author>
+    <contributor>野田, 公夫</contributor>
+    <contributor>末原, 達郎</contributor>
+    <contributor>蘭, 信三</contributor>
+    <subject>610</subject>
+    <language>jpn</language>
+    <publisher>京都大学</publisher>
+    <publisher>Kyoto University</publisher>
+    <URI>http://hdl.handle.net/2433/136687</URI>
+    <prism:publicationDate>2007-11-26</prism:publicationDate>
+    <irname>京都大学</irname>
+    <updated>2026-02-18</updated>
+  </entry>
+  <entry>
+    <title>エスニック学生組織からみる「祖国」 : フィリピン系アメリカ人にとってのフィリピン、そしてアメリカ</title>
+    <link href="https://irdb.nii.ac.jp/01221/0000100267"/>
+    <id>https://irdb.nii.ac.jp/01221/0000100267</id>
+    <author>
+      <name>木下, 昭</name>
+    </author>
+    <author>
+      <name>Kinoshita, Akira</name>
+    </author>
+    <author>
+      <name>キノシタ, アキラ</name>
+    </author>
+    <contributor>木村, 崇</contributor>
+    <contributor>高橋, 由典</contributor>
+    <contributor>蘭, 信三</contributor>
+    <contributor>竹沢, 泰子</contributor>
+    <subject>361</subject>
+    <language>jpn</language>
+    <publisher>京都大学</publisher>
+    <publisher>Kyoto University</publisher>
+    <URI>http://hdl.handle.net/2433/136426</URI>
+    <prism:publicationDate>2007-03-23</prism:publicationDate>
+    <irname>京都大学</irname>
+    <updated>2026-02-18</updated>
+  </entry>
+</feed>

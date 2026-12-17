@@ -68,6 +68,7 @@ from ... import receipt_ids as _rids
 from ..openalex import server as _OA
 
 __version__ = "0.1.0"
+M.register_server("crossref", __version__)
 
 # ==============================================================================
 # Configuration

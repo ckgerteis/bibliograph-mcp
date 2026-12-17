@@ -1,0 +1,1281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<hit_num>407</hit_num>
+	<results_get_position>1</results_get_position>
+	<results_num>20</results_num>
+	<results_cd>0</results_cd>
+<result>
+		<reference>
+			<question>「引揚および引揚援護に関する上奏」（昭和22年）の全文を見たい。</question>
+			<reg-id>S16-006</reg-id>
+			<answer>図書、雑誌、公文書、本学契約データベース、web情報を調べ、また厚生労働省図書館、厚生労働省社会・援護局へ問い合わせたが、上奏の全文は見つからなかった。</answer>
+			<crt-date>20170111</crt-date>
+			<solution>1</solution>
+			<keyword>引揚</keyword>
+			<keyword>上奏</keyword>
+			<keyword>引揚援護院</keyword>
+			<keyword>厚生労働省社会・援護局</keyword>
+	<class type="NDC" version="9">369</class>
+	<class type="NDC" version="9">210</class>
+			<res-type>所蔵調査　所蔵機関調査</res-type>
+			<bibl>
+				<bibl-desc>JapanKnowledge Lib</bibl-desc>
+				<bibl-note>本学契約データベース　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>アジ歴グロッサリー https://www.jacar.go.jp/glossary/index.html</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>Wikipedia　https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>立命館蔵書検索システム「RUNNERS」　http://runners.ritsumei.ac.jp/opac/opac_search.cgi</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>国立国会図書館サーチ　http://iss.ndl.go.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚げと援護三十年の歩み』 / 厚生省援護局編 ぎょうせい 1978.4</bibl-desc>
+				<bibl-note>本学書誌ID=TT41825757 , NCID=BN02966946</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』[正] 引揚援護庁編 引揚援護庁 1950
+http://dl.ndl.go.jp/info:ndljp/pid/1707048</bibl-desc>
+				<bibl-note>国立国会図書館／図書館送信参加館内公開　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』続 厚生省引揚援護局総務課記録係編 厚生省 1955
+http://dl.ndl.go.jp/info:ndljp/pid/1707680</bibl-desc>
+				<bibl-note>国立国会図書館／図書館送信参加館内公開　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』続々 厚生省引揚援護局庶務課記録係編 厚生省 1963
+http://dl.ndl.go.jp/info:ndljp/pid/1708263</bibl-desc>
+				<bibl-note>国立国会図書館／図書館送信参加館内公開　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>官報情報検索サービス</bibl-desc>
+				<bibl-note>本学契約データベース　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>CiNii Articles　http://ci.nii.ac.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>CiNii Books　http://ci.nii.ac.jp/books/?l=ja</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>国立公文書館デジタルアーカイブ　https://www.digital.archives.go.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>国立公文書館アジア歴史資料センター デジタル・アーカイブ　https://www.jacar.go.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>国会会議録検索システム　http://kokkai.ndl.go.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>厚生労働省法令等データベースサービス　http://wwwhourei.mhlw.go.jp/hourei/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>書陵部所蔵資料目録・画像公開システム　http://toshoryo.kunaicho.go.jp/Kobunsho</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>Google　https://www.google.co.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>聞蔵IIビジュアル</bibl-desc>
+				<bibl-note>本学契約データベース　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>ヨミダス歴史館</bibl-desc>
+				<bibl-note>本学契約データベース　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<ans-proc>1. 「上奏」の定義を事典で確認するため、本学契約データベース「JapanKnowledge Lib」で検索した。
+（1）天皇に意見や事情などを申し上げること。奏上。（デジタル大辞泉）
+（2）意見や事情を天子に申し上げること。奏上。上表。（日本国語大辞典）
+
+2. 事前調査事項と上記より、当該文書は引揚援護院長官から当時の天皇へ奏上された文書であることが分かった。当該文書は公文書として保管されているのではないかと推測し、所管部局の公文書を探すことにした。
+まず、昭和22年当時から現在までの引揚援護に関する所管部局（名称）を確認するため、下記データベースで「引揚援護院」を検索した。
+＜Open Access データベース＞
+・アジ歴グロッサリー
+  →1947（昭和22）年当時は「引揚援護院」。1948年5月31日に「引揚援護庁」に改編されたことが分かった。
+・Wikipedia
+  →1954年「引揚援護局」、その後「援護局」「社会・援護局」「厚生労働省社会・援護局」となり現在に至ることが分かった。
+
+3. 上記で判明した所管部局の刊行資料に、当該の上奏が掲載されていないか確認した。
+本学OPAC、国立国会図書館サーチ、国立国会図書館デジタルコレクションで、キーワード「引揚」「援護」「上奏」や、年度「昭和22」「1947」を検索し、見つかった下記資料の内容を調べたが、上奏の全文は見つからなかった。
+＜本学所蔵資料＞
+・『引揚げと援護三十年の歩み』 / 厚生省援護局編, 1978.4
+  →p.542-547に上奏の要旨のみ収録されている。
+＜国立国会図書館デジタルコレクション＞
+・『引揚援護の記録』 [正], 続, 続々　 [厚生省]引揚援護廳長官官房總務課記録係編,  [厚生省]引揚援護庁, 1950.3-1963.3
+  →上奏に関する記載は無い。
+
+4. 下記のデータベース、web情報を調べたが、上奏の本文は見つからなかった。
+＜本学契約データベース＞
+・官報情報検索サービス　　
+＜Open Access データベース＞
+・CiNii Articles
+・CiNii Books
+・国立公文書館デジタルアーカイブ
+・国立公文書館アジア歴史資料センター デジタル・アーカイブ
+・国会会議録検索システム
+・厚生労働省法令等データベースサービス
+・書陵部所蔵資料目録・画像公開システム
+・Google
+
+5. 当時の新聞記事に当該の上奏が掲載されていないか確認するため、下記データベースで検索した。
+＜本学契約データベース＞
+・聞蔵IIビジュアル　（朝日新聞縮刷版 1879～1999タブにて検索）
+  →1947年6月18日 東京版／朝刊 2頁に「両陛下、引揚の状況を御聴取＿三陛下」という記事が掲載されている。聴取の日時・概略等は記載されているが、上奏本文は無かった。
+・ヨミダス歴史館 　（明治・大正・昭和　1874～1989タブにて検索）
+  →関連する記事は見つからなかった。
+
+6. 厚生労働省図書館へ問合せたが、上奏の全文が記載された資料は所蔵していないとの回答だった。
+
+7. 引揚援護に関する現在の所管部局である、厚生労働省社会・援護局へ問合せたが、上奏の全文が記載された資料は所蔵していないとの回答だった。
+なお、保存年限を越えた公文書類は国立公文書館へ移管され、国立公文書館デジタルアーカイブに登録される。当該資料は保存年限を越えているので、国立公文書館デジタルアーカイブで検索しても見つからないのであれば、公文書館にも保管されていないと考えられるとのことであった。
+
+以上の調査結果を依頼者へ報告し、調査終了となった。</ans-proc>
+			<referral>厚生労働省図書館  http://library.mhlw.go.jp/ (最終アクセス日：2017年2月16日)</referral>
+			<referral>厚生労働省社会・援護局  http://mobile.mhlw.go.jp/info/shakaiengo/branch01.html#05 (最終アクセス日：2017年2月16日)</referral>
+			<pre-res>厚生省社会援護局『援護50年史』（ぎょうせい、1997年）p.494−498に、資料として「引揚および引揚援護に関する上奏（要旨）（昭和22年6月17日）」が掲載されている。上奏者は引揚援護院長官。
+質問者はこの上奏の全文を見たいとのことだった。</pre-res>
+			<ptn-type>教員</ptn-type>
+			<system>
+				<reg-date>20170209151550</reg-date>
+				<lst-date>20170524105227</lst-date>
+				<sys-id>1000209545</sys-id>
+				<lib-id>3310012</lib-id>
+				<lib-name>立命館大学図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000209545</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>戦中、戦後の中国・満州・朝鮮からの引揚記録はないか。引揚船やどこに入港したかもわかると良い。</question>
+			<reg-id>2017021</reg-id>
+			<answer>①～⑪の資料を案内。
+引揚げについて分かり易くまとめられているものや、引揚げの全体が詳細記録されているもの、１つの引揚港に絞って記録されているものなど、たくさんの記録があるので、調べたい内容によって資料を選ぶと良い。
+また、引揚げとは戦後の事を指す資料がほとんどで、戦中においての中国・満州方面から日本への航路は鉄道連絡船と呼ばれる船であったようだ。</answer>
+			<crt-date>20180207</crt-date>
+			<keyword>引揚げ</keyword>
+			<keyword>引揚船</keyword>
+			<keyword>中国引揚げ</keyword>
+			<keyword>満州</keyword>
+			<res-type>文献紹介</res-type>
+			<bibl>
+				<bibl-desc>『遥かなる紅い夕陽 : 満洲からの引揚げ』森田拳次/作　　中国引揚げ漫画家の会事務局　 独立行政法人平和祈念事業特別基金　 2006
+https://iss.ndl.go.jp/books/R000000048-I000000846-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>『援護50年史』　厚生省社会援護局　  ぎょうせい　 1997　
+https://iss.ndl.go.jp/books/R100000002-I000002585941-00</bibl-desc>
+				<bibl-isbn>4324050481</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚げと援護三十年の歩み』　厚生省援護局/編 　 厚生省援護局　 ぎょうせい　 1978
+https://iss.ndl.go.jp/books/R100000096-I003622898-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>『戦後引揚げの記録』　若槻泰雄/著  時事通信社　 1991
+https://iss.ndl.go.jp/books/R100000002-I000002151550-00</bibl-desc>
+				<bibl-isbn>4788791420</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>『戦史叢書　７２ : 中国方面海軍作戦１』　防衛庁／防衛研修所  朝雲新聞社　 1974
+https://iss.ndl.go.jp/books/R100000001-I024453102-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>『満洲奉天日本人史 : 動乱の大陸に生きた人々 改訂版』　福田実/著  謙光社　 1983
+https://iss.ndl.go.jp/books/R100000002-I000001664905-00</bibl-desc>
+				<bibl-isbn>4905864488</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』　引揚援護庁/編   引揚援護庁 1950
+https://iss.ndl.go.jp/books/R100000002-I000000882005-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>『舞鶴地方引揚援護局史』　 厚生省　 1961
+https://iss.ndl.go.jp/books/R100000001-I059405528-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>『日本大百科全書 6 (かれーきよう)』 小学館　 1985
+https://iss.ndl.go.jp/books/R100000002-I000001767775-00</bibl-desc>
+				<bibl-isbn>4095260068</bibl-isbn>
+			</bibl>
+			<ans-proc>まずは、自館に所蔵のある本や兵庫県立図書館から取寄せられる本、NDLデジタルで閲覧可の情報がないかを探していった。
+次に、文献から出てきた色々なキーワードを元に、インターネットを使って検索した。
+
+①『遥かなる紅い夕日』　独立行政法人平和祈念事業特別基金/企画・監修 　2006　（120907092)　　巻末の年表に満州からの引揚船と入港した港の名前が出ている。
+
+②　①の出典となった資料『援護50年史』　厚生省社会・援護局援護50年史編集委員会/監修　ぎょうせい　1997（兵庫県立図書館所蔵）　戦後の引揚者への援護行政などについてまとめられている。
+
+③『引揚げと援護三十年の歩み』　厚生省援護局/編　ぎょうせい　1977（兵庫県立図書館所蔵）②と同じ　
+
+④『戦後引揚げの記録』若槻泰雄/著　時事通信社　1991　（110664927)　引揚げについての記述はあるが、引揚船や港についての記載は無し。
+
+⑤　④の元となった資料『戦史叢書 中国方面海軍作戦１』(兵庫県立図書館所蔵）　内容は昭和１３年まで。
+
+⑥『満州奉天日本人史』福田実/著　謙光社　1976（兵庫県立図書館所蔵）　入港した港の記載は無し。
+
+⑦『引揚援護の記録』引揚援護庁/編　1950　（NDLデジタルコレクションにて閲覧可）によると、1945年より、地方引揚援護局が浦賀・舞鶴・下関・博多・佐世保・鹿児島・函館・宇品・田辺・唐津・別府・仙崎・戸畑・大竹の14地域で開局された。引揚の進捗にともなって閉局になり、1948年5月31日に引揚援護庁が設置される頃には佐世保、舞鶴、函館の3局となったことが分かる。戦後の引き上げにはこれらの港に船が着いたようだ。
+『続・引揚援護の記録』1955　『続々・引揚援護の記録』1963（共にNDLデジタルコレクションで閲覧可）
+
+⑧「舞鶴引揚記念館」　「浦頭引揚記念館（佐世保）」など現在は記念館が建っているところもあり、そのHPで船の路線など確認することもできる。舞鶴引揚記念館HPに使われている航路の出典は、『舞鶴地方引揚援護局史』厚生省引揚援護局　1961　（NDLデジタルコレクションにて閲覧可）
+
+⑨地方援護局が残している資料には⑧の他に、『佐世保引揚援護局史』佐世保引揚援護局情報係/編　1951　　　『函館引揚援護局史』函館引揚援護局局史係/編　1950　　　『局史』田辺引揚援護局　1946　などがある。　（NDLデジタルコレクションにて閲覧可）
+
+
+⑩”戦中　航路”でネット検索をすると、関釜連絡船というキーワードが見つかった。
+『日本大百科全書６』P290　に、第二次世界大戦終了まで下関と朝鮮の釜山を結ぶ鉄道連絡船に「関釜連絡船」という船（山陽鉄道）があったことが分かる。『鉄道連絡船のいた２０世紀』イカロス出版　 2003　に関釜連絡船の歴史や運用など記されているようだ。当館に書蔵がなく未確認。
+”関釜連絡船”に関連して”博釜連絡船”も存在したようだが、『日本大百科事典』『世界大百科全書』にも記載無し。
+
+⑪『鉄道汽船旅行案内. 第6巻』（NDLデジタルコレクションで閲覧可）　コマ番号77に、大阪商船の横浜-神戸-門司-大連を結んでいた船の航路表を見ることが出来る。</ans-proc>
+			<system>
+				<reg-date>20191111100124</reg-date>
+				<lst-date>20200126123614</lst-date>
+				<sys-id>1000265030</sys-id>
+				<lib-id>2300078</lib-id>
+				<lib-name>三田市立図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000265030</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>赤坂にあった引揚者寮、引揚者住宅について知りたい。</question>
+			<reg-id>6000011564</reg-id>
+			<answer>『港区史　下巻』P.1426-1427に、「引揚援護」について書かれている。
+昭和24年1月当時、都営引揚者の寮は、港区内に6施設あった。「赤坂寮」は、昭和20年12月15日開設、木造二建、収容人員168人、所在地赤坂一ツ木町36とある。
+
+『赤坂青山町連合会　創立５０周年記念誌』P.134「元近衛歩兵第三連隊跡」の写真に、引揚者住宅が写っている。
+
+読売新聞DB[ヨミダス歴史館]に、以下の記事があった。
+1948年12月19日朝刊「戦災者寮焼く」
+赤坂一ツ木町56元近衛三連隊跡戦災者共同住宅一ツ木寮2号館、（中略）木造2階建て約150坪を全焼。
+
+1961年2月2日朝刊「戦災者住宅（赤坂一ツ木）焼く」
+港区赤坂一ツ木町36戦災者住宅一つ木寮4号館1階から出火、同木造2階建て一むね約300㎡を全焼。同住宅は（中略）終戦後兵舎を改造したもので6むね並んでいるが、前にも3むねが焼けた。
+
+1961年2月2日夕刊「引き揚げ赤坂寮焼く」
+赤坂一ツ木町36引き揚げ者寮4号館から出火、木造2階建て660㎡を全焼した。同寮は、前年に1号館1607㎡を全焼、昭和23年（1948）に2号館が焼けており、残りは3号館ひと棟となった。赤坂消防署で原因を調べている。
+
+『東京都全住宅案内図帳　昭和34年』（港区北部）P.29を見ると、一ツ木町に「引揚者寮」は見えないが、1号館、3号館、4号館と書かれている建物がある。
+また、『火災保険特殊地図　溜池・赤坂見附・青山御所・青山通り方面　昭和２５年（１９５０）～昭和３０年（１９５５）』を見ると、赤坂見附方面№15、№16、№17のそれぞれ１、３、４号館の場所は「都営住宅」とある。
+№15の都営住宅（1号館か）の隣は焼跡（２号館か）となっている。
+（2020年3月更新）</answer>
+			<crt-date>20190803</crt-date>
+			<solution>0</solution>
+			<keyword>引揚者（ヒキアゲ　シャ）</keyword>
+			<keyword>赤坂寮（アカサカ　リョウ）</keyword>
+			<res-type>文献紹介</res-type>
+			<con-type>郷土,その他</con-type>
+			<bibl>
+				<bibl-desc>港区史下巻東京都港区役所／編集東京都港区役所</bibl-desc>
+				<bibl-note>P.1426-1427</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>赤坂青山町連合会　創立５０周年記念誌記念誌発行編集委員会／編赤坂青山町会連合会</bibl-desc>
+				<bibl-note>P.134</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>東京都全住宅案内図帳　複製昭和３４年東京住宅協会／編東京住宅協会</bibl-desc>
+				<bibl-note>P.29</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>火災保険特殊地図昭和25年（1950）～昭和30年（1955）都市製図社</bibl-desc>
+				<bibl-note>№15、№16、№17</bibl-note>
+			</bibl>
+			<system>
+				<reg-date>20250314003006</reg-date>
+				<lst-date>20250314003006</lst-date>
+				<sys-id>1000364268</sys-id>
+				<lib-id>2300158</lib-id>
+				<lib-name>港区立三田図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000364268</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>博多港での引揚に関する資料はないか。</question>
+			<reg-id>福郷-224</reg-id>
+			<answer>（１）資料目録、機関・自治体史
+◆参考資料１『引揚援護の記録』［正］
+◆参考資料２『引揚援護の記録』続
+◆参考資料３『引揚援護の記録』続々　
+国が作成した引揚援護行政に関する記録集。資料・統計・重要年表・図版等あり。
+
+◆参考資料４『引揚げと援護三十年の歩み』
+終戦時から昭和五十一年までの概ね三十年にわたる援護行政の記録。付録として関連規則・通達、各種統計、年表（昭和二十年八月十五日から昭和五十一年十二月末日まで）等あり。
+
+◆参考資料５『博多港引揚資料目録』
+福岡市が収集した引揚資料の目録。項目別索引あり。
+
+以下の福岡市のホームページに「引揚港・博多について」あり。資料の一部がデジタル公開されている。
+◇参考URL１「引揚港・博多について」
+https://www.city.fukuoka.lg.jp/fukushi/somu/hikiage/1_1.html　（2024.06.16最終確認）
+（福岡市ホーム＞健康・医療・福祉＞福祉・障がい者＞戦没者遺族・戦傷病者等への援護＞引揚港・博多＞ 引揚資料検索（一覧））
+
+◆参考資料６『局史』
+博多引揚援護局の記録誌。p.20－26に「博多引揚援護局重要年表」あり。
+博多援護局戸畑出張所の「地方引揚援護局史」との合本。
+
+◆参考資料７『福岡市史』第5巻　昭和編後編（一）
+終戦から昭和四十年までの二十年間の福岡市史。
+p.417-505　第二編「引揚・復員等」　第一章「引揚、復員」、p.527-671　第三編「港湾」となっている。
+
+◆参考資料８『新修福岡市史』民俗編２
+p.221-246　第一部「人々」第七章「引揚者たち」となっている。
+
+◆参考資料９『福岡県社会福祉事業史』下巻
+p.5-33　第一章「戦後の混乱と応急援護対策」　第二節が「戦災者、引揚者等の応急救護」となっている。
+
+（２）　写真・記録・証言
+◆参考資料１０『博多港引揚資料展』　
+平成14（2002）年に福岡市総合図書館で開催された資料展示のパンフレット。付録として、「子どものためのリーフレット　引揚（ひきあげ）ってなんだろう？」が添付されている。
+
+◆参考資料１１『博多湾物語』創館３０周年記念誌
+能古博物館の創館３０周年記念誌。p.22～25に「未曽有の民族大移動　海外引き揚げの記憶」を掲載。
+
+◆参考資料１２『あれから七十年』博多港引揚を考える
+平成28（2016）年の博多港引揚パネル展の記録集。当時の写真や体験記がまとめられている。
+
+◆参考資料１３『あれから七十三年』十五人の戦後引揚体験記
+◆参考資料１４『あれから七十五年』戦後引揚と援護、二十三人の体験記
+◆参考資料１５『あれから七十六年』二十二人の戦後引揚体験記
+『あれから七十年』の出版を経て編纂された、引揚者や関係者の体験記。
+
+◆参考資料１６『ある戦後史の序章』MRU引揚医療の記録
+MRU（メディカル・レリーフ・ユニオン）の引揚医療援護活動の記録。
+
+◆参考資料１７『聖福寮の子どもたち』
+聖福寮の寮母として引揚孤児援護に携わった石賀信子氏が書いた絵本。
+
+◆参考資料１８『いづみのほとりに』ひとつの戦後史
+「聖福寮」を前身とする「いづみ保育園」は昭和４０年３月に足掛け２０年の歴史を閉じました。聖福寮の設立から保育園閉園まで、関係者や卒園生たちの記録。卒業生・職員名簿、年表等も掲載あり。
+
+◆参考資料１９『戦後50年引揚げを憶う』アジアの友好と平和を求めて
+平成４年に発足した「引揚げ港・博多を考える集い」が収集した体験者の手記。巻末に「集い」の活動年表や「収容施設配置図」、「引揚げ問題関係資料一覧」等あり。
+
+◆参考資料２０『戦後50年引揚げを憶う』続
+性被害に遭った引揚女性を治療したとされる「二日市保養所」に関する証言や、新聞の引揚特集記事の掲載あり。
+
+◆参考資料２１『日本に引揚げた人々』博多港引揚者・援護者聞書
+２名の引揚者、３名の引揚援護者からの談話聞書がまとめられている。
+
+◆参考資料２２『博多港引揚者入院記録』国立筑紫病院患者名簿から
+外地からの復員傷病兵や引揚邦人患者を収容した国立筑紫病院の患者名簿をもとに、引揚船ごとに収容した患者の様子や治療の記録が記されている。
+
+◆参考資料２３『博多港よ』「博多港引揚懇親会」アンケート集
+博多港開港百周年記念事業の一環として福岡市が開催した「引揚港“はかた”を偲ぶ集い」及びその前夜祭的イベントの「博多港引揚懇親会」に関する記録集。
+
+◆参考資料２４『博多港引揚』
+博多港引揚に関する記録写真集。「引揚げ港・博多を考える集い」の活動も紹介。
+
+◆参考資料２５『忘却の引揚げ史』泉靖一と二日市保養所
+「二日市保養所」、「聖福寮」の実態と、それらを作った文化人類学者・泉靖一らの功績が描かれている。　巻末に「年表で見る「引揚港博多」の戦前戦後」あり。
+
+◆参考資料２６『水子の譜』引揚孤児と犯された女たちの記録
+引揚者医療孤児施設「聖福寮」、引揚げ女性の治療施設「二日市保養所」に関するルポタージュ。
+巻末に「聖福寮在籍者一覧」あり。
+
+◆参考資料２７『米軍が写した終戦直後の福岡県』　
+『進駐軍が写した フクオカ戦後写真集』(西図協出版 1983年刊)の再版。終戦直後の福岡の町並みや人々の記録写真。目次に「引揚」の項あり、p50から引揚者の写真あり。
+
+その他、博多港と満州に関する資料
+◆参考資料２８『博多港の歩み』
+◆参考資料２９『博多港と満州国』
+◆参考資料３０『博多港と東部満州』
+◆参考資料３１『博多港と北支並満州国錦州熱河両省』</answer>
+			<crt-date>20240616</crt-date>
+			<solution>0</solution>
+			<keyword>博多港　引揚　満州引揚　福音　聖福寮　いづみ保育園　二日市保養所</keyword>
+			<keyword>国立筑紫病院</keyword>
+	<class type="NDC" version="10">369</class>
+			<res-type>文献紹介</res-type>
+			<con-type>郷土</con-type>
+			<bibl>
+				<bibl-desc>1 引揚援護の記録  [正]　引揚援護庁長官官房総務課記録係／編集　引揚援護庁　1950</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>2 引揚援護の記録  続　厚生省引揚援護局総務課記録係／編集　厚生省　1955</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>3 引揚援護の記録  続々　厚生省援護局庶務課記録係／編集　厚生省　1963</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>4 引揚げと援護三十年の歩み　厚生省援護局／編集　ぎょうせい　1978</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>5 博多港引揚資料目録　博多港引揚資料目録　　福岡市保健福祉局総務部地域福祉課／編集　福岡市保健福祉局総務部地域福祉課　2001.1</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>6 局史　博多引揚援護局局史係／編纂　ゆまに書房　2001.5</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>7 福岡市史  第5巻　福岡市　福岡市　1970</bibl-desc>
+				<bibl-note>p.417-505,p.527-671</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>8 新修福岡市史  民俗編2　福岡市史編集委員会／編集　福岡市　2015.3</bibl-desc>
+				<bibl-note>p.221-246</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>9 福岡県社会福祉事業史  下巻　福岡県社会福祉協議会／編集　福岡県社会福祉協議会　1982</bibl-desc>
+				<bibl-note>p.5-33</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>10 博多港引揚資料展　福岡市保健福祉局総務課／編集　福岡市保健福祉局総務課　c2006</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>11 博多湾物語　西牟田 耕治／編　亀陽文庫・能古博物館　[2019.8]</bibl-desc>
+				<bibl-note>p.22-25</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>12 あれから七十年　引揚げ港・博多を考える集い／著　図書出版のぶ工房　2017.8</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>13 あれから七十三年　引揚げ港・博多を考える集い／編纂　図書出版のぶ工房　2018.6</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>14 あれから七十五年　引揚げ港・博多を考える集い／編纂　図書出版のぶ工房　2020.10</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>15 あれから七十六年　引揚げ港・博多を考える集い／編纂　図書出版のぶ工房　2021.12</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>16 ある戦後史の序章　西日本図書館コンサルタント協会／編　西日本図書館コンサルタント協会　1980.8</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>17 聖福寮の子どもたち　いしが のぶこ／文　石風社　1989.8</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>18 いづみのほとりに　一粒のひまわりの種/編集　一粒のひまわりの種　1978.12</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>19 戦後50年引揚げを憶う　引揚げ港・博多を考える集い編集委員会／編　引揚げ港・博多を考える集い編集委員会　1995</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>20 戦後50年引揚げを憶う  続　引揚げ港・博多を考える集い編集委員会／編　引揚げ港・博多を考える集い編集委員会　1998.7</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>21 日本に引揚げた人々　高杉 志緒／著　図書出版のぶ工房　2011.12</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>22 博多港引揚者入院記録　安陪 光正／著　[安陪光正]　2009.8</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>23 博多港よ　引揚げ港・博多を考える集い　2000.7</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>24 博多港引揚　引揚げ港・博多を考える集い／監修　図書出版のぶ工房　2011.12</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>25 忘却の引揚げ史　下川 正晴／著　弦書房　2017.8</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>26 水子の譜　坪 隆／著　現代史出版会　1979.8</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>27 米軍が写した終戦直後の福岡県　木村 秀明／編集　引揚げ港・博多を考える集い編集委員会　1999.11</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>28 博多港の歩み　福岡市港湾局／編集　福岡市　1969.10</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>29 博多港と満州国　福岡市役所産業課／[編]　福岡市　1937.2</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>30 博多港と東部満州　福岡市役所／[編]　福岡市　1943.6</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>31 博多港と北支並満州国錦州熱河両省　福岡市役所産業課／[編]　福岡市　1939.4</bibl-desc>
+			</bibl>
+			<ans-proc>自館検索。参考資料１ー２７に記載を確認。
+その他、博多港と満州に関する参考資料２８-３１あり。</ans-proc>
+			<ptn-type>社会人</ptn-type>
+			<system>
+				<reg-date>20240727092522</reg-date>
+				<lst-date>20241227165542</lst-date>
+				<sys-id>1000353672</sys-id>
+				<lib-id>2110014</lib-id>
+				<lib-name>福岡県立図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000353672</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>明治～大正時代における、高崎から台湾への移住、もしくは引揚者について。</question>
+			<reg-id>0131224315</reg-id>
+			<answer>以下、当館所蔵の参考文献になります。
+
+群馬県復員援護史 p.52-56
+　本県出身者の主な部隊別の復員状況(部隊名、人員、復員年月日、上陸地)が記載されている。</answer>
+			<crt-date>20150920</crt-date>
+			<solution>0</solution>
+			<keyword>引揚者問題</keyword>
+			<keyword>引揚者</keyword>
+			<keyword>高崎市</keyword>
+			<keyword>台湾</keyword>
+	<class type="NDC" version="9">369</class>
+			<res-type>文献紹介</res-type>
+			<con-type>郷土</con-type>
+			<bibl>
+				<bibl-desc>群馬県県民生活部世話係 編 , 群馬県. 群馬県復員援護史. 群馬県, 1974.
+http://iss.ndl.go.jp/books/R100000002-I000001175581-00</bibl-desc>
+				<bibl-note>当館資料番号 110390549</bibl-note>
+			</bibl>
+			<system>
+				<reg-date>20151029112947</reg-date>
+				<lst-date>20151030084118</lst-date>
+				<sys-id>1000183033</sys-id>
+				<lib-id>2310031</lib-id>
+				<lib-name>高崎市立中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000183033</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>旧満州引揚者の名簿はないか。</question>
+			<reg-id>愛知県図-00236</reg-id>
+			<answer>当館の所蔵資料を調べたところ、つぎの資料に、愛知県出身者の名簿が載っていました。
+資料１　p49-83
+「義勇隊開拓団名簿」が掲載されています。
+資料２　p150-156
+「小林中隊名簿」が掲載されています。
+資料３　p162-171
+「中島中隊名簿」が掲載されています。
+
+　ほかに、『満州移民関係資料集成　全４０巻、別冊』（不二出版）、『満州開拓史』（満洲開拓史刊行会）、『死の逃避行　満州開拓団２７万人』（富士書苑）等を所蔵していますが、引揚者の名簿は見つかりませんでした。
+　県によっては、『長野県満州開拓史　名簿編』（長野県開拓自興会満州開拓史刊行会）等、開拓団、引揚者についてまとめた資料がありますが、当館では所蔵していません。　
+　防衛省防衛研究所史料閲覧室（東京都目黒区中目黒2-2-1　03-3792-1093）が、厚生省復員局史料を所蔵、公開しているようです。</answer>
+			<crt-date>20080820</crt-date>
+			<solution>0</solution>
+			<keyword>満州</keyword>
+			<keyword>引揚者</keyword>
+	<class type="NDC" version="9">334</class>
+	<class type="NDC" version="9">210</class>
+			<con-type>郷土</con-type>
+			<bibl>
+				<bibl-desc>１　『大陸に賭けた青春  愛知県送出義勇軍小史』　全国拓友連絡協議会愛知支部　1976.4</bibl-desc>
+				<bibl-note>1101465893</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>２　『若き日の思い出　満蒙開拓小林中隊史』　小林中隊孫呉会　1989.3</bibl-desc>
+				<bibl-note>1106271892</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>３　『満蒙愛知中隊　青春の記録』　尾三拓友会　1984.5</bibl-desc>
+				<bibl-note>1101505602</bibl-note>
+			</bibl>
+			<system>
+				<reg-date>20100401020042</reg-date>
+				<lst-date>20100402120125</lst-date>
+				<sys-id>1000065700</sys-id>
+				<lib-id>2110019</lib-id>
+				<lib-name>愛知県図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000065700</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>朝鮮からの引揚に関する資料を調べたい。</question>
+			<reg-id>2000-01-397</reg-id>
+			<answer>①『太平洋戦争図書目録2005-2015』p527-529　②『太平洋戦争図書目録1995-2004』p579-580　③『太平洋戦争図書目録45/94』p684-685　④『朝鮮終戦の記録資料編2・3』　⑤『朝鮮終戦の記録』p747-785,809-816　がある。</answer>
+			<crt-date>20180331</crt-date>
+			<solution>0</solution>
+			<keyword>引揚</keyword>
+	<class type="NDC">392</class>
+			<bibl>
+				<bibl-desc>①『太平洋戦争図書目録 2005-2015』日外アソシエーツ,2016年</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>②『太平洋戦争図書目録 1995-2004』日外アソシエーツ,2005年</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>③『太平洋戦争図書目録 45/94』日外アソシエーツ,1995年</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>④『朝鮮終戦の記録 資料編2・3』森田芳夫　巌南堂書店,1979.1980年</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>⑤『朝鮮終戦の記録』森田芳夫　巌南堂書店,1979年</bibl-desc>
+			</bibl>
+			<system>
+				<reg-date>20180522003006</reg-date>
+				<lst-date>20180522003006</lst-date>
+				<sys-id>1000236074</sys-id>
+				<lib-id>2310005</lib-id>
+				<lib-name>小平市中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000236074</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>舞鶴港に入った引揚船の名前を知りたい。</question>
+			<reg-id>2000-01-420</reg-id>
+			<answer>①『在外邦人引揚の記録』p202-207　②『引揚港舞鶴の記録』[都立]　③『舞鶴地方引揚援護局史』[都立]　がある。参考として「舞鶴引揚記念館」[http://m-hikiage-museum.jp/rental.html]　がある。</answer>
+			<crt-date>20180331</crt-date>
+			<solution>0</solution>
+			<keyword>引揚</keyword>
+	<class type="NDC">392</class>
+			<bibl>
+				<bibl-desc>①『在外邦人引揚の記録』奥村芳太郎編　毎日新聞社,1970年</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>②『引揚港舞鶴の記録』舞鶴市引揚港“まいづる&quot;を偲ぶ全国の集い実行委員会編　舞鶴市,1985年</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>③『舞鶴地方引揚援護局史』旧舞鶴地方引揚援護局編 厚生省,1961年</bibl-desc>
+			</bibl>
+			<system>
+				<reg-date>20180522003006</reg-date>
+				<lst-date>20180522003006</lst-date>
+				<sys-id>1000236076</sys-id>
+				<lib-id>2310005</lib-id>
+				<lib-name>小平市中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000236076</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>山梨県内の引揚者の記録はあるか</question>
+			<reg-id>9000002886</reg-id>
+			<answer>『山梨県終戦処理史』に、山梨県の引揚げの概況がある。</answer>
+			<crt-date>20030628</crt-date>
+			<keyword>引揚者</keyword>
+			<keyword>終戦</keyword>
+			<keyword>復員</keyword>
+			<keyword>第二次世界大戦</keyword>
+			<con-type>近代以降（明治以降）</con-type>
+			<bibl>
+				<bibl-desc>山梨県終戦処理史</bibl-desc>
+			</bibl>
+			<system>
+				<reg-date>20040306194439</reg-date>
+				<lst-date>20040306194439</lst-date>
+				<sys-id>1000001032</sys-id>
+				<lib-id>2110005</lib-id>
+				<lib-name>山梨県立図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000001032</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>函館に着いた引揚船から人々が下船している絵を描きたいが、引揚船の背景に函館山を描いてよいものかどうか迷っており、引揚船が函館のどこに着港したのか知りたい。
+函館に着いた引揚船や引揚船からの下船風景の写真など参考になる資料はないか。</question>
+			<reg-id>2023-0089</reg-id>
+			<answer>調査資料『函館引揚援護局史』巻頭収録地図「函舘引揚援護局関係施設鳥観図」と巻頭収録写真「國旗は埠頭に翻る－感激の上陸－」・「埠頭上陸所」・「任務を終えて又更に－引揚船德壽丸－」、「（附図第一）函館引揚援護局關係施設一略圖」とそのほか本文記述、「Tiatiaの子　国後〜岩手　12人家族の物語　トピックス　上陸の地、函館１　西埠頭と検疫所」の情報を照らし合わせてみると、「函舘引揚援護局関係施設鳥観図」の埠頭上陸所前に描かれている船と同じ位置に引揚船が着港したと推測される。
+また、『函館　5万分の1地形図函館６号（共１４面）』、「国際日本文化研究センター　所蔵地図データベース」＞『函館市明細圖（昭和10年）』で着工位置を確認すると、引揚船から下船する人々を描く場合、どの角度から描くかにもよるが、引揚船の背景に函館山を描くことは難しいと思われる。
+
+『函館引揚援護局史』
+巻頭収録地図「函舘引揚援護局関係施設鳥観図」
+巻頭収録写真「國旗は埠頭に翻る－感激の上陸－」「埠頭上陸所」「任務を終えて又更に－引揚船德壽丸－」「父歸る」「今ぞ踏む祖國の土」あり。
+ｐ20「三、一般業務経過　昭和二十、二十一年（20）感激の祖国上陸－入寮－歸郷」に「雲仙丸は八時に西濱海岸に接岸、…歸還者はそれぞれに上陸所における諸般の所定手續を終了し、それから援護團體の手厚い接待を受けた。」とあり。
+p149「第三　施設　八、其他の施設　Ａ、一、名稱　埠頭上陸所　二、位置　西濱岸壁」とあり。
+p150～151の間の挟み込み図「（附図第一）函館引揚援護局關係施設一略圖」埠頭上陸所あり。
+
+『引揚援護の記録』
+巻頭収録写真「上陸」
+『函館引揚援護局史』巻頭収録写真「國旗は埠頭に翻る－感激の上陸－」と同一写真。
+
+『望郷樺太』
+p203『函館引揚援護局史』巻頭収録写真「任務を終えて又更に－引揚船德壽丸－」と同一写真あり。
+
+『われらの北方四島　戦後編』千島歯舞諸島居住者連盟 著者　千島歯舞諸島居住者連盟　1995.03
+ｐ333写真「引揚船　德寿丸　函館埠頭」あり。『函館引揚援護局史』巻頭収録写真「任務を終えて又更に－引揚船德壽丸－」と同一写真。
+
+『函館　5万分の1地形図函館６号（共１４面）』
+
+【インターネット情報】
+「Tiatiaの子　国後〜岩手　12人家族の物語　トピックス　上陸の地、函館１　西埠頭と検疫所」
+https://children.tiatia.jp/2019/06/23/%E4%B8%8A%E9%99%B8%E3%81%AE%E5%9C%B0%E3%80%81%E5%87%BD%E9%A4%A8%EF%BC%91%E3%80%80%E4%B8%8A%E9%99%B8%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AF%E3%80%8C%E8%A5%BF%E5%9F%A0%E9%A0%AD%E3%80%8D/
+『函館引揚援護局史』と『千島教育回想録』から検証し、引揚船は埠頭上陸所に上陸したとの記述あり。
+
+「函館市史デジタル版　通説編第4巻　第6編　戦後の函館の歩み　樺太・千島からの引揚げ状況　P98－P99」
+https://archives.c.fun.ac.jp/hakodateshishi/tsuusetsu_04/shishi_06-01/shishi_06-01-01-04-04.htm
+写真「引揚第1船の入港記事（昭和21年12月6日付け「道新」）」あり。函館山と引揚船の位置関係は確認できず。
+
+「国際日本文化研究センター　所蔵地図データベース」『函館市明細圖（昭和10年）』
+https://lapis.nichibun.ac.jp/chizu/zoomify/mapview.php?m=002424547_o</answer>
+			<crt-date>20231220</crt-date>
+			<solution>0</solution>
+			<keyword>引揚船</keyword>
+			<keyword>引揚援護</keyword>
+			<keyword>函館港</keyword>
+			<keyword>写真</keyword>
+	<class type="NDC" version="8">369</class>
+	<class type="NDC" version="8">211</class>
+			<res-type>事実調査</res-type>
+			<bibl>
+				<bibl-desc>『函館引揚援護局史』函館引揚援護局 編者　函館引揚援護局　1950.02</bibl-desc>
+				<bibl-note>369.37/H18　閉架一般　000002429</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』引揚援護庁 編者　引揚援護庁　1950.03</bibl-desc>
+				<bibl-note>369.37/H57/1　閉架一般　000002424</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『望郷樺太』望郷樺太編纂委員会 編者　国書刊行会　1979.05</bibl-desc>
+				<bibl-isbn>4336005850</bibl-isbn>
+				<bibl-note>229/B63　開架写真集　000020215</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『われらの北方四島　戦後編』千島歯舞諸島居住者連盟 著者　千島歯舞諸島居住者連盟　1995.03</bibl-desc>
+				<bibl-note>211.9/C48　閉架一般　000027579</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『函館　5万分の1地形図函館　６号（共１４面）』</bibl-desc>
+				<bibl-note>M11.027-06　閉架地図　300002148</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>「Tiatiaの子　国後〜岩手　12人家族の物語　トピックス　上陸の地、函館１　西埠頭と検疫所」
+https://children.tiatia.jp/2019/06/23/%E4%B8%8A%E9%99%B8%E3%81%AE%E5%9C%B0%E3%80%81%E5%87%BD%E9%A4%A8%EF%BC%91%E3%80%80%E4%B8%8A%E9%99%B8%E3%81%97%E3%81%9F%E3%81%AE%E3%81%AF%E3%80%8C%E8%A5%BF%E5%9F%A0%E9%A0%AD%E3%80%8D/</bibl-desc>
+				<bibl-note>2024/1/11確認</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>「函館市史デジタル版　通説編第4巻　第6編　戦後の函館の歩み　樺太・千島からの引揚げ状況　P98－P99」
+https://archives.c.fun.ac.jp/hakodateshishi/tsuusetsu_04/shishi_06-01/shishi_06-01-01-04-04.htm</bibl-desc>
+				<bibl-note>2024/1/11確認</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>「国際日本文化研究センター　所蔵地図データベース」『函館市明細圖（昭和10年）』
+https://lapis.nichibun.ac.jp/chizu/zoomify/mapview.php?m=002424547_o</bibl-desc>
+				<bibl-note>2024/1/11確認</bibl-note>
+			</bibl>
+			<pre-res>『函館引揚援護局史』函館引揚援護局 編者　函館引揚援護局　1950.02（000002429）
+巻頭収録地図「函舘引揚援護局関係施設鳥観図」を見ると、船の背景には山は映り込まないように思われるとのこと。</pre-res>
+			<note>【調査済】
+『引揚援護の記録　続』厚生省引揚援護局 編者　厚生省　1955.03（000002425）
+『写真集明治大正昭和函館』須藤隆仙 編著者　国書刊行会　1978.09（060006515）
+『目で見る函館のうつりかわり』函館市総務部市史編さん事務局 編　函館市　1972.08（000059451）
+『ふるさと回想写真集　函館市市制施行八〇周年記念』北海道写真史料保存会 編者　北海道写真史料保存会（000046355）
+『はこだて写真帖』北海道新聞社 編　北海道新聞社　2010.12（060006499）
+『函館市の昭和』いき出版　2012.12（060005325）</note>
+			<ptn-type>社会人　団体</ptn-type>
+			<system>
+				<reg-date>20231221124511</reg-date>
+				<lst-date>20260125154018</lst-date>
+				<sys-id>1000343703</sys-id>
+				<lib-id>4100011</lib-id>
+				<lib-name>昭和館　図書室</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000343703</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>戦後満州からの引揚げ者たちが帰国した佐世保の引揚げ港の場所が知りたい。</question>
+			<reg-id>20140131</reg-id>
+			<answer>館内資料をあたったが該当するものが見つからず。インターネットで検索・参照。『ながさき歴史・文化ネット』に掲載あり。それによると、
+太平洋戦争後引揚者たちが就いた港の一つは、佐世保市浦頭(うらがしら)港とあり。現在公園として整備され引揚記念資料館もあります。</answer>
+			<crt-date>20140131</crt-date>
+			<solution>0</solution>
+			<keyword>引揚者問題</keyword>
+	<class type="NDC">210</class>
+			<res-type>事実調査</res-type>
+			<bibl>
+				<bibl-desc>http://nagasaki-bunkanet.jp/institution/%E6%B5%A6%E9%A0%AD%E5%BC%95%E6%8F%9A%E8%A8%98%E5%BF%B5%E5%B9%B3%E5%92%8C%E5%85%AC%E5%9C%92%E3%80%80%E5%BC%95%E6%8F%9A%E8%A8%98%E5%BF%B5%E8%B3%87%E6%96%99%E9%A4%A8/　（ながさき歴史・文化ネット）</bibl-desc>
+			</bibl>
+			<ptn-type>個人</ptn-type>
+			<system>
+				<reg-date>20181209003006</reg-date>
+				<lst-date>20181209003006</lst-date>
+				<sys-id>1000247902</sys-id>
+				<lib-id>2310080</lib-id>
+				<lib-name>佐賀市立図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000247902</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>【引揚船について】昭和22年5月に樺太から小樽に着いた引揚船大隅丸について知りたい。</question>
+			<reg-id>泉野-503048</reg-id>
+			<answer>分類210.7、369.37、船舶関係の在架資料を調べたが、該当の記載はなかった。
+レファ協で「樺太　引揚」で検索し、金沢海みらい図書館所蔵の『樺太終戦史』(519163499)　樺太終戦史刊行会／編　全国樺太連盟　1973年　に、樺太から引き揚げた船の、日付・船名・人数・入港などが一覧があるととのことなので、予約で取り寄せてみていただくことになった。
+Googleで「大隅丸　引揚」で検索すると、函館市中央図書館のデジタル資料館に大隅丸の写真（昭和21年受付）がヒットした。
+タブレットを持参されていたので、検索の仕方等アドバイスした。
+国立国会図書館や国立公文書館に記録があるかもしれない。</answer>
+			<crt-date>20220331</crt-date>
+			<solution>0</solution>
+			<keyword>引揚船　大隅丸</keyword>
+	<class type="NDC" version="10">369</class>
+			<system>
+				<reg-date>20220902003025</reg-date>
+				<lst-date>20220902003025</lst-date>
+				<sys-id>1000320793</sys-id>
+				<lib-id>2310230</lib-id>
+				<lib-name>金沢市図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000320793</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>「ソ連地区引揚米ソ協定」成立にあたっての交渉の経緯を知りたい。</question>
+			<reg-id>K19-004</reg-id>
+			<answer>『シベリア抑留関係資料集成』（富田武・長勢了治編、みすず書房、2017年）に、年代が明記された上で関係資料が収集されており(p.489～）、解題（p.xxx）に経緯に該当する記述が見付かった。
+また、『関東軍兵士はなぜシベリアに抑留されたか : 米ソ超大国のパワーゲームによる悲劇』（エレーナ・カタソノワ著、社会評論社、2004）にも、一部記述が見付かった（p.58～）。</answer>
+			<crt-date>20200620</crt-date>
+			<solution>0</solution>
+			<keyword>ソ連地区引揚米ソ協定</keyword>
+			<keyword>引揚援護</keyword>
+			<keyword>シベリア抑留</keyword>
+			<keyword>日ソ戦争</keyword>
+	<class type="NDC">210</class>
+	<class type="NDC">369</class>
+			<res-type>事実調査　文献紹介</res-type>
+			<bibl>
+				<bibl-desc>『シベリア抑留関係資料集成』（富田武・長勢了治編、みすず書房、2017）</bibl-desc>
+				<bibl-isbn>9784622085157</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>『関東軍兵士はなぜシベリアに抑留されたか : 米ソ超大国のパワーゲームによる悲劇』（エレーナ・カタソノワ著、社会評論社、2004）</bibl-desc>
+				<bibl-isbn>4784513108</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』（引揚援護庁長官官房総務課記録係編集、引揚援護庁、1950）</bibl-desc>
+			</bibl>
+			<ans-proc>１．リサーチ・ナビで、キーワード「米ソ協定」を検索したところ、検索結果の「本」カテゴリにヒットした文献の中に『シベリア抑留関係資料集成』があった。
+当館所蔵の該当図書について、目次で内容を確認したところ、年代が明記された上で資料が収集されており(pp.489～）、解題（pp.xxx）に経緯に該当する記述が見付かった。
+
+２．上記の図書を書架で確認した際、近くに配架されていた『関東軍兵士はなぜシベリアに抑留されたか』を確認したところ、関連する記述が見付かった（pp.58～）。
+
+３．インターネットでキーワード「ソ連地区引揚米ソ協定」を検索したところ、協定の全文を公開しているHPが見つかった。
+そのHPに出典として”引揚援護庁「引揚援護の記録」　昭和25年3月31日”が紹介されており、当館に所蔵のある『引揚援護の記録』（引揚援護庁長官官房総務課記録係編集、引揚援護庁、1950年）を確認したところ、条文が掲載されていた。</ans-proc>
+			<ptn-type>学生</ptn-type>
+			<system>
+				<reg-date>20200219125306</reg-date>
+				<lst-date>20200622095310</lst-date>
+				<sys-id>1000274176</sys-id>
+				<lib-id>3310012</lib-id>
+				<lib-name>立命館大学図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000274176</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>引揚列車の時刻表はないか。当時は「引揚快速」などと呼ばれていた。博多から出ていたのではないか。</question>
+			<reg-id>福参-1174</reg-id>
+			<answer>◆参考資料1『15歳の機関助士 』p.217に
+「戦後の1年くらいは、引揚者専用列車も毎日、定期的に走っていた。中国大陸や南方からの引揚者や復員者が上陸する九州の港から東京までの列車で、列車番号は8000番代だった。」
+の記述あり。
+
+◆参考資料2『日本国有鉄道百年史』11　p.150-151に
+「外地からの復員（中略）これに対する陸上輸送力は20年11月から数本の引揚列車を運転していたが，21年2月に，その後の配布計画において（中略）3月中旬から配船計画を変更した。21年4月からは名古屋港が揚陸地に指定され，西日本地区受け入れ分を移したが，満州からの引揚開始，浦賀港のコレラ指定港化に伴い，受入れの重点は再度九州地区に移った。21年2月以降の山陽・東海道線関係の復員・引揚列車には定期列車9往復，不定期および臨時列車19往復を充当した。」
+の記述あり。
+
+◆参考資料3『局史』p.149に
+「列車は常時不定期臨時列車であり、客貨車混成であって、殊に無蓋車が多く、本土方面門司行二本（一日平均二千名）であった。長崎、佐世保方面は一般列車を使用した。発車時刻は殆ど夜半であったため、引揚者及び係員の苦労は想像以上であった。十一月に入り一般邦人の引揚が開始された。（中略）二十一年に入り臨時列車は定期となり、品川行一、大阪行一、門司行二本に増発され、鉄道輸送業務は、漸く軌道に乗った。（中略）四月には大阪行一、門司行二は廃止となり、新たに上野行が運行された。五月より品川行は廃止となり、東京行が配車になった。（中略）二十三年に入り引揚も愈々閑散となり現在では臨時列車の上野行一、東京行一の二本となっている。」
+の記述あり。
+
+◆参考資料3『局史』p.399に
+「引揚業務が閑散期に入ったので、従来引揚列車として使用していた八〇一二列車（南風崎―上野）が昭和二十三年六月三十日列車ダイヤ改正により姿を消し、七月一日より二〇二四列車（長崎―東京）が引揚列車として指定されたが、同列車は準急で南風崎駅に停車しないので、船舶又は自動車で引揚者を早岐まで送り、早岐駅で二〇二四列車に乗せることとし、輸送人数に応じて車両を確保するために輸送計画表を長崎管理部、及び関係方面に提出することになった。二十四年八月、台湾引揚者輸送の時は、佐賀県下の風水害により佐世保線、長崎本線が不通になり、出発が延期された。二十四年九月十五日から、二〇二四列車は廃止され、新たに急行四四列車（長崎―東京）が設けられ、引揚者輸送も同列車によることになった。二十四年十二月一日から、四四列車は博多、東京間となり、長崎発東京ゆき急行は四列車となったが、四四列車、四列車ともに、引揚者の輸送方法は二〇二四列車の場合と同一であった。」
+の記述あり。
+
+◆参考資料4『鉄道ピクトリアル』２０１５年９月号　６５巻９号 のp.33に「佐世保引揚援護局史」下巻を出典とした「佐世保引揚援護局　鉄道輸送変遷表」あり。
+また、「南風崎駅は太平洋戦争終戦直後の1945(昭和20)年10月から約4年半にわたって、海外からの復員者や引揚者を故郷に運ぶ復員・引揚列車が発着していたことで知られており」の記述あり。
+
+◆参考資料5『時刻表 復刻版 １９４７（昭和２２）年６月　２３巻６号（通巻２５５号）』p.109に、南風崎発上野、東京行臨時列車の記載あり。
+
+◆参考資料6『時刻表 復刻版 １９４７（昭和２２）年１１月　２３巻１２号（通巻２６１号）』ｐ.31に、南風崎発上野、東京行臨時列車の記載あり。</answer>
+			<solution>0</solution>
+			<keyword>引揚列車</keyword>
+			<keyword>列車</keyword>
+			<keyword>時刻表</keyword>
+			<keyword>戦後</keyword>
+			<keyword>鉄道</keyword>
+			<keyword>博多</keyword>
+			<keyword>南風崎</keyword>
+	<class type="NDC" version="10">686</class>
+			<res-type>文献紹介　事実調査</res-type>
+			<bibl>
+				<bibl-desc>川端 新二 ／著. 15歳の機関助士. 交通新聞社, 2012.12. p. 217</bibl-desc>
+				<bibl-note>当館請求記号 536/1/46, 当館資料番号 1107836938</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>日本国有鉄道 ／[編]. 日本国有鉄道百年史 11. 日本国有鉄道, 1973. p. 150-151</bibl-desc>
+				<bibl-note>当館請求記号 /686/21/S6-11, 当館資料番号 1101672186</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>佐世保引揚援護局局史係 ／編集. 局史 上巻. ゆまに書房, 2002.1. p. 149,p.399</bibl-desc>
+				<bibl-note>当館請求記号 /369/37/S96-10, 当館資料番号 1105364832</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>鉄道ピクトリアル ２０１５年９月号　６５巻９号. 鉄道図書刊行会. p. 33</bibl-desc>
+				<bibl-note>当館請求記号 /M/T/ 1775, 当館資料番号 1207646761</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>時刻表 復刻版 １９４７（昭和２２）年６月　２３巻６号（通巻２５５号）. 日本交通公社. p. 109</bibl-desc>
+				<bibl-note>当館請求記号 /M/T/ 778, 当館資料番号 1203054897</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>時刻表 復刻版 １９４７（昭和２２）年１１月　２３巻１２号（通巻２６１号）. 日本交通公社. p. 31</bibl-desc>
+				<bibl-note>当館請求記号 /M/T/ 778, 当館資料番号 1203054911</bibl-note>
+			</bibl>
+			<ans-proc>〇「引揚　鉄道」でグーグルブックス検索→参考文献1が見つかる
+
+〇「引揚　博多　列車」でグーグルブックス検索→参考文献2,3が見つかる
+
+○自館OPACで「戦後　鉄道」で雑誌検索、参考文献4,5が見つかる</ans-proc>
+			<ptn-type>社会人</ptn-type>
+			<system>
+				<reg-date>20210430143829</reg-date>
+				<lst-date>20210430144402</lst-date>
+				<sys-id>1000297727</sys-id>
+				<lib-id>2110014</lib-id>
+				<lib-name>福岡県立図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000297727</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>戦後、博多湾引揚の様子がわかる写真がみたい</question>
+			<reg-id>2020-8.7</reg-id>
+			<answer>■以下の図書を案内
+『遙かなる中国大陸写真集　3　敗戦・引揚げの慟哭』
+（飯山 達雄／著　国書刊行会　1979年）
+『博多港引揚　九州アーカイブズ』
+（引揚げ港・博多を考える集い／監修　図書出版のぶ工房　2011年）
+『米軍が写した終戦直後の福岡県』
+（木村 秀明／編著　引揚港・博多を考える集い　1999年）ｐ54～
+『ふくおか歴史散歩　第5巻』
+（福岡市市長室広報課／編　1996年）ｐ198
+『ふるさと一〇〇年　福岡市市制一〇〇周年記念』
+（福岡市　1989年）ｐ107
+『あれから七十年　博多港引揚を考える　九州アーカイブズ』
+（引揚げ港・博多を考える集い／著　高杉 志緒／監修・著　
+　図書出版のぶ工房　2017年）ｐ50～</answer>
+			<keyword>引揚げ</keyword>
+			<keyword>福岡</keyword>
+			<keyword>博多湾</keyword>
+			<keyword>戦後</keyword>
+	<class type="NDC">210</class>
+	<class type="NDC">219</class>
+	<class type="NDC">369</class>
+			<res-type>所蔵調査</res-type>
+			<con-type>郷土</con-type>
+			<bibl>
+				<bibl-desc>飯山達雄著 , 飯山, 達雄. 敗戦・引揚げの慟哭. 国書刊行会, 1979. (遥かなる中国大陸写真集, 3)
+https://iss.ndl.go.jp/books/R100000096-I011203367-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>引揚げ港・博多を考える集い 監修 , 引揚げ港博多を考える集い. 博多港引揚. 図書出版のぶ工房, 2011. (九州アーカイブズ ; A)
+https://iss.ndl.go.jp/books/R100000002-I023267993-00</bibl-desc>
+				<bibl-isbn>9784901346306</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>木村秀明 編集 , 木村, 秀明. 米軍が写した終戦直後の福岡県. 引揚げ港・博多を考える集い編集委員会, 1999.
+https://iss.ndl.go.jp/books/R100000001-I054266624-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>福岡市市長室広報課／編 , 福岡市市長室広報課. ふくおか歴史散歩 第５巻. 福岡市, 1996.
+https://iss.ndl.go.jp/books/R100000001-I021391037-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>ふるさと一〇〇年 : 福岡市市制一〇〇周年記念. 福岡市, 1989.
+https://iss.ndl.go.jp/books/R100000001-I005705223-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>引揚げ港・博多を考える集い著 ; 高杉志緒監修・著 , 引揚げ港・博多を考える集い , 高杉, 志緒. あれから七十年. 図書出版のぶ工房, 2017. (九州アーカイブズ, B)
+https://iss.ndl.go.jp/books/R100000096-I006036033-00</bibl-desc>
+				<bibl-isbn>9784901346313</bibl-isbn>
+			</bibl>
+			<ptn-type>社会人</ptn-type>
+			<system>
+				<reg-date>20200823161322</reg-date>
+				<lst-date>20200908155123</lst-date>
+				<sys-id>1000286182</sys-id>
+				<lib-id>2210003</lib-id>
+				<lib-name>福岡市総合図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000286182</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>朝鮮からの引揚に関する高山の地域資料を探している。戦後の引揚者の証言なども合わせて。</question>
+			<reg-id>2025-28</reg-id>
+			<answer>『高山市民時報　縮刷版1』p195,204,206,208,210,219
+「引揚げ再開」「引揚者関係の家庭を訪ねて①～④」「引揚者を無料診療」「引揚者二人」「引揚者住宅十四戸建つ」の記事が掲載
+『寿光』
+長寿会がまとめた短歌やエッセイが多数掲載されており、戦争についての記述もあった。</answer>
+			<crt-date>20251128</crt-date>
+			<solution>0</solution>
+			<keyword>引揚</keyword>
+			<keyword>朝鮮</keyword>
+			<keyword>満州</keyword>
+			<keyword>戦争</keyword>
+			<res-type>文献紹介　所蔵調査</res-type>
+			<con-type>歴史</con-type>
+			<bibl>
+				<bibl-desc>高山市連合長寿会／編集. 寿光. 高山市連合長寿会.</bibl-desc>
+				<bibl-note>自館請求記号 379ジ　第3号(1978年)～第41号(2016年)所蔵あり</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>高山市連合長寿会／編集. 寿光. 高山市連合長寿会. (寿光)</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>高山市民時報 総目次編(昭23)-(昭43) 縮刷版. 高山市民時報社.
+https://ndlsearch.ndl.go.jp/books/R100000002-I000000058880-i8489566</bibl-desc>
+				<bibl-isbn>4-924732-25-7</bibl-isbn>
+				<bibl-note>自館請求記号 071ﾀ, 自館資料番号 119387223</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>高山市民時報 19480300-19511200 縮刷版. 高山市民時報社, 1948-1951.
+https://ndlsearch.ndl.go.jp/books/R100000002-I000000058880-i8489604</bibl-desc>
+				<bibl-note>縮刷版1　昭和23～24年</bibl-note>
+			</bibl>
+			<ans-proc>参考資料1『高山市民時報　縮刷版　総目次編』
+目次の中から「引揚」を含む見出しを探した。 (p5,10)</ans-proc>
+			<ptn-type>社会人</ptn-type>
+			<system>
+				<reg-date>20251128200018</reg-date>
+				<lst-date>20260206141345</lst-date>
+				<sys-id>1000377124</sys-id>
+				<lib-id>2300162</lib-id>
+				<lib-name>高山市図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000377124</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>在外邦人の引揚の様子を写真で見たい。</question>
+			<reg-id>MYG-REF-180033</reg-id>
+			<answer>以下の資料を御案内します。※【　】内は当館請求記号です。
+
+資料1 飯山達雄 写真・文『小さな引揚者』草土文化, 1985【369.37/イ2】
+資料2 浅野豊美 監修・解説, 明田川融 訳『故郷へ』 現代史料出版, 2005【369.37/059】
+資料3 奥村芳太郎 編『在外邦人引揚の記録』 毎日新聞社, 1970【369.37/700/タ】</answer>
+			<crt-date>20160628</crt-date>
+			<solution>0</solution>
+			<keyword>引き揚げ</keyword>
+			<keyword>戦災</keyword>
+	<class type="NDC" version="9">369</class>
+			<res-type>文献紹介</res-type>
+			<con-type>その他</con-type>
+			<note>社会人</note>
+			<system>
+				<reg-date>20180713003003</reg-date>
+				<lst-date>20180713003003</lst-date>
+				<sys-id>1000238482</sys-id>
+				<lib-id>2110032</lib-id>
+				<lib-name>宮城県図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000238482</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>引揚船「白龍丸」が昭和22年１月に函館に到着した日を知りたい。</question>
+			<reg-id>2023-0088</reg-id>
+			<answer>以下の資料を紹介。
+
+『函館引揚援護局史』
+ｐ40「白龍丸は（1月）12日、･･･揚陸を終了。」
+ｐ153「白龍丸　入港月日　1.5」</answer>
+			<crt-date>20231220</crt-date>
+			<solution>0</solution>
+			<keyword>函館</keyword>
+			<keyword>引揚げ</keyword>
+			<keyword>白龍丸</keyword>
+	<class type="NDC" version="8">369</class>
+			<res-type>事実調査</res-type>
+			<bibl>
+				<bibl-desc>『函館引揚援護局史』函館引揚援護局編　函館引揚援護局　1950.02</bibl-desc>
+				<bibl-note>369.37/H18　閉架一般　000002429</bibl-note>
+			</bibl>
+			<note>【確認済】
+『生きて祖国へ　６（樺太篇）』国書刊行会　1981/06（000041561）
+p2～「樺太抑留引揚記（高野進）」白龍丸で（S21）1月3日に樺太を出航し、函館港に向かった方の体験談。函館港上陸の記述はなし。
+『函館市史』（デジタル版）
+https://archives.c.fun.ac.jp/hakodateshishi/tsuusetsu_04/shishi_06-01/shishi_06-01-01-04-04.htm（2024/01/08確認）</note>
+			<ptn-type>社会人　団体</ptn-type>
+			<system>
+				<reg-date>20231221124342</reg-date>
+				<lst-date>20260125152639</lst-date>
+				<sys-id>1000343702</sys-id>
+				<lib-id>4100011</lib-id>
+				<lib-name>昭和館　図書室</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000343702</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>「引揚証明書」「従軍証明書」「善行証書」について、子ども向け（小学校高学年）に説明している資料はあるか。</question>
+			<reg-id>1E17003774</reg-id>
+			<answer>1.「引揚証明書」について
+次の児童書2点を紹介しました。
+
+『戦争とくらしの事典』（ポプラ社、2008.3）
+p.136-137「引き揚げ」の項に「引き揚げ証明書」と「引き揚げ者カード」の写真と簡単な説明があります。「引き揚げ証明書」については「持ち主が、日本人であり、海外からもどってきたことを証明する書類。再発行されない大切な書類だった。」とあります。
+
+『目でみる「戦争と平和」ことば事典3　ながい〜わんち』（早乙女 勝元/監修、日本図書センター、2008.11）
+p.34「引揚げ」の項に「（前略）政府から引揚証明書が発行され、日用品の支給や生活資金の給付などの支援を受けました」と、引揚者の生活支援のための証明書であることが説明されています。
+
+2.「従軍証明書」「善行証書」について
+あいにく当館所蔵資料で関連する記述を見つけることができなかったので、子ども向けではありませんが、以下のホームページを紹介しました。
+
+・平和祈念展示資料館：所蔵資料紹介：海外からの引揚げコーナー
+　http://www.heiwakinen.jp/syozou/josetsu/kaigai.html（2017.07.08確認）
+　「引揚証明書」の画像と簡単な説明があります。
+
+・平和祈念展示資料館：ライブラリー：用語一覧
+　http://www.heiwakinen.jp/library/term.html（2017.07.08確認）
+　「従軍証明書」「善行証書」「引揚証明書」についての用語説明があります。
+　「従軍証明書」は「戦後、交付された証明書のひとつで、従軍履歴を証するものとして交付された（後略）」との説明があります。
+　「善行証書」は「善行章を授章するときに、その証書として付与されたもの（後略）」との説明があります。
+　「引揚証明書」は「終戦時に海外に居た日本人が、終戦に伴い日本に引き揚げてきたことを証明する書類（後略）」との説明があります。</answer>
+			<crt-date>20160823</crt-date>
+			<solution>0</solution>
+			<keyword>引揚証明書</keyword>
+			<keyword>引き揚げ証明書</keyword>
+			<keyword>従軍証明書</keyword>
+			<keyword>善行証書</keyword>
+			<keyword>太平洋戦争</keyword>
+	<class type="NDC" version="9">210</class>
+			<bibl>
+				<bibl-desc>当館書誌ID　&lt;0011624132&gt;　 戦争とくらしの事典　　ポプラ社　2008.3　978-4-591-10082-0　（資料1）</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>当館書誌ID　&lt;0011763708&gt;　 目でみる「戦争と平和」ことば事典 3 ながい〜わんち　早乙女 勝元/監修　日本図書センター　2008.11　978-4-284-10006-9　（資料2）</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>平和祈念展示資料館：ライブラリー：用語一覧　　http://www.heiwakinen.jp/library/term.html　（資料3）（2017.07.08確認）</bibl-desc>
+			</bibl>
+			<ans-proc>1.当館所蔵資料をフリーワードに“戦争”×“用語”×“事典”と入力、児童書に限定して検索。ヒットした資料の目次や索引、関連項目に目を通し、資料1、2を見つける。
+
+2.当館の児童書コーナーの日本史の書架をブラウジングし、太平洋戦争時の軍隊関係・引揚げ等についての資料を探すが見つからず。
+
+3.商用データベース「聞蔵2ビジュアル（朝日新聞）」「ヨミダス歴史館（読売新聞）」「毎索（毎日新聞）」の新聞記事データベース、「Japan　Knowledge」「ポプラディアネット」の事典データベースを検索。前者の新聞記事データベースのうち「聞蔵2ビジュアル（朝日新聞）」2011年5月28日記事で、国内最大規模の引き揚げ港だった博多港の歴史を伝えるため、福岡市が引揚げ関連資料を常設展示する予定、との記事を見つける。
+
+4.　前述の新聞記事を参考に、“福岡市”×“博多港”×“引揚げ”×“展示”をキーワードにインターネット検索。
+資料3の福岡市作成のホームページ「引揚港・博多―苦難と平和への願い―」を見つける。同ホームページ内のメニュー「引揚資料検索（一覧）」に、「引揚証明書」と「従軍証明書」の画像が公開されているのを確認（説明はなし）。
+
+5.他の職員からの情報提供で、以下の戦争資料展示施設のホームページをチェック。
+1）奈良県立図書情報館（「戦争体験文庫」コレクションをもつ）
+→「コレクション」＞「戦争体験文庫」＞「ギャラリー」のページに、同館が所蔵する「現役兵証書」等の画像が公開されているが、探している３種類の証書はなし。
+2）舞鶴引揚記念館→画像・解説ともなし
+3）ピースおおさか大阪国際平和センター→画像・解説ともなし。
+
+6.“従軍証明書”×“引揚証明書”×“善行証書”をキーワードにインターネット検索。平和祈念展示資料館ホームページの「用語一覧」がヒット、３種類の証書について用語説明あり。</ans-proc>
+			<pre-res>商用データベース「ヨミダス歴史館」「聞蔵Ⅱビジュアル」、「JapanKnowledge」「ポプラディアネット」、レファレンス協同データベースでは、どのような証書なのかを解説した文章は見つからず。</pre-res>
+			<note>2025年1月のシステム更新により、「書誌ID」は「タイトルコード」として番号体系が変更となりました。参考資料欄の書誌IDについては、図書は先頭に100を、雑誌は先頭に299を追加して読み替えてください。
+例：『新修大阪市史　第1巻』　新修大阪市史編纂委員会／編集　大阪市　1988
+・旧：書誌ID&lt;0000342129&gt;
+・現：タイトルコード&lt;1000000342129&gt;
+なお、各種URLリンクも変更になっています。デジタルアーカイブに関しては、以下のページの検索画面から資料名等で検索してご覧いただけます。
+・大阪市立図書館デジタルアーカイブ
+https://www.oml.city.osaka.lg.jp/index_d.html</note>
+			<ptn-type>小中学校</ptn-type>
+			<system>
+				<reg-date>20170622003003</reg-date>
+				<lst-date>20250321111246</lst-date>
+				<sys-id>1000217610</sys-id>
+				<lib-id>2210006</lib-id>
+				<lib-name>大阪市立中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000217610</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>金森に建てられた、引揚者住宅について知りたい。</question>
+			<reg-id>町田－２２０</reg-id>
+			<answer>M10-C1『町田市史　下巻』p.1061
+昭和27年に39棟、昭和28年に42棟の都営住宅が建てられた、とある。
+
+M132-O2『わたしたちのかなもり　開校50周年記念』町田市立南第三小学校p.108
+昭和27年、28年にシベリア引揚者用住宅。
+
+M10-G0『団地建設と市民生活』
+p.109　「南引揚者住宅」所在地、施工者、施工年月、面積、人口
+p.191　「南引揚者住宅」不満内容
+
+所在地については、地図で確認ができる。
+『三多摩地区別商工住宅名鑑　1965-1966』（住宅地図）南部p.121　金森624番地
+「引揚者住宅」あり。
+
+M00-K2『都営住宅の現状　1966』p.37-40
+金森の住宅については無いが、当時の都営住宅の外観写真が数件あり。</answer>
+			<crt-date>20200808</crt-date>
+			<solution>1</solution>
+			<keyword>引揚者住宅（ヒキアゲシャジュウタク）</keyword>
+			<keyword>金森（カナモリ）</keyword>
+			<keyword>都営住宅（トエイジュウタク）</keyword>
+	<class type="NDC" version="8">369</class>
+	<class type="NDC" version="8">210</class>
+			<res-type>文献紹介</res-type>
+			<con-type>郷土</con-type>
+			<bibl>
+				<bibl-desc>町田市史　下巻町田市史編纂委員会／編町田市</bibl-desc>
+				<bibl-note>p.1061</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>わたしたちのかなもり記念誌編集委員会／編町田市立南第三小学校</bibl-desc>
+				<bibl-note>p.108</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>団地建設と市民生活町田市役所企画部団地白書プロジェクトチーム／編町田市</bibl-desc>
+				<bibl-note>p.109、p.191</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>都営住宅の現状　１９６６東京都住宅局計画部企画課進行管理係／編東京都住宅局計画部企画課進行管</bibl-desc>
+				<bibl-note>p.37-40</bibl-note>
+			</bibl>
+			<system>
+				<reg-date>20210403003004</reg-date>
+				<lst-date>20210403003004</lst-date>
+				<sys-id>1000296593</sys-id>
+				<lib-id>2310058</lib-id>
+				<lib-name>町田市立中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000296593</url>
+		</reference>
+	</result>
+</result_set>

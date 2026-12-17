@@ -13,6 +13,7 @@ Public functions map 1:1 to the names-core MCP tools:
 from __future__ import annotations
 
 import bisect
+import re
 import math
 
 from .db import NamesDB, PERSON_TYPES, normalize_romaji
@@ -137,12 +138,14 @@ def _kanji_variants(kanji: str):
     return variants[:_MAX_KANJI_VARIANTS]
 
 
-def resolve_name_readings(db: NamesDB, kanji: str) -> dict:
-    """kanji name -> candidate readings with name-type tags and romaji."""
+def _readings_whole(db: NamesDB, kanji: str, rank: "_FreqRanker | None" = None) -> dict:
+    """kanji string -> candidate readings with name-type tags and romaji, for
+    the string as JMnedict lists it (no splitting). Pass `rank` to reuse one
+    ranker across several lookups: building it scans the person table."""
     # Most-established reading first. Ordering by kana length (the old key)
     # put さいとう ahead of さとう for 佐藤, and that head reading is what
     # citations take their Hepburn from.
-    rank = _FreqRanker(db)
+    rank = rank or _FreqRanker(db)
 
     def key(r):
         kana = r.get("kana") or ""
@@ -177,6 +180,128 @@ def resolve_name_readings(db: NamesDB, kanji: str) -> dict:
         readings.append(entry)
     return {"kanji": kanji, "found": bool(readings), "readings": readings}
 
+
+# Until 5 Dec 2026 a full name JMnedict does not list whole (佐藤郁哉) returned
+# nothing, with no hint, although 佐藤 and 郁哉 are each listed. JMnedict holds
+# surnames and given names separately and few full names.
+_SPLIT_HINT = ("Try name_query_variants for the name's parts and writings, or "
+               "name_authority for a catalogue heading with its reading.")
+
+
+def _part_ok(res: dict, role: str) -> bool:
+    """Does a part's lookup carry at least one reading tagged for its role?"""
+    for r in res.get("readings") or []:
+        t = set(r.get("name_types") or [])
+        if role == "surname" and t & SURNAME_TYPES:
+            return True
+        if role == "given" and t & set(GIVEN_TYPE_WEIGHT):
+            return True
+    return False
+
+
+# Characters a written name can carry beside kanji: the repetition mark
+# (佐々木, 野々村), the small ke (霞ヶ関), and ノ (一ノ瀬). _is_kanji excludes them.
+_NAME_MARKS = set("々〆ヶヵノ")
+
+
+def _name_chars(s: str) -> bool:
+    return bool(s) and any(_is_kanji(c) for c in s) and all(
+        _is_kanji(c) or c in _NAME_MARKS for c in s)
+
+
+def _split_full_name(db: NamesDB, kanji: str):
+    """Best surname | given split of an unlisted all-kanji full name, as
+    (surname_result, given_result), or None.
+
+    A split counts only when the leading part has a reading tagged surname and
+    the rest a reading tagged as a given name. Among those, a two-character
+    surname is preferred (most are), then the longer surname.
+    """
+    if len(kanji) < 3 or not _name_chars(kanji):
+        return None
+    rank = _FreqRanker(db)  # one ranker for every part looked up
+    found = []
+    for i in range(1, len(kanji)):
+        if kanji[i] in "々ヶヵ":  # never start the given name on a mark
+            continue
+        sur = _readings_whole(db, kanji[:i], rank)
+        if not _part_ok(sur, "surname"):
+            continue
+        giv = _readings_whole(db, kanji[i:], rank)
+        if not _part_ok(giv, "given"):
+            continue
+        found.append(((0 if i == 2 else 1, -i), sur, giv))
+    if not found:
+        return None
+    found.sort(key=lambda x: x[0])
+    _, sur, giv = found[0]
+    return sur, giv, [f"{s['kanji']} | {g['kanji']}" for _, s, g in found[1:]]
+
+
+_SEP = re.compile(r"[\s,，、・]+")
+
+
+def _split_as_typed(db: NamesDB, sur_k: str, giv_k: str) -> dict:
+    """Readings for a name typed with its own boundary (丸山 眞男, 丸山, 真男)."""
+    rank = _FreqRanker(db)
+    sur, giv = _readings_whole(db, sur_k, rank), _readings_whole(db, giv_k, rank)
+    joined = sur_k + giv_k
+    if not (sur["found"] or giv["found"]):
+        out = _readings_whole(db, joined, rank)
+        out["hint"] = "No entry for this string or for either part as typed. " + _SPLIT_HINT
+        return out
+    return {
+        "kanji": joined, "found": True, "readings": [], "split_as_typed": True,
+        "parts": {"surname": sur, "given": giv},
+        "notes": [
+            f"JMnedict does not list {joined} as a full name. Readings are given for "
+            f"{sur_k} and {giv_k} separately, at the boundary typed, and are not joined: "
+            "which pairing the person uses is not known from the dictionary."
+            + ("" if sur["found"] and giv["found"] else
+               f" No entry for {giv_k if sur['found'] else sur_k} on its own."),
+        ],
+    }
+
+
+def resolve_name_readings(db: NamesDB, kanji: str) -> dict:
+    """kanji name -> candidate readings with name-type tags and romaji.
+
+    A string JMnedict lists is answered as listed. An unlisted all-kanji full
+    name is split at a listed surname and each part is answered on its own,
+    with split_inferred set; the parts' readings are never joined into one
+    full reading, because that pairing is unattested.
+    """
+    typed = [x for x in _SEP.split(kanji.strip()) if x]
+    kanji = "".join(typed)
+    whole = _readings_whole(db, kanji)
+    if whole["found"]:
+        return whole
+    if len(typed) == 2 and _name_chars(kanji):
+        return _split_as_typed(db, typed[0], typed[1])
+    split = _split_full_name(db, kanji)
+    if split is None:
+        tried = len(kanji) >= 3 and _name_chars(kanji)
+        whole["hint"] = ("No entry for this string" +
+                         (", and no split into a listed surname and given name was found. "
+                          if tried else ". ") + _SPLIT_HINT)
+        return whole
+    sur, giv, others = split
+    return {
+        "kanji": kanji,
+        "found": True,
+        "readings": [],
+        "split_inferred": True,
+        "parts": {"surname": sur, "given": giv},
+        "alternative_splits": others,
+        "notes": [
+            f"JMnedict does not list {kanji} as a full name. It is read here as "
+            f"{sur['kanji']} | {giv['kanji']}, a split inferred from listed surnames, "
+            "not attested. Readings are given for each part and are not joined: "
+            "which pairing the person uses is not known from the dictionary. "
+            "Confirm against the source before citing."
+            + (f" Other splits the dictionary allows: {'; '.join(others)}." if others else ""),
+        ],
+    }
 
 def _split_by_reading(db: NamesDB, kanji: str, kana: str):
     """Surname/given boundary of a full-name listing, read off its own reading.
@@ -666,7 +791,7 @@ def name_query_variants(db: NamesDB, name: str) -> dict:
     `surname_kanji` / `given_kanji`. `name_shape` tells the services whether
     to match creators on the full name or on the surname only.
     """
-    name = " ".join(name.strip().split())
+    name = " ".join(re.sub(r"[,，、]", " ", name).split())  # "丸山, 真男" as "丸山 真男"
     script = detect_script(name)
     tokens = name.split()
     rank = _FreqRanker(db)
@@ -700,7 +825,7 @@ def name_query_variants(db: NamesDB, name: str) -> dict:
             f"Ignored token(s) not found in JMnedict: {', '.join(dropped)}.")
 
     def add_readings_from_kanji(k):
-        for rd in resolve_name_readings(db, k)["readings"]:
+        for rd in _readings_whole(db, k)["readings"]:  # as listed; no inferred split here
             for col in ("kana", "hepburn_macron", "hepburn_plain", "kunrei"):
                 _add(bundle, col, rd[col])
 

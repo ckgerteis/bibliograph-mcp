@@ -1,0 +1,1256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<hit_num>10</hit_num>
+	<results_get_position>1</results_get_position>
+	<results_num>20</results_num>
+	<results_cd>0</results_cd>
+<result>
+		<reference>
+			<question>「引揚および引揚援護に関する上奏」（昭和22年）の全文を見たい。</question>
+			<reg-id>S16-006</reg-id>
+			<answer>図書、雑誌、公文書、本学契約データベース、web情報を調べ、また厚生労働省図書館、厚生労働省社会・援護局へ問い合わせたが、上奏の全文は見つからなかった。</answer>
+			<crt-date>20170111</crt-date>
+			<solution>1</solution>
+			<keyword>引揚</keyword>
+			<keyword>上奏</keyword>
+			<keyword>引揚援護院</keyword>
+			<keyword>厚生労働省社会・援護局</keyword>
+	<class type="NDC" version="9">369</class>
+	<class type="NDC" version="9">210</class>
+			<res-type>所蔵調査　所蔵機関調査</res-type>
+			<bibl>
+				<bibl-desc>JapanKnowledge Lib</bibl-desc>
+				<bibl-note>本学契約データベース　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>アジ歴グロッサリー https://www.jacar.go.jp/glossary/index.html</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>Wikipedia　https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>立命館蔵書検索システム「RUNNERS」　http://runners.ritsumei.ac.jp/opac/opac_search.cgi</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>国立国会図書館サーチ　http://iss.ndl.go.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚げと援護三十年の歩み』 / 厚生省援護局編 ぎょうせい 1978.4</bibl-desc>
+				<bibl-note>本学書誌ID=TT41825757 , NCID=BN02966946</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』[正] 引揚援護庁編 引揚援護庁 1950
+http://dl.ndl.go.jp/info:ndljp/pid/1707048</bibl-desc>
+				<bibl-note>国立国会図書館／図書館送信参加館内公開　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』続 厚生省引揚援護局総務課記録係編 厚生省 1955
+http://dl.ndl.go.jp/info:ndljp/pid/1707680</bibl-desc>
+				<bibl-note>国立国会図書館／図書館送信参加館内公開　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』続々 厚生省引揚援護局庶務課記録係編 厚生省 1963
+http://dl.ndl.go.jp/info:ndljp/pid/1708263</bibl-desc>
+				<bibl-note>国立国会図書館／図書館送信参加館内公開　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>官報情報検索サービス</bibl-desc>
+				<bibl-note>本学契約データベース　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>CiNii Articles　http://ci.nii.ac.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>CiNii Books　http://ci.nii.ac.jp/books/?l=ja</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>国立公文書館デジタルアーカイブ　https://www.digital.archives.go.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>国立公文書館アジア歴史資料センター デジタル・アーカイブ　https://www.jacar.go.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>国会会議録検索システム　http://kokkai.ndl.go.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>厚生労働省法令等データベースサービス　http://wwwhourei.mhlw.go.jp/hourei/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>書陵部所蔵資料目録・画像公開システム　http://toshoryo.kunaicho.go.jp/Kobunsho</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>Google　https://www.google.co.jp/</bibl-desc>
+				<bibl-note>最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>聞蔵IIビジュアル</bibl-desc>
+				<bibl-note>本学契約データベース　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>ヨミダス歴史館</bibl-desc>
+				<bibl-note>本学契約データベース　最終アクセス日：2017年2月16日</bibl-note>
+			</bibl>
+			<ans-proc>1. 「上奏」の定義を事典で確認するため、本学契約データベース「JapanKnowledge Lib」で検索した。
+（1）天皇に意見や事情などを申し上げること。奏上。（デジタル大辞泉）
+（2）意見や事情を天子に申し上げること。奏上。上表。（日本国語大辞典）
+
+2. 事前調査事項と上記より、当該文書は引揚援護院長官から当時の天皇へ奏上された文書であることが分かった。当該文書は公文書として保管されているのではないかと推測し、所管部局の公文書を探すことにした。
+まず、昭和22年当時から現在までの引揚援護に関する所管部局（名称）を確認するため、下記データベースで「引揚援護院」を検索した。
+＜Open Access データベース＞
+・アジ歴グロッサリー
+  →1947（昭和22）年当時は「引揚援護院」。1948年5月31日に「引揚援護庁」に改編されたことが分かった。
+・Wikipedia
+  →1954年「引揚援護局」、その後「援護局」「社会・援護局」「厚生労働省社会・援護局」となり現在に至ることが分かった。
+
+3. 上記で判明した所管部局の刊行資料に、当該の上奏が掲載されていないか確認した。
+本学OPAC、国立国会図書館サーチ、国立国会図書館デジタルコレクションで、キーワード「引揚」「援護」「上奏」や、年度「昭和22」「1947」を検索し、見つかった下記資料の内容を調べたが、上奏の全文は見つからなかった。
+＜本学所蔵資料＞
+・『引揚げと援護三十年の歩み』 / 厚生省援護局編, 1978.4
+  →p.542-547に上奏の要旨のみ収録されている。
+＜国立国会図書館デジタルコレクション＞
+・『引揚援護の記録』 [正], 続, 続々　 [厚生省]引揚援護廳長官官房總務課記録係編,  [厚生省]引揚援護庁, 1950.3-1963.3
+  →上奏に関する記載は無い。
+
+4. 下記のデータベース、web情報を調べたが、上奏の本文は見つからなかった。
+＜本学契約データベース＞
+・官報情報検索サービス　　
+＜Open Access データベース＞
+・CiNii Articles
+・CiNii Books
+・国立公文書館デジタルアーカイブ
+・国立公文書館アジア歴史資料センター デジタル・アーカイブ
+・国会会議録検索システム
+・厚生労働省法令等データベースサービス
+・書陵部所蔵資料目録・画像公開システム
+・Google
+
+5. 当時の新聞記事に当該の上奏が掲載されていないか確認するため、下記データベースで検索した。
+＜本学契約データベース＞
+・聞蔵IIビジュアル　（朝日新聞縮刷版 1879～1999タブにて検索）
+  →1947年6月18日 東京版／朝刊 2頁に「両陛下、引揚の状況を御聴取＿三陛下」という記事が掲載されている。聴取の日時・概略等は記載されているが、上奏本文は無かった。
+・ヨミダス歴史館 　（明治・大正・昭和　1874～1989タブにて検索）
+  →関連する記事は見つからなかった。
+
+6. 厚生労働省図書館へ問合せたが、上奏の全文が記載された資料は所蔵していないとの回答だった。
+
+7. 引揚援護に関する現在の所管部局である、厚生労働省社会・援護局へ問合せたが、上奏の全文が記載された資料は所蔵していないとの回答だった。
+なお、保存年限を越えた公文書類は国立公文書館へ移管され、国立公文書館デジタルアーカイブに登録される。当該資料は保存年限を越えているので、国立公文書館デジタルアーカイブで検索しても見つからないのであれば、公文書館にも保管されていないと考えられるとのことであった。
+
+以上の調査結果を依頼者へ報告し、調査終了となった。</ans-proc>
+			<referral>厚生労働省図書館  http://library.mhlw.go.jp/ (最終アクセス日：2017年2月16日)</referral>
+			<referral>厚生労働省社会・援護局  http://mobile.mhlw.go.jp/info/shakaiengo/branch01.html#05 (最終アクセス日：2017年2月16日)</referral>
+			<pre-res>厚生省社会援護局『援護50年史』（ぎょうせい、1997年）p.494−498に、資料として「引揚および引揚援護に関する上奏（要旨）（昭和22年6月17日）」が掲載されている。上奏者は引揚援護院長官。
+質問者はこの上奏の全文を見たいとのことだった。</pre-res>
+			<ptn-type>教員</ptn-type>
+			<system>
+				<reg-date>20170209151550</reg-date>
+				<lst-date>20170524105227</lst-date>
+				<sys-id>1000209545</sys-id>
+				<lib-id>3310012</lib-id>
+				<lib-name>立命館大学図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000209545</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>「ソ連地区引揚米ソ協定」成立にあたっての交渉の経緯を知りたい。</question>
+			<reg-id>K19-004</reg-id>
+			<answer>『シベリア抑留関係資料集成』（富田武・長勢了治編、みすず書房、2017年）に、年代が明記された上で関係資料が収集されており(p.489～）、解題（p.xxx）に経緯に該当する記述が見付かった。
+また、『関東軍兵士はなぜシベリアに抑留されたか : 米ソ超大国のパワーゲームによる悲劇』（エレーナ・カタソノワ著、社会評論社、2004）にも、一部記述が見付かった（p.58～）。</answer>
+			<crt-date>20200620</crt-date>
+			<solution>0</solution>
+			<keyword>ソ連地区引揚米ソ協定</keyword>
+			<keyword>引揚援護</keyword>
+			<keyword>シベリア抑留</keyword>
+			<keyword>日ソ戦争</keyword>
+	<class type="NDC">210</class>
+	<class type="NDC">369</class>
+			<res-type>事実調査　文献紹介</res-type>
+			<bibl>
+				<bibl-desc>『シベリア抑留関係資料集成』（富田武・長勢了治編、みすず書房、2017）</bibl-desc>
+				<bibl-isbn>9784622085157</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>『関東軍兵士はなぜシベリアに抑留されたか : 米ソ超大国のパワーゲームによる悲劇』（エレーナ・カタソノワ著、社会評論社、2004）</bibl-desc>
+				<bibl-isbn>4784513108</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>『引揚援護の記録』（引揚援護庁長官官房総務課記録係編集、引揚援護庁、1950）</bibl-desc>
+			</bibl>
+			<ans-proc>１．リサーチ・ナビで、キーワード「米ソ協定」を検索したところ、検索結果の「本」カテゴリにヒットした文献の中に『シベリア抑留関係資料集成』があった。
+当館所蔵の該当図書について、目次で内容を確認したところ、年代が明記された上で資料が収集されており(pp.489～）、解題（pp.xxx）に経緯に該当する記述が見付かった。
+
+２．上記の図書を書架で確認した際、近くに配架されていた『関東軍兵士はなぜシベリアに抑留されたか』を確認したところ、関連する記述が見付かった（pp.58～）。
+
+３．インターネットでキーワード「ソ連地区引揚米ソ協定」を検索したところ、協定の全文を公開しているHPが見つかった。
+そのHPに出典として”引揚援護庁「引揚援護の記録」　昭和25年3月31日”が紹介されており、当館に所蔵のある『引揚援護の記録』（引揚援護庁長官官房総務課記録係編集、引揚援護庁、1950年）を確認したところ、条文が掲載されていた。</ans-proc>
+			<ptn-type>学生</ptn-type>
+			<system>
+				<reg-date>20200219125306</reg-date>
+				<lst-date>20200622095310</lst-date>
+				<sys-id>1000274176</sys-id>
+				<lib-id>3310012</lib-id>
+				<lib-name>立命館大学図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000274176</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>「長崎沖でオランダ沈船を引き揚げた村井喜右衛門」(『郷土史熊毛』所収)を探している。</question>
+			<reg-id>20110902-2</reg-id>
+			<answer>下記のサイトで内容が公開されていた。
+
+長崎沖でオランダ沈船を引き揚げた村井喜右衛門　竹島美雅
+くまげ郷土史会発行　「郷土史熊毛」　第4号　1999
+http://www.geocities.jp/kiemon200/takesima.html　(2011/09/02確認)</answer>
+			<crt-date>20110902</crt-date>
+			<solution>0</solution>
+			<keyword>村井喜右衛門</keyword>
+			<keyword>エリザ号</keyword>
+			<keyword>エライザ号</keyword>
+			<keyword>Eliza</keyword>
+	<class type="NDC" version="9">210</class>
+			<res-type>所蔵機関調査</res-type>
+			<bibl>
+				<bibl-desc>NACSIS Webcat
+http://webcat.nii.ac.jp/　(2011/09/02確認)</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>山口県立山口図書館
+http://library.pref.yamaguchi.lg.jp/　(2011/09/02確認)</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>開かれた鎖国 : 長崎出島の人・物・情報 / 片桐一男著　講談社 , 1997　(講談社現代新書 ; 1377)　ISBN:4061493779　p.153</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>長崎を識らずして江戸を語るなかれ / 松尾龍之介著　平凡社 , 2011　(平凡社新書 ; 565)　ISBN:9784582855654　p.144</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>村井喜右衛門　作間鴻東著　大正甲子13(1924)年3月5日脱稿
+http://www.ccsnet.ne.jp/~kiemon/　(2011/09/02確認)</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>村井喜右衛門
+http://www.geocities.jp/kiemon200/　(2011/09/02確認)</bibl-desc>
+			</bibl>
+			<ans-proc>NACSIS Webcatで検索し、書誌情報、所蔵先を確認した。
+
+郷土史熊毛 / くまげ郷土史会 [編集]&lt;キョウドシ クマゲ&gt;. -- (AA11429711)
+創刊号 (1996.6)-. -- 熊毛町 (山口県) : くまげ郷土史会, 1996-　&gt;
+http://webcat.nii.ac.jp/cgi-bin/shsproc?id=AA11429711　(2011/09/02確認)
+山口県立山口図書館　山口図 1-5&lt;1996-2000&gt;+
+
+山口県立山口図書館の蔵書検索で検索した。
+
+郷土史熊毛　第4号　くまげ郷土史会（熊毛町（山口県））　1999
+内容：長崎沖でオランダ沈船を引き揚げた村井喜右衛門</ans-proc>
+			<system>
+				<reg-date>20110902130347</reg-date>
+				<lst-date>20110904232951</lst-date>
+				<sys-id>1000090732</sys-id>
+				<lib-id>3310037</lib-id>
+				<lib-name>近畿大学中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000090732</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>１．昭和天皇の昭和22年の関西行幸にて、
+　　6月10日に行われた関西各大学長との座談会の内容を知りたい。
+２．昭和天皇の昭和22年の関西行幸にて、
+　　6月5日博愛社、6月6日大阪府海外引揚援護館、大阪市立中央授産場、
+　　6月8日同胞援護会和歌浦寮、和風寮、新浜寮、
+　　6月13日玉津寮、姫山授産場、姫山住宅
+　　への訪問について書かれている本はないか。</question>
+			<reg-id>L21-001</reg-id>
+			<answer>１.昭和22年6月10日の関西各大学長との座談会について
+　『京都新聞』マイクロフィルム版
+　(本学所蔵URL： http://runners.ritsumei.ac.jp/opac/opac_link/bibid/ZZ30022109 ）　
+　昭和22年(1947年)6月11日2面に、座談会の内容についての記事が掲載されていた。
+
+２.昭和22年6月5日博愛社、6月6日大阪府海外引揚援護館、大阪市立中央授産場、
+　 6月8日同胞援護会和歌浦寮、和風寮、新浜寮、
+　 6月13日玉津寮、姫山授産場、姫山住宅への訪問について
+　『昭和二十二年関西行幸記録;大阪府行幸記録;昭和二十二年和歌山県行幸記録』
+   (本学所蔵URL： http://runners.ritsumei.ac.jp/opac/opac_link/bibid/TT42223382 ）
+　『兵庫県行幸誌;淡路行幸誌』
+   (本学所蔵URL： http://runners.ritsumei.ac.jp/opac/opac_link/bibid/TT42223383 ）
+   にそれぞれ記述があった。</answer>
+			<crt-date>20210706</crt-date>
+			<solution>0</solution>
+			<keyword>関西巡幸</keyword>
+			<keyword>関西行幸</keyword>
+			<res-type>事実調査</res-type>
+			<con-type>人物</con-type>
+			<bibl>
+				<bibl-desc>朝日新聞社 編 , 入江, 相政, 1905-1985 , 朝日新聞社. 入江相政日記 第3巻. 朝日新聞社, 1994. (朝日文庫)
+https://iss.ndl.go.jp/books/R100000002-I000002375728-00</bibl-desc>
+				<bibl-isbn>4022610433</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>末川博著 , 末川, 博. 彼の歩んだ道. 岩波書店, 1965. (岩波新書, 青-573)
+https://iss.ndl.go.jp/books/R100000096-I007196381-00</bibl-desc>
+				<bibl-isbn>4004150949</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>立命館百年史編纂委員会編集 , 立命館百年史編纂委員会 , 立命館. 立命館百年史 通史1,通史2,通史3,資料1,資料2,資料3. 立命館, 1999.
+https://iss.ndl.go.jp/books/R100000096-I003493516-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>瀬畑源 監修・解説 , 瀬畑, 源, 1976-. 昭和天皇戦後巡幸資料集成 第18巻 (青森・秋田・宮城・群馬・埼玉・千葉・東京・岐阜・京都・奈良・徳島・長崎・宮崎/解説). ゆまに書房, 2019.
+https://iss.ndl.go.jp/books/R100000002-I029592710-00</bibl-desc>
+				<bibl-isbn>9784843353646</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>立命館大学新聞社 , 立命館大學新聞部. 立命館学園新聞. 立命館大学新聞社, 1945.
+https://iss.ndl.go.jp/books/R100000002-I000000058377-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>立命館大学新聞社. 立命館大学新聞. 立命館大学新聞社, 1970.
+https://iss.ndl.go.jp/books/R100000002-I000000058376-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>瀬畑, 源. 昭和二十二年関西行幸記録 ; 大阪府行幸記録 ; 昭和二十二年和歌山県行幸記録. ゆまに書房, 2018. (昭和天皇戦後巡幸資料集成 / 瀬畑源監修・解説, 第10巻 ; 大阪・和歌山)
+https://iss.ndl.go.jp/books/R100000096-I011973011-00</bibl-desc>
+				<bibl-isbn>9784843353561</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>瀬畑, 源. 兵庫県行幸誌 ; 淡路行幸誌. ゆまに書房, 2018. (昭和天皇戦後巡幸資料集成 / 瀬畑源監修・解説, 第11巻 ; 兵庫)
+https://iss.ndl.go.jp/books/R100000096-I011862035-00</bibl-desc>
+				<bibl-isbn>9784843353578</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>京都新聞社. 京都新聞. 京都新聞社.
+https://iss.ndl.go.jp/books/R100000002-I000000057429-00</bibl-desc>
+			</bibl>
+			<ans-proc>１.
+（１）座談会の開催詳細を確認した。
+　『昭和天皇実録』第10巻
+　（本学所蔵URL： http://runners.ritsumei.ac.jp/opac/opac_link/bibid/TT42106973 ）
+　や、当時の侍従長の日記である
+　『入江相政日記』第3巻
+　（本学所蔵URL: http://runners.ritsumei.ac.jp/opac/opac_link/bibid/TT40815445 )
+　により、会場は大宮御所であることや、参加者が関西の大学学長であるなどの概要が確認できた。
+　ただし座談会の内容については触れられていなかった。
+
+（２）参加者に関係する資料に座談会の内容の記載がないか確認した。
+　座談会開催当時の立命館大学学長である末川博氏の自伝
+　『彼の歩んだ道』
+　(本学所蔵URL: http://runners.ritsumei.ac.jp/opac/opac_link/bibid/TT40219133 )や
+　『立命館百年史』
+　(本学所蔵URL: http://runners.ritsumei.ac.jp/opac/opac_link/bibid/TT40074774 )
+　などを確認したが、座談会についての記載はなかった。
+　『立命館學園新聞』
+　(本学所蔵URL: http://runners.ritsumei.ac.jp/opac/opac_link/bibid/ZZ30015863 )や
+　『立命館大學新聞』
+　(本学所蔵URL: http://runners.ritsumei.ac.jp/opac/opac_link/bibid/ZZ30033335 )は
+　該当年のものを所蔵しておらず、確認できなかった。
+
+（３）当時の新聞を確認した。
+ -１．新聞記事データベースにて、「関西巡幸」「関西行幸」をキーワードに検索した。
+　　　本学契約データベースのうち、毎索(毎日新聞）、ヨミダス歴史館(読売新聞）では
+　　　記事はヒットしなかった。
+　　　聞蔵Ⅱビジュアル(朝日新聞・2022年4月に朝日新聞クロスサーチに名称変更予定)では、
+　　　6月11日朝刊2面に掲載の記事が見つかったが、簡潔に内容に触れているのみであった。
+ -２．新聞（マイクロフィルム版）を確認した。
+　　　京都新聞のマイクロフィルムで開催日近辺の紙面を確認したところ、
+　　　座談会の内容について詳細に書かれている記事が見つかった。
+
+２.昭和22年6月5日博愛社、6月6日大阪府海外引揚援護館、大阪市立中央授産場、
+　6月8日同胞援護会和歌浦寮、和風寮、新浜寮、6月13日玉津寮、姫山授産場、姫山住宅への
+  訪問については、本学OPACでキーワードを「関西巡幸」「関西行幸」で検索したところ、
+  詳細な記述のある資料が見つかった。</ans-proc>
+			<pre-res>『昭和天皇実録』第10:自昭和21年至昭和24年．宮内庁編著.東京書籍,2015.3</pre-res>
+			<ptn-type>学生</ptn-type>
+			<system>
+				<reg-date>20220208124905</reg-date>
+				<lst-date>20220307160039</lst-date>
+				<sys-id>1000311881</sys-id>
+				<lib-id>3310012</lib-id>
+				<lib-name>立命館大学図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000311881</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>昭和45年頃にあった戦艦陸奥の引き揚げについて記録された資料はあるか？</question>
+			<reg-id>20130925-2</reg-id>
+			<answer>　資料１の 「海市のかなた : 戦艦「陸奥」引揚げ」 がある。これは殉職した三好輝彦艦長の未亡人の近江夫人を物語の軸として、遺族会の総意として陸奥の引き揚げを政治家や厚生省に粘り強く働きかけ、篤志家による援助や様々な紆余曲折を経てついに実現に至る経緯などがノンフィクションとして綴られている。またドキュメンタリー作品としては、1971年(昭和46)に産経新聞社がまとめた図書に、資料２の 「戦艦陸奥 : その栄光と悲劇」 が見つかる。
+　昭和18年６月に広島湾の柱島泊地にて爆沈した陸奥に着目し、その事故原因や背景を丹念に調べあげて書かれた作品に吉村昭の 「陸奥爆沈」（資料３） があるが、この本の初版の刊行は1970年5月である。戦後すぐに陸奥の引き揚げと遺体の揚収が試みられたが、当初の業者の作業が法規範を逸脱したものであっため、のちに国が損害賠償を求める裁判になり一度は頓挫している。本格的な引き揚げ作業が再開されたのは1970年（昭和45年）4月からで、以後昭和52年まで、請け負った民間事業者の深田サルベージが引き揚げ作業の断念を表明するまで、断続的に引き揚げと解体の作業は続けられた。（資料６の年表）
+
+　また映像資料としてNHKが制作したものに、資料４の 「ドキュメンタリー戦艦陸奥」 がある。これは1970年（昭和45）年11月13日にNHK総合で放送された番組をDVD化したもので、下記のNHKオンデマンドの解説からは引き揚げ当時の記録映像が多数残されていることが期待できる。
+　（http://www.nhk-ondemand.jp/goods/G2011026047SA000/　last_access:2013-09-25）
+
+　また資料８の「帝国海軍の礎 八八艦隊計画」の p.144-150. には資料５のWebsiteからの陸奥の引き揚げ解体記録写真の抜粋が掲載されているほか、最近刊行の下記の「連合艦隊艦艇入門」でも引き揚げ時のカラー写真が見つかる。
+
+
+下記の情報提供をいただきました。(2013/12/24)
+
+　・一目でわかる日本海軍艦艇事典：連合艦隊艦艇入門．丸．2014年1月別冊．潮書房．p.7-13．
+　巻頭カラーで陸奥の引揚げ写真が掲載されています。当時のカラー写真なので少し劣化していますが、まとまって掲載されていますので参考になるかと思います。</answer>
+			<crt-date>20130925</crt-date>
+			<solution>0</solution>
+			<keyword>日本海軍</keyword>
+			<keyword>帝国海軍</keyword>
+			<keyword>軍艦</keyword>
+			<keyword>連合艦隊</keyword>
+			<keyword>長門型戦艦</keyword>
+			<keyword>爆発事故</keyword>
+			<keyword>陸奥鉄</keyword>
+			<keyword>吉村昭</keyword>
+			<keyword>瀬戸内海</keyword>
+			<keyword>柱島泊地</keyword>
+			<keyword>山口県</keyword>
+			<keyword>周防大島</keyword>
+			<keyword>陸奥記念館</keyword>
+			<keyword>深田サルベージ</keyword>
+			<keyword>広島県</keyword>
+			<keyword>広島湾</keyword>
+			<keyword>大和ミュージアム</keyword>
+			<keyword>コバルト60</keyword>
+	<class type="NDC" version="9">397</class>
+			<res-type>文献紹介</res-type>
+			<con-type>歴史</con-type>
+			<bibl>
+				<bibl-desc>【資料１】．青山淳平 著. 海市のかなた : 戦艦「陸奥」引揚げ. 中央公論新社, 2001.
+http://iss.ndl.go.jp/books/R100000002-I000003022340-00</bibl-desc>
+				<bibl-isbn>4120031624</bibl-isbn>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料２】．サンケイ新聞社会部 [編]. 戦艦陸奥 : その栄光と悲劇. サンケイ新聞社出版局, 1971.
+http://iss.ndl.go.jp/books/R100000002-I000001215085-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料３】．吉村昭 著. 陸奥爆沈. 新潮社, 1970.
+http://iss.ndl.go.jp/books/R100000002-I000001246833-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料４】．ドキュメンタリー戦艦陸奥. NHKエンタープライズ, 2010. (NHK DVD)
+http://iss.ndl.go.jp/books/R100000002-I000011073907-00</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料５】．桜と錨の海軍砲術学校 Website　：　戦艦陸奥引き揚げ解体写真集
+　（http://navgunschl2.sakura.ne.jp/photo/mutsu/mutsu.html　last_access:2013-09-25）</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料６】．稀少資料艦艇研究所 Website　：　戦艦陸奥引き揚げ関連年表
+　（http://www.h3.dion.ne.jp/~okumoto/page094.html　last_access:2013-09-25）</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料７】．周防大島町 陸奥記念館 公式Website :
+　（http://nagisapark.jimdo.com/%E9%99%B8%E5%A5%A5%E8%A8%98%E5%BF%B5%E9%A4%A8/　last_access:2013-09-25）</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料８】．帝国海軍の礎八八艦隊計画 : 戦艦8隻、巡洋戦艦8隻、海洋国家の根幹を成す大構想. 学研パブリッシング, 2011. (歴史群像シリーズ)
+http://iss.ndl.go.jp/books/R100000002-I000011266859-00</bibl-desc>
+				<bibl-isbn>9784056063745</bibl-isbn>
+			</bibl>
+			<ans-proc>◆ 自館OPAC、CiNii Books, NDL_Searchを使って、Kw:“戦艦”&amp;“陸奥”で検索する。
+
+◆ CiNii Articlesを使って論文・記事の検索、Kw：“戦艦”&amp;“陸奥”で次のような記事が見つかる
+　・坂本雅之．国民的アイドル戦艦「陸奥」の生涯．丸．65(4)，2012，p.98-101．（特集　長門＆陸奥）
+　・時実雅信．海底に眠る戦艦「陸奥」．歴史群像．16(5)．2007，p.2-5．
+　・内藤浩光, 岡田秀弥．旧戦艦「陸奥」の腐食状況の調査．製鉄研究．284，1975，p.11400-11405．（特集　海洋開発用材料）
+
+◆ 新聞記事データベースの【読売新聞：ヨミダス歴史館】を使って、Kw:“陸奥”&amp;“引き揚げ(引揚げ)”で検索する。昭和戦後篇のファイルからは以下のような15件の記事が見つかる。
+　・1949-09-13　朝刊　海底戦艦“陸奥”その後　引揚げ早くも暗礁　遺骨11と酒、カン詰のみ収容
+　・1952-11-28　夕刊　近く本格化へ　陸奥遺体引揚げ
+　・1952-12-08　朝刊　107体引揚げに成功　陸奥の遺骨　４名は氏名も判る
+　・1953-05-16　朝刊　国が損害賠償要求　“陸奥”引揚げ不正事件
+　・1966-10-23　朝刊　［気流］戦艦「陸奥」の引き揚げ急げ
+　・1969-06-07　夕刊　戦艦「陸奥」引き揚げへ 400余遺体も同時に　ナゾの爆沈から26年
+　・1970-04-16　夕刊　戦艦「陸奥」いよいよ浮上　ナゾの爆沈から27年　引き揚げ起工兼ねて慰霊祭
+　・1970-05-09　朝刊　［気流］陸奥の引き揚げに思う
+　・1970-06-13　朝刊　海底に40センチ砲健在 「陸奥」引き揚げ　初の艦体撮影
+　・1970-07-17　夕刊　戦艦「陸奥」の一部引き揚げ
+　・1970-07-22　朝刊　「陸奥」陰の功労者　浜田さん永眠　念願の引き揚げ前に
+　・1970-07-22　夕刊　艦尾引き揚げ延期　「陸奥」ワイヤ切れる
+　・1971-03-15　夕刊　「陸奥」の引き揚げ　再び艦体にいどむ
+　・1971-09-13　朝刊　ニョッキリ「陸奥」の砲塔　引き揚げ再開／山口県岩国市
+　・1973-05-27　朝刊　「陸奥」の第８次引き揚げ開始
+
+◆ Googleなどの検索エンジンを使って、Kw：“陸奥”&amp;“引き揚げ”で検索する。
+　・資料５、資料６の貴重な写真資料や関連年表を掲載したウェブサイトが見つかる。
+
+　　また関連する情報として以下の海上保安庁の調査結果がある。
+　・第六管区海上保安本部海洋情報部　：　
+　　柱島沖に眠る戦艦「陸奥」をマルチビーム測探機で捉える（平成19年4月24日）
+　　（【PDF】http://www.kaiho.mlit.go.jp/06kanku/news/press/press.pdf/19-4-4.pdf　last_access:2013-09-25）</ans-proc>
+			<pre-res>2013年8月15日放送　NHKおはよう日本 特集まるごと：“戦艦陸奥”現代への数奇な道のり　を見て
+　（http://www.nhk.or.jp/ohayou/marugoto/2013/08/0815.html　last_access:2013-09-25）</pre-res>
+			<note>・軍艦河内（かわち）について、爆沈されたときの様子などを取材した資料はあるか。できれば1冊ものがよい。(埼玉県立久喜図書館)
+　（https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000128931　）</note>
+			<ptn-type>個人</ptn-type>
+			<contri>埼玉県立久喜図書館</contri>
+			<contri>笹岡様（国士舘大学）</contri>
+			<system>
+				<reg-date>20130925154056</reg-date>
+				<lst-date>20140117125224</lst-date>
+				<sys-id>1000137527</sys-id>
+				<lib-id>3310037</lib-id>
+				<lib-name>近畿大学中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000137527</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>終戦後の旧海軍艦艇の処遇について書かれた書籍が読みたい。具体的には、太平洋戦争終結後、旧海軍に所属していた艦艇は内地への引き上げ輸送に復員船として従事し、その後連合国に賠償として引き渡されたとされている事項について知りたい。可能なら早稲田大学にある当時のニュース映像にその出来事が取り上げられているかも知りたい。</question>
+			<reg-id>wul-20140729-01</reg-id>
+			<answer>◆図書
+・下記4点を紹介
+◎『援護50年史』（参考資料１）
+  → 復員輸送任務に関する経緯とGHQの指令原文、年表あり。
+◎『終戦と帝国艦艇―わが海軍の終焉と艦艇の帰趨』（参考資料２）
+  → 賠償のための引き渡しについてよくまとめられている。
+◎『日本海軍編制事典』（参考資料３）
+  → 駆逐艦以上の艦の略歴が一覧になっており、復員輸送任務及び賠償状況の記載がある。
+◎『日本軍事史年表 : 昭和・平成』（参考資料４）
+  → 海軍省改組、第二復員省設置などの動きを経年的に確認し、かつ典拠の文献を追うことが可能。
+・併せて参考図書コーナーのNDC390のブラウジング、上記4点の「参考文献」の利用、WINE（早稲田大学蔵書検索）の件名検索「海軍 -- 日本 -- 歴史」「軍艦 -- 歴史」を案内。
+◆ニュース映像
+WINE（早稲田大学蔵書検索）でAV資料を検索する方法を案内。例として以下を提示（内容未確認）。
+◎『激動の記録 第3部』
+
+◆その他
+CiNii Articlesや新聞記事DBを使って関連文献を探す方法を案内。例として以下を提示。
+■雑誌記事
+◎「かくて帝国海軍残存艦艇は消え去った (特集 日本海軍の総決算--終戦と連合艦隊)」
+◎「連合艦隊の終戦--日本海軍残存艦艇の命運 (特集 大日本帝国最期の日) 」
+■新聞
+◎1945年9月15日朝日新聞朝刊「海軍艦艇も使用　外地部隊、邦人の引揚げ」</answer>
+			<crt-date>20140729</crt-date>
+			<solution>0</solution>
+			<keyword></keyword>
+	<class type="NDC" version="9">390</class>
+			<res-type>文献紹介</res-type>
+			<bibl>
+				<bibl-desc>（１）援護50年史(ぎょうせい, 1997.3)</bibl-desc>
+				<bibl-note>http://wine.wul.waseda.ac.jp/record=b2275688~S12*jpn</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>（２）終戦と帝国艦艇 : わが海軍の終焉と艦艇の帰趨 / 福井静夫 著（出版協同社, 1961.5）</bibl-desc>
+				<bibl-note>http://wine.wul.waseda.ac.jp/record=b2092754~S12*jpn</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>（３）日本海軍編制事典 / 坂本正器,福川秀樹 編著（芙蓉書房出版, 2003.7）</bibl-desc>
+				<bibl-note>http://wine.wul.waseda.ac.jp/record=b2808556~S12*jpn</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>日本軍事史年表 : 昭和・平成 / 吉川弘文館編集部 編（吉川弘文館, 2012.3）</bibl-desc>
+				<bibl-note>http://wine.wul.waseda.ac.jp/record=b4020837~S12*jpn</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>CiNii Articles
+http://ci.nii.ac.jp/</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>聞蔵Ⅱビジュアル（朝日新聞オンライン記事データベース）
+http://www.wul.waseda.ac.jp/DOMEST/db_about/dna/dna.html</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>WINE（早稲田大学図書館OPAC）
+http://wine.wul.waseda.ac.jp/</bibl-desc>
+			</bibl>
+			<ans-proc>1.WINE（早稲田大学蔵書検索）のキーワード検索「復員」検索で出てくる『復員関係史料集成』、Webcat Plus、AV資料「激動の記録　第１部～５部」「葫蘆島大遣返 : 日本人難民105万引揚げの記録」を紹介した回答案を作成
+2.追加調査で、「激動の記録」自体はニュースではなく、「日本ニュース」を編集し1979年にNHKで放映されたドキュメンタリー番組だと判明「日本ニュース」は、NHK「戦争証言アーカイブス」で、一部（1940年（昭和15年）の第1号から、1948年末まで）無料公開。1945年11月のニュースの中から「復員」についてのニュース1945年11月「第259号　南鳥島より復員船帰る」を発見。また「日本人難民105万引揚げの記録」について、正しいタイトルと、内容の詳細リンクを発見。
+3.紹介する前に実物にあたって、少なくとも目次上で該当記事の有無を確認。
+4. R390ブラウズ　→　『日本軍事史年表』　→　『援護50年史』を発見。回答に追加。</ans-proc>
+			<pre-res>・WINE
+・終戦と帝国艦艇―わが海軍の終焉と艦艇の帰趨
+・あゝ復員船―引揚げの哀歓と掃海の秘録</pre-res>
+			<ptn-type>学部学生</ptn-type>
+			<system>
+				<reg-date>20150415115948</reg-date>
+				<lst-date>20160203112041</lst-date>
+				<sys-id>1000170884</sys-id>
+				<lib-id>3310007</lib-id>
+				<lib-name>早稲田大学図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000170884</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>『反離騒』を探している。</question>
+			<reg-id>20041214-1</reg-id>
+			<answer>屈原の『離騒』と関係のある文献ではないかと思い、『中国学芸大事典』を引いた。
+
+「はんりそう　反離騒　
+漢の揚雄作の文章の名。屈原の文が司馬相如にまさるほどすぐれているのに、世にいれられないで離騒を作り、みずから江に身を投じたのを非とし、
+遇不遇は命で、必ずしも身を沈めるに及ばないとして作ったもの。(以下略)」とあった。
+
+参考文献のひとつとして朱熹の『楚辞後語 二』があげられていた。
+
+『反離騒』、『楚辞後語』は所蔵が確認できなかった。
+Webcat、全国漢籍データベース、『中国叢書綜録』などを調べ、『楚辞後語』が収録されている他の文献を調べた。
+『楚辞集註』に収録されているとわかり、これは所蔵されていた。
+内容を確認すると『楚辞後語』が収録されており、『反離騒』が掲載されていた。</answer>
+			<crt-date>20050126</crt-date>
+			<solution>0</solution>
+			<keyword>反離騒</keyword>
+			<keyword>楚辞後語</keyword>
+			<keyword>楚辞集註</keyword>
+			<keyword>揚雄</keyword>
+			<keyword>朱熹</keyword>
+	<class type="NDC" version="9">920</class>
+			<res-type>所蔵調査</res-type>
+			<bibl>
+				<bibl-desc>『中国学芸大事典』　近藤春雄著　大修館書店　1978　ISBN:4469032018　p.669</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>NACSIS Webcat
+http://webcat.nii.ac.jp/　(2005/01/26確認)</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>全国漢籍データベース　(全国漢籍データベース協議会)　
+http://kanji.zinbun.kyoto-u.ac.jp/kanseki/　(2005/01/26確認)</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>『中国叢書綜録』　上海図書館編　上海古籍出版社　1982</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>『楚辞集註 三』　朱熹撰　中華書局　1991　(叢書集成初編 1819)</bibl-desc>
+			</bibl>
+			<system>
+				<reg-date>20050126105412</reg-date>
+				<lst-date>20100709223419</lst-date>
+				<sys-id>1000013874</sys-id>
+				<lib-id>3310037</lib-id>
+				<lib-name>近畿大学中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000013874</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>最も長生きした動物を調べています。</question>
+			<reg-id>20120806-1</reg-id>
+			<answer>　2007年10月にイギリスのバンゴー大学の研究者により明らかになったことですが、大西洋のアイスランド沖海底から引き揚げられたアイスランド貝(Arctica islandica)が、405～410年あまりも長く生きていたことが調査でわかっています。この記録は世界記録で有名なギネスブックにも登録されています。
+　○ ギネス・ワールド・レコード　 「最も古い軟体動物」 ： Oldest Mollusc. 2007-10-28　(資料６)
+　(http://www.guinnessworldrecords.com/records-1000/oldest-mollusc/  last_access:2012-11-15)
+
+　しかし、その後の2013年の同大学の追加調査でその記録はさらに100年も引き上げられ、最長のものは507歳であったことがこのほど判明しニュースとなりました（資料７ 2013-11-15）。</answer>
+			<crt-date>20120806</crt-date>
+			<solution>0</solution>
+			<keyword>動物最長寿</keyword>
+			<keyword>最長命</keyword>
+			<keyword>ギネスブック</keyword>
+			<keyword>guinness world records</keyword>
+			<keyword>新発見</keyword>
+			<keyword>二枚貝</keyword>
+			<keyword>世界記録</keyword>
+			<keyword>世界一</keyword>
+			<keyword>長寿動物</keyword>
+			<keyword>Arctica islandica</keyword>
+			<keyword>Quahog clam</keyword>
+			<keyword>Methuselahs</keyword>
+			<keyword>メトセラ</keyword>
+			<keyword>メトシェラ</keyword>
+	<class type="NDC" version="9">484</class>
+	<class type="NDC" version="9">480</class>
+	<class type="NDC" version="9">660</class>
+			<res-type>事実調査</res-type>
+			<con-type>動物</con-type>
+			<bibl>
+				<bibl-desc>【資料１】．『原色図鑑 続世界の貝』 p.79．　《本学所蔵 484.038//Sh33//(2)》</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料２】．『世界海産貝類大図鑑』 p.372．　《本学所蔵 484.038//Se22》</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料３】．『ものと人間の文化史 貝Ⅲ』 ｐ.798-799．　《本学所蔵 664.7//Sh81//3》</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料４】．『ポプラディア情報館　動物のふしぎ』 p.132～ &quot;哺乳類の寿命&quot; 《本学所蔵無》</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料５】．『トップランキング事典』 p.26～ &quot;生物&quot;　《本学所蔵無》</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料６】．ギネス英語版公式サイト（http://www.guinnessworldrecords.com/　参照 2012-08-03）</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料７】．Bangor Uni. Website　：　NEWS &amp; EVENTS &gt; Clam found to be over 500 years old (15/11/2013)
+（http://www.bangor.ac.uk/news/full.php.en?nid=16781&amp;tnid=0　last_access:2013-11-15）</bibl-desc>
+			</bibl>
+			<ans-proc>【一般の方からメールによる以下の参考質問を頂きました】
+　「最も長生きした動物を調べています。娘（小3）の質問がきっかけで調べ始めたのですが、インターネット上の『らばQキュー』というHPに長生きする動物が載っているのですが、これらの情報の裏をとれないかと思っていますが、可能でしょうか。貝のギネスレコードは220歳とこのHP上にあるのですが、ギネスレコードを図書館で確認することはできますか。また、大学の研究チームの発表した記事などはどのように検索したらいいのでしょうか。
+　調べたいと思っているのは、たとえば、長寿命のカメの推定年齢がどのように算出されたのかなどの研究結果のようなものを閲覧できないかと思っています。うまく説明ができないのですが、よろしくお願いします。」
+
+
+【以下回答のプロセスについて】
+◆ まず大学が契約しているいくつかの新聞記事データベースを使い、既知の情報の中から「二枚貝」と「長寿」or「長生き」のキーワードを選んで記事検索をかけます。すると以下のような記事が見つけられます。
+
+○ 大西洋海底から二枚貝採集　大往生、史上最長寿405年　英チーム、肉はがし年齢調べ 
+　・2007-10-29．　朝日新聞　夕刊．2社会面．p.16．
+・・・・・引用ここから
+ 　【ロンドン＝大野博人】大西洋のアイスランド沖海底から引き揚げられた二枚貝が400年あまりも生きていたことが明らかになった。これまで知られている動物の中で最も長生きとみられる。英バンゴー大学が28日、ウェブサイトで明らかにした＝写真、英紙デーリー・テレグラフのウェブサイトから。
+　この貝は大きさが約8.6センチ。昨年、同大学の研究チームが採集した中にあった。貝殻は、温かくエサのプランクトンが豊富な夏場に成長するため木の年輪のように１年ごとに層ができる。それを顕微鏡で数えたところ、年齢は405年から410年の間で、これまで最長とされていた二枚貝よりさらに約30年長いという。
+　研究チームは「この貝が若いころ、英国ではシェークスピアが『マクベス』や『ハムレット』を書いていたのだ」と、長寿ぶりをたたえた。採集時は生きていたが、年齢を調べる時に肉をはがしたため、偉大な生涯を終えたという。
+　研究者の一人は「何もしない静かで安全な暮らしだったから長生きできたのだろう。恐ろしく退屈な一生だったはずだ」とコメントしている。 
+・・・・・引用おわり
+
+○ 英国：400年生きた、二枚貝を発見－－アイスランド沖．毎日新聞．2007-10-31．朝刊．社会面．p.31．
+○ 動物最長寿 400歳の貝見つかる/アイスランド沖．読売新聞．2007-10-30．夕刊．18p.
+○ 〔編集手帳〕動物の最長寿「貝尊」．読売新聞．2007-11-02．朝刊．一面.
+
+
+◆ 次に上記記事には、英バンゴー大学のウェブサイトで明らかにされたとあるので、Googleで英国の Bangor Uni.を探し、その中の該当するニュース記事を探します。キーワードは「Clam(二枚貝)」。その他にも「longest animal lifespan」「longest -living」「logest-lived」「world&#039;s oldest animal」などのキーワードを使って、Google検索をかけると海外メディアでもこの重要な発見について取り上げた記事を多数みつけることができます。
+　また学名の &quot;Arctica Clam&quot; や &quot;islandic clam&quot;、&quot;quahog clam&quot; などの名称から wikipedia の記事のリンクを辿って詳細記事を見つけることもできます。
+
+・400 year old Clam Found. Bangor University Website（バンゴー大学ウェブサイト）. 2007-10-28．
+(http://www.bangor.ac.uk/research/fullnews.php.en?Id=382 参照 2012-08-03)
+・Jhon Roach. 405-Year-Old Clam Called Longest-Lived Animal. National Geographic News. 2007-10-29．
+(http://news.nationalgeographic.com/news/2007/10/071029-oldest-clam.html 参照 2012-08-03)
+・Longest Living Animal? Clam - 400 Years Old - Found In Icelandic Waters．ScienceDialy. 2007-10-28
+(http://www.sciencedaily.com/releases/2007/10/071028100032.htm 参照 2012-08-03)
+
+　「（部分抄訳）ギネスブックの記録によると、現存する長寿動物の記録は、1982年にアメリカ水域で採取された220歳の二枚貝である。また非公式の記録として博物館で見つかった374歳のアイスランド二枚貝がある。いずれの記録も最新の標本の前では影が薄くなってしまう。それは推定405～410歳の間で、貝殻に一年ごとに成長が刻まれる線を数えることによって評価されている。」
+　「…specimen, whose age, between 405 and 410 years, has been assessed by counting the annual growth lines in the shell.」とありますのでこの貝の年齢は、木の年輪のように殻のスジを数えて算出するようです。
+
+　【補記】 この2007年の調査では最長寿の貝は上記のように 405年～410年という報告でしたが、2013年の同大学の追加調査で最長寿は 507歳であることが明らかになりました。(資料７)
+ 「Preliminary analysis of the longest-lived clam by academics found it to be between 405 and 410 years. Recent further study of this clam, however, has revealed that it is 507 years old.」
+
+
+◆  また、ギネスレコードは下記の公式ウェブサイトから調べることができます。冊子体としても「ギネス世界記録2012」として刊行されているようですが、本学では所蔵しておりませんので確認できません。ウェブ版の内容を見る限りは、この2007年の発見を反映して既に記録は書き換えられているようです。「Clam」でサーチした結果です。
+　・ギネス・ワールド・レコード　 「最も古い軟体動物」：Oldest Mollusc. 2007-10-28
+　(http://www.guinnessworldrecords.com/records-1000/oldest-mollusc/ 参照 2012-08-03)
+
+
+◆ また、亀の年齢算出方法ですが、亀の年齢も甲羅のスジを数えるようですが、はがれることもあるようで正確には測れないそうです。
+　・「動物大百科12：両性・爬虫類」：本学所蔵 480/D81/12　３階開架　参考図書
+　＊亀の生態・寿命についての説明あり。
+　・東邦大学生物多様性学習プログラム(BiolTop)に説明あり。「カメの測定、年齢の判定」
+　（http://www.mnc.toho-u.ac.jp/v-lab/bioltop/exp/j2/j2-kaeru.html#how3　参照 2012-08-03）</ans-proc>
+			<referral>質問者による事前のプレ調査は公共図書館でなされた。</referral>
+			<pre-res>【元になる情報】　もとのメール内容から転載
+・『らばQ(キュー) ： 地球上で最も長生きする10の動物（2010年10月06日 22:42）』
+　（http://labaq.com/archives/51509816.html　参照 2012-08-06）
+　この情報のなかで出てくるアイスランド貝についてネット検索したところ、過去にそのような記事があったようです。
+　「アイスランドガイ(Arctica islandicaは学名)。 知られている(老死する)動物で 最長の寿命をもつとされている二枚貝。 220年が公式に認められている最長の年齢だったが、 最近、400年の年齢だったと確認された貝殻が発見されたとのことである。」
+　この記事は、推測ですが、MSN産経ニュース2007年10月30日付けのようなのですが、ネット上では最近の過去記事しか確認できません。 公共図書館のレファレンスサービスも受けましたが、主に図鑑や本に掲載されている長寿命ランキング結果のもでした。</pre-res>
+			<ptn-type>社会人</ptn-type>
+			<system>
+				<reg-date>20120806134208</reg-date>
+				<lst-date>20131115170732</lst-date>
+				<sys-id>1000109737</sys-id>
+				<lib-id>3310037</lib-id>
+				<lib-name>近畿大学中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000109737</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>海上自衛隊の艦艇に掲揚される旗について、「旭日旗」 が船尾にあったり 「日の丸」 が前にあったり、朝夕に上げ下ろしをしているがこれには何かルールがあるのか？</question>
+			<reg-id>20131004-4</reg-id>
+			<answer>　資料１の海上自衛隊訓令の 「海上自衛隊旗章規則（昭和30年12月27日制定）」 に以下の様に定められています。また旭日旗は旧海軍において軍艦旗として使用されていたものですが、その伝統を引き継いだ海上自衛隊でも同じものを“自衛艦旗”と称して掲揚しています（資料３）。
+
+・・・・・引用ここから
+【第２節】　国旗の掲揚
+（自衛艦の場合）
+第11条　自衛艦は、次の各号に掲げるところにより、国旗を掲揚しなければならない。
+（１） 停泊中にあつては、第15条第１項第１号の規定により自衛艦旗が掲揚されている間（同号ただし書の規定により自衛艦旗が掲揚される場合を除く。）、艦首の旗ざおに掲揚する。
+（２） 航海中にあつては、指揮官が特に国籍を表示する必要があると認めた場合にのみメインマストに掲揚する。
+２　前項第２号の場合において国旗と内閣総理大臣旗等又は指揮官旗とを併揚するときは、国旗は、右げんの方に掲揚するものとする。
+　（中　略）
+
+【第３節】　自衛艦旗の掲揚
+（自衛艦の場合）
+第15条　自衛艦は、次の各号に掲げる時間、艦尾の旗ざお（潜水艦が航海中である場合にあつてはセール上部の旗ざお）に自衛艦旗を掲揚しなければならない。ただし、乗員が常時乗り組んでいない自衛艦にあつては、当該乗員の乗り組むときに限り掲揚するものとする。
+（１） 停泊中にあつては、午前８時から日没までの時間。ただし、自衛隊の使用する船舶以外の船舶で旗章を掲げたものが自衛艦の近傍を航行する場合においては、旗章を識別できる間、自衛艦が外国港湾に停泊中の場合においては、必要に応じ何時でも掲揚するものとする。
+（２） 航海中にあつては、常時
+２　第12条第５項の規定は、自衛艦における自衛艦旗の掲揚について準用する。
+
+（武力行使等の場合）
+第15条の２　法第76条第１項の規定により出動を命ぜられた自衛艦が、武力を行使する場合には、自衛艦旗をメインマストに掲揚するものを例とする。
+２　前項の規定は、自衛艦が戦闘訓練を行なう場合に準用する。
+・・・・・引用おわり</answer>
+			<crt-date>20131004</crt-date>
+			<solution>0</solution>
+			<keyword>防衛省訓令</keyword>
+			<keyword>自衛艦旗</keyword>
+			<keyword>国旗</keyword>
+			<keyword>戦闘旗</keyword>
+			<keyword>プロトコル</keyword>
+			<keyword>礼法</keyword>
+			<keyword>護衛艦</keyword>
+			<keyword>海軍艦船</keyword>
+			<keyword>自衛隊法</keyword>
+			<keyword>通達文</keyword>
+	<class type="NDC" version="9">397</class>
+	<class type="NDC" version="9">557</class>
+			<res-type>事実調査</res-type>
+			<bibl>
+				<bibl-desc>【資料１】．海上自衛隊旗章規則（海上自衛隊訓令第44号）
+（【PDF】http://www.clearing.mod.go.jp/kunrei_data/a_fd/1955/ax19551227_00044_000.pdf　last_access:2013-10-04）</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料２】．防衛省 情報検索サービス　：　訓令等の検索
+（http://www.clearing.mod.go.jp/　last_access:2013-10-04）</bibl-desc>
+			</bibl>
+			<bibl>
+				<bibl-desc>【資料３】．自衛艦１００のトリビア. 海人社, 2011. (世界の艦船)
+http://iss.ndl.go.jp/books/R100000001-I046450601-00</bibl-desc>
+			</bibl>
+			<ans-proc>◆ Google等の検索エンジンを使って、Kw：“海上自衛隊”&amp;“旗”で検索する。
+　いくつかのブログの記事や、質問サイトなどに類似の問いを見つけられる。
+　・資料３の書籍のp.22-23に 「05：自衛官旗と艦首旗」 の記事が見つけられる (以下は海人社Websiteから)。
+　（【PDF】http://www.ships-net.co.jp/detl/201108z/022-023.pdf　last_access:2013-10-04）
+
+◆ 資料２の防衛省の検索サービスを使って、全機関から Kw：“旗章”で検索する。
+　資料１の旗章規則のほかにも、海上自衛隊旗章細則(昭和45年06月23日)、海上自衛隊旗章規則の解釈及び運営方針について(通達：昭和45年10月02日)などの関連文書が見つかる。</ans-proc>
+			<note>○旧陸軍などで使用していた「旭日旗（きょくじつき）」（日の丸から線が出ているデザイン）につ いて、写真や由来、歴史などについて知りたい。
+（https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000109718）</note>
+			<ptn-type>個人</ptn-type>
+			<contri>いわき市立いわき総合図書館</contri>
+			<system>
+				<reg-date>20131004152909</reg-date>
+				<lst-date>20131004162106</lst-date>
+				<sys-id>1000137811</sys-id>
+				<lib-id>3310037</lib-id>
+				<lib-name>近畿大学中央図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000137811</url>
+		</reference>
+	</result>
+	<result>
+		<reference>
+			<question>①雑誌『湖畔の声』に掲載されてた文章を探している。
+　・大正3年（1914）～大正15年（1926）のジョン・ヴォーリズとジュリア・ヴォーリズの書いた文章。
+　・大正8年（1918）～大正15年（1926）のマキ・ヴォーリズの書いた文章。
+②明治40年～４５年にわたり、『湖畔の声』発行以前に出されていたマンスリー・レター（謄写版で刷られたもの）の所蔵確認
+③ウィリアム・メレル・ヴォーリズが東京大学・京都大学・同志社大学で講義したことがあったようだが、
+　その時の講義録のようなものの所蔵の有無について。</question>
+			<reg-id>09-046</reg-id>
+			<answer>調査依頼　途中経過
+ご依頼①　大正9年までの調査結果では該当する文章は見つかりませんでした。
+ご依頼②　ご希望のマンスリーレター（謄写版）の所蔵はございません。
+ご依頼③　今のところ講義録に該当する資料の発見には至っておりません。
+                ただし、大正5年11月第四十九号は全頁に渡って「海老名弾正氏講演録」となっているため、
+　　　　　　　 ヴォーリズの講義録が掲載されているものがあるかもしれません。</answer>
+			<crt-date>00000000</crt-date>
+			<solution>1</solution>
+			<keyword>湖畔の声</keyword>
+			<keyword>ヴォーリズ</keyword>
+			<res-type>事実調査</res-type>
+			<ans-proc>■明治45年7月　第一号
+・1頁目、発刊之辞。
+・W.M.ヴォーリズ　MONTHLY LETTER　 6～７頁英文。　7～9頁和文翻訳。
+　「MY DBAR BROTHERS;
+　   Mr. Yoshida has asked me to put the monthly letter into the new magazine (&quot; The Voice at the 
+　Lake Side &quot;), so that not only all of you who have been receiving  it every month, but many other 
+　also may be able to read it.
+　  I believe that you will agree to this plan, and that  you will be glad it is to be put into the paper, 
+　because you  will enjoy the other parts of the paper even more than the letter. And I am sure you
+ will be glad to help in any  way to extend the paper&#039;s usefulness, so that many may  be helped by 
+　it. If possible, I hope you will induce your friends to take the new paper and to read its contents 
+　every month. There are, of course, many magazines already, and some of them are good. 
+　But there is no other issued in Omi, and no other that 　you can feel so intimately to be your own 
+　paper. So I hope the new venture may prove a success and a blessing.
+ 　 With this explanation, let me add just a few words that I had expected to write in this month&#039;s 
+　regular 　&quot; monthly letter.&quot;」以下略
+■大正1年8月　第二号
+・W.M.ヴォーリズ　MONTHLY LETTER　７～９頁英文。　10頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正1年9月　第三号
+・W.M.ヴォーリズ　MONTHLY LETTER　７～8頁英文。　9～10頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正1年10月　第四号
+・W.M.ヴォーリズ　MONTHLY LETTER　8～10頁途中まで英文。　10～11頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正1年11月　第五号
+・W.M.ヴォーリズ　MONTHLY LETTER　15～16頁英文。　17～18頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正1年12月　第六号
+・W.M.ヴォーリズ　MONTHLY LETTER　17頁～18頁英文。　19～20頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正2年1月　第七号
+・W.M.ヴォーリズ　MONTHLY LETTER　17～18頁英文。　18途中～19頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正2年2月　第八号
+・W.M.ヴォーリズ　MONTHLY LETTER　20～21頁英文。　21途中～22頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正2年3月　第九号
+・W.M.ヴォーリズ　MONTHLY LETTER　1９～20頁英文。　20途中～21頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正2年4月　第十号
+・W.M.ヴォーリズ　詩歌　19～20頁和文意訳詩歌
+　「左に揚ぐるはヴォーリズ氏が過般舞子に大患の御静養中なる有栖川殿下の為め御病餘の御慰め
+　にもとささげまつりし英詩を意訳せるものなり。」
+・W.M.ヴォーリズ　MONTHLY LETTER　24～25頁和文
+　「右はヴォーリズ市横浜地洋丸甲板上にありて今や出発せんとせる時口述せしものを村田氏の聴
+　取せしもの」としてMONTHLY LETTER掲載
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正2年　5,6,7,8月号は発行がないもよう。第十号に横浜より出発の記述あり。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正2年9月　第十一号
+・１頁目にヴォーリズの写真あり。「今や故国遠く父母の膝下にありて休養し来る十月を帰して帰
+　来せらる、吾人は先生が捲土重来、花々しく奮闘せらるるの状目？に接するを喜び－（以下略）－」
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正２年10月　第十二号
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正2年11月　第十三号
+・W.M.ヴォーリズ文章はなし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正2年12月　第十四号
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+・１頁目に湖声社同人として以下の氏名が列挙されている。
+　村田幸一郎
+　武田猪平
+　富永亨
+　ダブリユ、エム、ヴォーリズ（在米）
+　吉田悦蔵（在米）
+■大正3年1月　第十五号
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正3年2月　第十六号
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正3年3月　第十七号
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+・紫電生「ヴォーリズ氏一行を迎ふ」の文章あり。
+　ヴォーリズ氏が盲腸のために手術を受けた顛末。また、3月10日にヴォーリズ氏ならびにヴォ
+　ーリズ氏両親が吉田悦蔵氏とともに横浜港に到着予定との内容あり。
+■大正3年4月　第十八号
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正3年5月　第十九号
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正3年6月　第二十号
+・W.M.ヴォーリズ文章なし。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+・表紙に「来朝せるヴォーリズ氏両親」の写真あり。
+・吉田悦蔵「謝辞」11頁掲載。「ヴォーリズ師今健在也、諸君にマンスリーレターを以て本誌上にらん」の文章あり。
+・13頁、「六月中雑信」中に次に二つの文書あり。
+　「今月はヴォーリズ氏渡清して上海漢口に活躍せらる二十五日頃帰幡の筈建築業の為也然して純益を多く得て伝導せん為也」
+　「ヴォーリズ氏邸宅建設中」
+■大正3年7月　第二十一号
+・W.M.ヴォーリズ　MONTHLY LETTER　10～12頁途中まで英文。　12途中～13頁和文翻訳。
+・14頁、「六月号雑誌」中に次の一文あり。「ヴォーリズ氏宅棟上げ了り屋根葺工事中」。
+■大正3年8月　第二十二号
+・W.M.ヴォーリズ　MONTHLY LETTER　7～8頁まで英文。　9～10頁まで和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+・16頁、「八月中雑信」中に次の一文あり。「ウォーターハウス氏夫妻、ヴォーリズ両親並にメレル氏レーカー、ヴォーゲル、
+　吉田の諸君軽井沢駅に赴き休養と修養せらる。」
+■大正3年9月　第二十三号
+W.M.ヴォーリズ文章なし。
+ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正3年10月　第二十四号
+・W.M.ヴォーリズMONTHLY LETTER　7～9頁途中まで英文。　9頁途中～10頁和文翻訳。
+・16頁、「九月中雑信」中に次の一文あり。「軽井沢から八幡へ同人皆九月十五日に帰来しました、ヴォーリズ氏家族、
+　ウォーターハウス氏家族其他ヴォゲル、レーカーの両氏は無事で益々盛んであります。－以下略－」
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正3年11月　第二十五号
+・W.M.ヴォーリズ　MONTHLY LETTER　3頁英文　３～４頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正３年12月　第二十六号
+・W.M.ヴォーリズMONTHLY LETTER　1～頁途中まで英文。　2頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし。
+■大正4年1月　第二十七号
+・W.M.ヴォーリズMONTHLY LETTER　2頁英文。　2～３頁途中和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年2月　第二十八号
+・W.M.ヴォーリズMONTHLY LETTER　3頁英文。　3～４頁途中まで和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年３月　第二十九号
+・W.M.ヴォーリズMONTHLY LETTER　3～４頁英文。　４頁途中～5頁途中まで和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年４月　第三十号
+・W.M.ヴォーリズMONTHLY LETTER　3頁英文。　3頁途中～4頁途中まで和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年５月　第三十一号
+・W.M.ヴォーリズMONTHLY LETTER　4～5頁途中まで英文。　5頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年6月　第三十二号
+・W.M.ヴォーリズMONTHLY LETTER　2～3頁途中まで英文。　３頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年７月　第三十三号
+・W.M.ヴォーリズMONTHLY LETTER　4頁英文。　４頁途中～５頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年８月　第三十四号
+・W.M.ヴォーリズMONTHLY LETTER　4頁英文。　４頁途中～５頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年９月　第三十五号
+・W.M.ヴォーリズMONTHLY LETTER　2頁英文。　2頁途中～3頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正４年10月　第三十六号
+・W.M.ヴォーリズMONTHLY LETTER　4頁英文。　同4頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正4年11月　第三十七号　
+・W.M.ヴォーリズMONTHLY LETTER　3頁英文。　2～4頁途中和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正4年12月　第三十八号
+・W.M.ヴォーリズMONTHLY LETTER　４頁英文。　同4頁和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年1月　第三十九号
+・W.M.ヴォーリズMONTHLY LETTER　3頁英文　同3頁和文翻訳
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年2月　第四十号
+・W.M.ヴォーリズMONTHLY LETTER　2頁和文翻訳。　3頁英文。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年3月　第四十一号
+・W.M.ヴォーリズMONTHLY LETTER　3頁英文　3～4頁途中和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年4月　第四十二号
+・W.M.ヴォーリズMONTHLY LETTER　2～4英文和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年5月　第四十三号
+・W.M.ヴォーリズMONTHLY LETTER　2～3英文和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年6月　第四十四号
+・W.M.ヴォーリズMONTHLY LETTER　2～3頁英文和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年7月　第四十五号
+・W.M.ヴォーリズMONTHLY LETTER　3～4頁英文和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年8月　第四十六号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年9月　第四十七号
+・W.M.ヴォーリズMONTHLY LETTER　3頁英文和文翻訳
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年10月　第四十八号
+・W.M.ヴォーリズMONTHLY LETTER　2～3英文和文翻訳
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年11月　第四十九号
+・全頁　海老名弾正氏講演録
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正5年12月　第五十号
+・W.M.ヴォーリズMONTHLY LETTER　3頁英文和文翻訳
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年1月　第五十一号
+・W.M.ヴォーリズMONTHLY LETTER　3～4英文和文翻訳
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年2月　第五十二号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+　「読者諸君に告ぐ」として次のような告知あり。
+　「湖畔の声も近頃は毎号千五百部を発行し、その内の大多数は江州の田舎伝道のために使用せらるることと
+　なりました、就ては愈々万人向けとする為、且神の福音を誰にでもよく解る様に且趣味あり、熱心あり、教訓あり、
+　其上に神の力に満ちて多くの兄弟姉妹を救いに導く手段としたいのです。
+　其れ故来る三月号より大改革を施します即ち本誌と付録に分ち本誌は四頁共平易なる文章を掲載し、実例を多
+　くします。そして付録には、教勢其他特別の文章を載せる事と致します。―（以下略）―」
+■大正6年3月　第五十三号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+　「読者諸君へ」として次のような告知あり。
+　「―省略―ヴォーリズ氏も来月から雄大の筆を振われます。外国のお話を沢山載せたいと存じます、本月は朝鮮
+　に行かれましたので忙しい為め休まれました。―中略―来月は教勢、英文欄、等を付録として出します。」
+■大正6年4月　第五十四号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年5月　第五十五号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年6月　第五十六号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年7月　第五十七号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年8月　第五十八号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年9月　第五十九号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年10月　第六十号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年11月　第六十一号　（この号は２ページのみ）
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正6年12月　第六十二号
+・W.M.ヴォーリズMONTHLY LETTER　7頁英文和文翻訳。
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年1月　第六十三号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年2月　第六十四号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年3月　第六十五号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年4月　第六十六号
+・W.M.ヴォーリズMONTHLY LETTER　２頁和文のみ
+・W.M.ヴォーリズ「悔みの手紙」　２頁から3頁
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年5月　第六十七号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年6月　第六十八号
+・4頁雑報に近江療養院の開院式の様子に関する記事あり。ヴォーリズによる病院設立趣旨演説他があったとの記述。
+　演説内容等はなし。
+■大正7年7月　第六十九号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年９月　第七十号
+・W.M.ヴォーリズ「職業の選択」　２～3頁
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年9月　第七十一号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年11月　第七十二号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正7年12月　第七十三号
+・W.M.ヴォーリズ作の詩「A PRAYER」(祈り)1頁
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+■大正8年1月　第七十四号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ文章なし
+・4頁、「雑報」に以下の記事あり。「ヴォーリズ氏の婚約成立　一柳子爵令嬢まき子さまと芽出度く婚約が成立しました、
+　まき子さまは米国に前後九年遊学された方で、学識と信仰の高い淑女です、私どもの団体に御加入せらるる事は
+　湖団の為に主の祝福であると信じます」
+■大正8年2月　第七十五号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・4頁、「雑報」に以下の記事あり。「本月を以ってヴォーリズ氏の来朝されしより満十四年になります今や第十五周年の
+　活躍に一歩を踏み出さんとするに当り、過去を顧みる時に、―以下略―」
+■大正8年3月　第七十六号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・１頁目に「A PRAYER FOR 1919」という英文あり。
+■大正8年4月　第七十七号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+■大正8年5月　第七十八号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・4頁、「雑報」に以下の記事あり。「ヴォーリズ氏のご結婚は六月に挙行されることとなりました、一柳嬢が御病気で
+　あった為です。」
+■大正8年6月　第七十九号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・4頁、「雑報」に以下の記事あり。「ヴォーリズ氏は朝鮮に出張されて帰幡早々文部省の招待により東京災害防止博覧会
+　にて『建築学上より見たる災害防止』の日本語講演をされました。」「ヴォーリズ氏と一柳まき子嬢との御結婚式は六月
+　参日東京明治学院にて挙行されますから本誌の到着の時分は、蜜月旅行中と思って下さい。」
+■大正８年７月　第八十号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・１頁目に写真掲載あり。題して「六月三日東京明治学院会堂にて結婚式後撮影す」
+・4頁、「雑報」に以下の記事あり。「子爵令嬢と米人との理想的結婚　昨日明治学院の会堂でいと清らに厳かに行はる
+　―以下略―」
+　「一柳子の令嬢と米国建築技師ヴ氏の結婚　新郎は近江八幡に永年居住して日本建築会に功ある人　新婦は米国
+　プリンマー大学を出身の現代式才媛―以下略―」
+■大正８年８月　第八十一号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+■大正８年９月　第八十二号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+■大正８年10月　第八十三号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+■大正8年11月　第八十四号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・3頁目途中から4頁に以下の記事あり。「湖西伝道瞥見　附　ヴォリス夫妻　茅屋仮住居の事」
+■大正8年12月　第八十五号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・４頁目ヴォリス氏指導の聖書研究会の事、十一月七日のミッション集会の事。
+■大正９年１月　第八十六号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・4頁、「雑報」に「一柳剛氏の永眠」の記事あり。
+■大正９年２月　第八十七号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・１頁目に「本誌の新装」として文章あり
+　「本年二月は我団体に取って思出の多い時期である、二月二日は我団体創立者たるヴォーリス氏が我国土を踏みて
+　より拾五年目に相当するので、其紀念の祝会を開いた―中略―又予が以前巡回伝道の機関として発行していたりし
+　霊潮も、十二年以前の二月に認可を得て初号を出したのであるが、今月から湖畔の声と合併して、新しい生命をつづ
+　けることにした　―以下略―」
+・3頁目、吉田悦蔵「湖畔の人（一）」あり。ヴォーリス著「日本に於ける芥種」（英文）、古い日記、機関雑誌湖畔の声、
+　英文「マスタート・シード」などをもとに過去十数年の歴史を書くとの記述あり。
+・4頁目に「ヴォーリズ氏渡鮮」の記事あり。
+・10頁目「雑報」に「ヴォーリズ氏来朝十五年紀念会と八幡基督教青年会館開館式講演会」の記事あり。
+■大正9年3月　第八十八号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・１頁目、　社告「本誌は霊潮と合併し、旧来の体裁を改め紙数をも増加致しましたから定価を別記の如く
+　引き上げねばならぬ事になりました―以下略―」
+・2頁「湖畔の人（二）」
+■大正9年4月　第八十九号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・4頁目、「湖畔の人（三）」
+■大正9年5月　第九十号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・10頁、「雑報」にヴォーリズ氏米国へ出立の記事あり。
+■大正9年6月　第九十一号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・4頁から５頁目、「湖畔の人（五）」
+■大正９年７月　第九十二号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・7～8頁目、「湖畔の人（六）」
+■大正9年8月　第九十三号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・「湖畔の人」は筆者の都合にて今回は休回
+■大正9年9月　第九十四号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+・「雑報」に以下の文章あり。
+　「ヴォリズ氏帰らるる　本年四月社用にて米国へ赴かれてたヴォリズ氏は八月十一日無事横浜に着せられ、
+　軽井沢に小憩の後十四日八幡に帰られ、青年会館の用務を終へて翌朝婦人と共に明石の舅氏の病気を訪問、
+　軽井沢へ赴かれたり。」
+■大正9年10月　第九十五号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+■大正9年11月　第九十六号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし
+■大正9年12月　第九十七号
+・W.M.ヴォーリズMONTHLY LETTERなし 
+・ジョン・ヴォーリズ、ジュリア・ヴォーリズ、マキ・ヴォーリズ文章なし</ans-proc>
+			<ptn-type>外部機関</ptn-type>
+			<system>
+				<reg-date>20100215162518</reg-date>
+				<lst-date>20100218172629</lst-date>
+				<sys-id>1000063471</sys-id>
+				<lib-id>3310064</lib-id>
+				<lib-name>神奈川大学図書館</lib-name>
+				<file-num>5</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000063471</url>
+		</reference>
+	</result>
+</result_set>

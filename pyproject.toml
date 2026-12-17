@@ -1,6 +1,6 @@
 [project]
 name = "bibliograph-mcp"
-version = "2.0.0"
+version = "2.1.0"
 description = "Scholarly search for AI assistants, Japan and Korea first: one MCP server gathering NDL, WARP, CiNii, J-STAGE, JDCat, KCI and Open Access Korea, OpenAlex, Semantic Scholar, Crossref and Japanese name/authority lookup, with one typed envelope and one receipts ledger."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -46,7 +46,7 @@ dependencies = [
     "pydantic>=2.7.0",
     "requests>=2.31",
     "pdfminer.six>=20231228",
-    "korea-scholarship-mcp @ git+https://github.com/ckgerteis/korea-scholarship-mcp@v0.7.0",
+    "korea-scholarship-mcp @ git+https://github.com/ckgerteis/korea-scholarship-mcp@v0.7.2",
 ]
 
 [project.scripts]

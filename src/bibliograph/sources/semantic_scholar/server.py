@@ -38,6 +38,7 @@ from ... import receipt_ids as _rids
 from ... import namematch as NM
 
 __version__ = "2.1.4"
+M.register_server("semantic_scholar", __version__)
 
 # ==============================================================================
 # Configuration

@@ -121,7 +121,13 @@ def resolve_name_readings(kanji: str) -> str:
 name-type tags and all three romanisations.
 
 The first reading is the most established, not a verified one (佐藤 → satō,
-then saitō). Confirm it against the source before it enters a citation."""
+then saitō). Confirm it against the source before it enters a citation.
+
+A full name JMnedict does not list whole comes back with readings empty and
+the readings under parts.surname and parts.given instead: at the boundary
+typed (佐藤 郁哉, split_as_typed) or at an inferred one (佐藤郁哉,
+split_inferred, with alternative_splits). The parts are never joined into a
+full reading; use name_authority for the reading a person actually uses."""
     return respond('resolve_name_readings', {"kanji": kanji}, lambda: names_core.resolve_name_readings(_db(), kanji))
 
 
@@ -202,7 +208,13 @@ Prefer this reading to JMnedict's for a citation when a heading exists: it is
 catalogue-verified. Pen names, art names and other related names appear only
 when the authority record lists them. An empty result means no heading was
 found under the forms searched, not that the person has none; the forms are
-in plan.query_forms."""
+in plan.query_forms.
+
+Headings are ordered by match_basis.kanji_match: exact (the name as typed),
+variant (another writing of it), partial (same surname, or a longer name),
+reading-only (same reading, different kanji: usually a different person).
+match_basis.confidence follows from it; it grades the kanji match, not the
+identification, so check life dates before taking a heading as the person."""
     return respond('name_authority', {"name": name}, lambda: _name_authority(name))
 
 

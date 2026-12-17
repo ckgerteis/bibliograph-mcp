@@ -23,15 +23,21 @@ Diagnostic codes used here (beside mediation's RECEIPT_* codes):
                  name_authority, no heading was found under the forms searched.
   INDEX_MISSING  the local dictionary index is not built.
   SERVICE_ERROR  Web NDL Authorities did not answer a name_authority lookup.
+  FULL_NAME_SPLIT  resolve_name_readings found no entry for a full name and read
+                 it as surname | given at a listed surname: inferred, not attested.
 """
 from __future__ import annotations
 
 from typing import Any, Callable, Optional
 
 from ... import mediation as M
+from ... import receipt_ids as _rids
 from . import authorities
 
 SERVER = "jmnedict"
+
+from . import __version__ as _names_version  # noqa: E402
+M.register_server(SERVER, _names_version)
 
 EDRDG = ("JMnedict, JMdict, KANJIDIC2 and RADKFILE/KRADFILE: Electronic Dictionary "
          "Research and Development Group (EDRDG), used under the Group's licence "
@@ -126,7 +132,20 @@ def respond(operation: str, params: dict, compute: Callable[[], dict]) -> str:
     else:
         items.append(M.make_item(matched_in="dictionary",
                                  record_type=KIND.get(operation, operation), extra=result))
-        diagnostics += _notes(result)
+        if result.get("split_inferred"):
+            parts = result.get("parts") or {}
+            diagnostics.append(M.diag(
+                "warning", "FULL_NAME_SPLIT",
+                f"No entry for {result.get('kanji')}; read as "
+                f"{(parts.get('surname') or {}).get('kanji')} | {(parts.get('given') or {}).get('kanji')}, "
+                "a split inferred from listed surnames, not attested.",
+                "Readings are per part and are not joined. Confirm the reading the "
+                "person uses against the source, or use name_authority."
+                + (" Other splits the dictionary allows: "
+                   + "; ".join(result["alternative_splits"]) + "."
+                   if result.get("alternative_splits") else "")))
+        else:  # the split's note says what FULL_NAME_SPLIT says; send it once
+            diagnostics += _notes(result)
         if result.get("hint"):
             diagnostics.append(M.diag("info", "NOTE", str(result["hint"])))
 
@@ -141,4 +160,10 @@ def respond(operation: str, params: dict, compute: Callable[[], dict]) -> str:
         total=len(items), start=1, items=items, diagnostics=diagnostics,
         attribution=_attribution(operation))
     env.update(extra_keys)
+    if operation == "name_authority":
+        # Name each heading in the receipt by its NDLA id. Until 5 Dec 2026 the
+        # receipt's result_ids was empty here, so the receipts ledger recorded
+        # an authority lookup with no result in it.
+        _rids.complete(env, lambda it: _rids.prefixed(
+            "ndla:", ((_rids.extra_of(it).get("ids") or {}).get("ndla"))))
     return M.emit(env)

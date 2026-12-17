@@ -1,0 +1,24 @@
+{
+  "@context" : "http://iiif.io/api/image/2/context.json",
+  "@id" : "https://da2.library.ryukoku.ac.jp/image/?IIIF=/13/130060/130060-0001.tif",
+  "protocol" : "http://iiif.io/api/image",
+  "width" : 3459,
+  "height" : 7369,
+  "sizes" : [
+     { "width" : 108, "height" : 230 },
+     { "width" : 216, "height" : 460 },
+     { "width" : 432, "height" : 921 }
+  ],
+  "tiles" : [
+     { "width" : 256, "height" : 256, "scaleFactors" : [ 1, 2, 4, 8, 16, 32 ] }
+  ],
+  "profile" : [
+     "http://iiif.io/api/image/2/level1.json",
+     { "formats" : [ "jpg" ],
+       "qualities" : [ "native","color","gray","bitonal" ],
+       "supports" : ["regionByPct","regionSquare","sizeByForcedWh","sizeByWh","sizeAboveFull","rotationBy90s","mirroring"],
+       "maxWidth" : 1500,
+       "maxHeight" : 1500
+     }
+  ]
+}

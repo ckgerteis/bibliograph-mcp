@@ -204,8 +204,13 @@ given, a matching mode, typed diagnostics, an attribution line, and — when
   term does not exist), `INDEX_MISSING` (the local SQLite index is not
   built — run `scripts/build_index.py`), and `SERVICE_ERROR` (one live
   service in `find_scholar` did not answer; the other candidates' ranking
-  still holds), and `SERVER_ERROR` (the tool failed inside bibliograph; the
-  message quotes the exception — a fault to report, not an absence of data).
+  still holds), `FULL_NAME_SPLIT` (warning, `resolve_name_readings`: the
+  whole string is not in JMnedict, so the readings shown are for a listed
+  surname and given name it was split into; the split is inferred, not
+  attested, and other splits the dictionary allows are named — check the
+  person's own reading), and `SERVER_ERROR` (the tool
+  failed inside bibliograph; the message quotes the exception — a fault to report,
+  not an absence of data).
 - **Receipt diagnostics**, from the shared ledger module: `RECEIPT_NOT_DEPOSITED`
   (neither `MCP_RECEIPT_DIR` nor `MCP_RECEIPT_LOG` is set, so nothing was
   written) and `RECEIPT_WRITE_FAILED` (the folder was set but the write

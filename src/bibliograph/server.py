@@ -46,6 +46,11 @@ SOURCES: dict[str, str] = {
     "cinii": "bibliograph.sources.cinii.server",
     "jstage": "bibliograph.sources.jstage.server",
     "jdcat": "bibliograph.sources.jdcat.server",
+    "jpsearch": "bibliograph.sources.jpsearch.server",
+    "iiif": "bibliograph.sources.iiif.server",
+    "kokkai": "bibliograph.sources.kokkai.server",
+    "irdb": "bibliograph.sources.irdb.server",
+    "crd": "bibliograph.sources.crd.server",
     "openalex": "bibliograph.sources.openalex.server",
     "semantic_scholar": "bibliograph.sources.semantic_scholar.server",
     "crossref": "bibliograph.sources.crossref.server",
@@ -155,8 +160,8 @@ class Suite:
         def bibliograph_status() -> str:
             """Which sources this bibliograph server loaded, each with its version and
 tools, and any source that was skipped with the reason. Name these versions when
-a search result is cited: a count is reproducible only against the release that
-made it. Also reports the day's OpenAlex budget (spent, remaining, reset time and
+a search result is cited, together with the date: a count depends on both the release
+and the state of the index on the day. Also reports the day's OpenAlex budget (spent, remaining, reset time and
 OpenAlex's current price per request type): check it before a large sweep."""
             return json.dumps(suite.status(), ensure_ascii=False, indent=1)
 

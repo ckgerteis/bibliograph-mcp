@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<hit_num>1</hit_num>
+	<results_get_position>1</results_get_position>
+	<results_num>200</results_num>
+	<results_cd>0</results_cd>
+<result>
+		<reference>
+			<question>赤坂にあった引揚者寮、引揚者住宅について知りたい。</question>
+			<reg-id>6000011564</reg-id>
+			<answer>『港区史　下巻』P.1426-1427に、「引揚援護」について書かれている。
+昭和24年1月当時、都営引揚者の寮は、港区内に6施設あった。「赤坂寮」は、昭和20年12月15日開設、木造二建、収容人員168人、所在地赤坂一ツ木町36とある。
+
+『赤坂青山町連合会　創立５０周年記念誌』P.134「元近衛歩兵第三連隊跡」の写真に、引揚者住宅が写っている。
+
+読売新聞DB[ヨミダス歴史館]に、以下の記事があった。
+1948年12月19日朝刊「戦災者寮焼く」
+赤坂一ツ木町56元近衛三連隊跡戦災者共同住宅一ツ木寮2号館、（中略）木造2階建て約150坪を全焼。
+
+1961年2月2日朝刊「戦災者住宅（赤坂一ツ木）焼く」
+港区赤坂一ツ木町36戦災者住宅一つ木寮4号館1階から出火、同木造2階建て一むね約300㎡を全焼。同住宅は（中略）終戦後兵舎を改造したもので6むね並んでいるが、前にも3むねが焼けた。
+
+1961年2月2日夕刊「引き揚げ赤坂寮焼く」
+赤坂一ツ木町36引き揚げ者寮4号館から出火、木造2階建て660㎡を全焼した。同寮は、前年に1号館1607㎡を全焼、昭和23年（1948）に2号館が焼けており、残りは3号館ひと棟となった。赤坂消防署で原因を調べている。
+
+『東京都全住宅案内図帳　昭和34年』（港区北部）P.29を見ると、一ツ木町に「引揚者寮」は見えないが、1号館、3号館、4号館と書かれている建物がある。
+また、『火災保険特殊地図　溜池・赤坂見附・青山御所・青山通り方面　昭和２５年（１９５０）～昭和３０年（１９５５）』を見ると、赤坂見附方面№15、№16、№17のそれぞれ１、３、４号館の場所は「都営住宅」とある。
+№15の都営住宅（1号館か）の隣は焼跡（２号館か）となっている。
+（2020年3月更新）</answer>
+			<crt-date>20190803</crt-date>
+			<solution>0</solution>
+			<keyword>引揚者（ヒキアゲ　シャ）</keyword>
+			<keyword>赤坂寮（アカサカ　リョウ）</keyword>
+			<res-type>文献紹介</res-type>
+			<con-type>郷土,その他</con-type>
+			<bibl>
+				<bibl-desc>港区史下巻東京都港区役所／編集東京都港区役所</bibl-desc>
+				<bibl-note>P.1426-1427</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>赤坂青山町連合会　創立５０周年記念誌記念誌発行編集委員会／編赤坂青山町会連合会</bibl-desc>
+				<bibl-note>P.134</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>東京都全住宅案内図帳　複製昭和３４年東京住宅協会／編東京住宅協会</bibl-desc>
+				<bibl-note>P.29</bibl-note>
+			</bibl>
+			<bibl>
+				<bibl-desc>火災保険特殊地図昭和25年（1950）～昭和30年（1955）都市製図社</bibl-desc>
+				<bibl-note>№15、№16、№17</bibl-note>
+			</bibl>
+			<system>
+				<reg-date>20250314003006</reg-date>
+				<lst-date>20250314003006</lst-date>
+				<sys-id>1000364268</sys-id>
+				<lib-id>2300158</lib-id>
+				<lib-name>港区立三田図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=ref_view&amp;id=1000364268</url>
+		</reference>
+	</result>
+</result_set>

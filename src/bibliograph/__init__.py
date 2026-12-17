@@ -9,4 +9,4 @@ NDL Authorities), with open-access PDFs fetched into a named folder under the
 same receipts, each source keeping its own rate limits, credit lines and
 typed diagnostics inside one shared response envelope and receipt ledger."""
 
-__version__ = "2.0.0"
+__version__ = "2.1.0"
