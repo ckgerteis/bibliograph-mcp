@@ -99,7 +99,8 @@ def _squash(s):
     volume can arrive as a value, a newline and a run of indentation."""
     return re.sub(r"\s+", " ", s).strip() or None if s else None
 
-__version__ = "1.5.2"
+__version__ = "1.5.3"
+M.register_server("ndl", __version__)
 
 # httpx logs every request URL at INFO. There is no credential in an NDL request,
 # so nothing leaks — but a search term travels in that URL, and the line lands on
@@ -115,14 +116,24 @@ logging.getLogger("mcp").setLevel(logging.WARNING)
 # ==============================================================================
 
 SRU_BASE = "https://ndlsearch.ndl.go.jp/api/sru"
-TIMEOUT = 30.0
+# Read timeout. NDL was measured on 7 December 2026 taking 33 to 36 seconds to
+# answer some queries it had not answered recently; the same query repeated was
+# immediate. 30 seconds lost those answers. Connecting is given less.
+TIMEOUT = 60.0
+CONNECT_TIMEOUT = 15.0
 USER_AGENT = "ndl-mcp/1.0 (scholarly research; +https://github.com/ckgerteis/ndl-mcp)"
 
 # Filed with the NDL: a minimum one-second interval, requests issued serially.
 MIN_REQUEST_INTERVAL = 1.0
 
-# NDL answers 429 even inside that interval, so a 429 buys a single backoff.
+# NDL answers 429 even inside that interval (about one request in four at six
+# seconds' spacing on 7 December 2026, with no Retry-After), so a 429 buys a
+# backoff, and a second 429 a longer one. Then the server gives up.
 BACKOFF_SECONDS = 10.0
+SECOND_BACKOFF_SECONDS = 25.0
+# One request, at most this many sends: the first, plus retries for 429 or for
+# one read timeout.
+MAX_ATTEMPTS = 3
 
 # Filed with the NDL: a ceiling on the records returned by a single search.
 # Deliberately far below the NDL's own limit of 500 — no mechanical bulk retrieval.
@@ -371,33 +382,48 @@ async def _sru_request(params: dict[str, Any]) -> str:
     but it enforces one, and answers HTTP 429 when it is exceeded. Observed on
     19 August 2026 at well under one request per second sustained, so the filed
     one-second floor is a minimum and not a guarantee. On 429 the server backs
-    off once, honouring Retry-After, and then gives up rather than pressing.
+    off, honouring Retry-After, at most twice, and then gives up rather than
+    pressing. A read timeout is retried once. Never more than MAX_ATTEMPTS sends.
     """
     global _last_request_at
     clean = {k: v for k, v in params.items() if v is not None and v != ""}
     headers = {"User-Agent": USER_AGENT, "Accept": "application/xml"}
+    timeout = httpx.Timeout(TIMEOUT, connect=CONNECT_TIMEOUT)
+    backoffs = 0
+    timed_out = False
     async with _rate_lock:
-        for attempt in (0, 1):
+        for attempt in range(MAX_ATTEMPTS):
+            last = attempt == MAX_ATTEMPTS - 1
             wait = MIN_REQUEST_INTERVAL - (time.monotonic() - _last_request_at)
             if wait > 0:
                 await asyncio.sleep(wait)
             try:
-                async with httpx.AsyncClient(timeout=TIMEOUT) as client:
+                async with httpx.AsyncClient(timeout=timeout) as client:
                     resp = await client.get(SRU_BASE, params=clean, headers=headers)
+            except httpx.ReadTimeout:
+                # NDL goes on computing a slow answer and keeps it, so the same
+                # request repeated once is usually answered at once. Once only:
+                # a second silence is reported, not pressed.
+                if timed_out or last:
+                    raise
+                timed_out = True
+                continue
             finally:
                 _last_request_at = time.monotonic()
-            if resp.status_code != 429 or attempt == 1:
+            if resp.status_code != 429 or last:
                 break
+            fallback = BACKOFF_SECONDS if backoffs == 0 else SECOND_BACKOFF_SECONDS
+            backoffs += 1
             retry_after = resp.headers.get("Retry-After")
             try:
-                pause = float(retry_after) if retry_after else BACKOFF_SECONDS
+                pause = float(retry_after) if retry_after else fallback
             except ValueError:
-                pause = BACKOFF_SECONDS
+                pause = fallback
             # Only a finite, non-negative number of seconds is honoured. "nan"
             # parsed, min() kept it, and asyncio.sleep(nan) never returns on
             # Python 3.10-3.12: inside _rate_lock that hung every later call.
             if not math.isfinite(pause) or pause < 0:
-                pause = BACKOFF_SECONDS
+                pause = fallback
             await asyncio.sleep(min(pause, 30.0))
     resp.raise_for_status()
     return resp.text
@@ -410,7 +436,7 @@ def _error_diag(exc: Exception) -> dict:
             return M.diag(
                 "error",
                 "RATE_LIMITED",
-                "NDL Search declined this request as too frequent (HTTP 429), after one backoff.",
+                "NDL Search declined this request as too frequent (HTTP 429), after backing off and retrying.",
                 "Wait a minute and repeat the search. The result is unknown, not empty — "
                 "do not read this as an absence in the index.",
             )
@@ -432,7 +458,8 @@ def _error_diag(exc: Exception) -> dict:
             "error",
             "TRANSPORT_ERROR",
             f"Could not reach NDL Search: {type(exc).__name__}.",
-            "Network or timeout failure; the query was not answered.",
+            "Network or timeout failure; the query was not answered. A timeout here "
+            "means NDL stayed silent twice; the result is unknown, not empty.",
         )
     # Anything else was raised after the service answered — a numberOfRecords
     # that is not a number, an unexpected element shape — and is a malformed

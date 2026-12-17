@@ -83,6 +83,7 @@ logging.getLogger("pdfminer").setLevel(logging.ERROR)
 # ==============================================================================
 
 SERVER_NAME = "fetch"
+M.register_server(SERVER_NAME, __version__)
 DOWNLOAD_ENV = "BIBLIOGRAPH_DOWNLOAD_DIR"
 MAX_BYTES = 100 * 1024 * 1024
 MAX_REDIRECTS = 5

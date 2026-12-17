@@ -1,5 +1,5 @@
 """
-mediation.py — unified response envelope for the whole server family (v2.3.0).
+mediation.py — unified response envelope for the whole server family (v2.4.0).
 
 One file, vendored byte-identical into cinii-mcp, jstage-mcp, ndl-mcp and
 korea-scholarship-mcp. Until 19 Aug 2026 there were **two** files both calling
@@ -36,7 +36,37 @@ import json
 from datetime import datetime, timezone
 from typing import Any, Optional
 
-SCHEMA_VERSION = "2.3.0"
+SCHEMA_VERSION = "2.4.0"
+
+# The release that issued a receipt (schema 2.4.0, after the public cinii-mcp,
+# jstage-mcp and ndl-mcp 27 Nov 2026). The public servers are one source each
+# and set a single SERVER_VERSION. bibliograph loads every source into one process
+# and shares this module, so a single global would carry whichever source was
+# imported last. Each source registers its own release under the `server` name
+# it passes to build_envelope, and the receipt names both that release and the
+# bibliograph release, as "cinii 3.4.0; bibliograph 1.12.1". The value is outside the
+# query hash, so a hash stays comparable across releases.
+_SERVER_VERSIONS: dict[str, str] = {}
+
+
+def register_server(name: str, version: str) -> None:
+    """Record the release of the source that builds envelopes as `name`."""
+    _SERVER_VERSIONS[str(name)] = str(version)
+
+
+def server_version(name: str) -> Optional[str]:
+    """'<source> <release>; bibliograph <release>', or as much of it as is known."""
+    parts = []
+    v = _SERVER_VERSIONS.get(str(name))
+    if v:
+        parts.append(f"{name} {v}")
+    try:
+        from . import __version__ as suite
+    except Exception:  # pragma: no cover - module used outside the package
+        suite = None
+    if suite:
+        parts.append(f"bibliograph {suite}")
+    return "; ".join(parts) or None
 
 # Unicode blocks used for script detection.
 _HIRA = (0x3040, 0x309F)
@@ -239,7 +269,8 @@ def scrub(value: Any) -> Any:
     return value
 
 
-def make_receipt(normalized: str, params: dict, items: list[dict]) -> dict:
+def make_receipt(normalized: str, params: dict, items: list[dict],
+                 server_version: Optional[str] = None) -> dict:
     """A loggable, citable receipt: stable hash + the record identifiers.
 
     Credential-bearing parameters must be stripped by the caller before they
@@ -261,11 +292,14 @@ def make_receipt(normalized: str, params: dict, items: list[dict]) -> dict:
         )
         if ident:
             ids.append(ident)
-    return {
+    receipt = {
         "issued_at": datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds"),
         "query_hash": qhash,
         "result_ids": ids,
     }
+    if server_version:
+        receipt["server_version"] = server_version
+    return receipt
 
 
 def build_envelope(
@@ -338,7 +372,7 @@ def build_envelope(
         "diagnostics": diagnostics
         or [diag("info", "OK", f"{len(items)} record(s) returned.", None)],
         "coverage_note": coverage_note,
-        "receipt": make_receipt(normalized, params, items),
+        "receipt": make_receipt(normalized, params, items, server_version(server)),
         "attribution": attribution,
     })
     if suggestions:

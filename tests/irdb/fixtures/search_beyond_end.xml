@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:prism="http://prismstandard.org/namespaces/basic/2.0/" xmlns:dc="http://purl.org/dc/elements/1.1/" xml:lang="ja">
+  <title>IRDB OpenSearch | 引揚 引揚</title>
+  <id>https://irdb.nii.ac.jp/opensearch/search?q=%E5%BC%95%E6%8F%9A&amp;start=10001&amp;format=atom</id>
+  <updated>2026-12-13T15:53:36Z</updated>
+  <opensearch:totalResults>297</opensearch:totalResults>
+  <opensearch:startIndex>10001</opensearch:startIndex>
+  <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+  <link href="https://irdb.nii.ac.jp/opensearch/search?q=%E5%BC%95%E6%8F%9A&amp;amp;start=10001&amp;amp;format=atom"/>
+</feed>

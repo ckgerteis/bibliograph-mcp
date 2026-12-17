@@ -47,6 +47,7 @@ def _emit(env: dict) -> str:
 from ... import namematch as NM
 
 __version__ = "3.2.2"
+M.register_server("jstage", __version__)
 
 # httpx logs every request URL at INFO. There is no credential in a J-STAGE
 # request, so nothing leaks — but a search term travels in that URL, and the

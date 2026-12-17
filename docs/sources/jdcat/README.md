@@ -125,6 +125,8 @@ buckets as `{label, count}` and the source's `other_count`.
 | `ZERO_RESULTS` | info | the query ran and matched nothing in JDCat's deposits |
 | `FACET_COUNTS_PER_LABEL` | info | facets are per label and pre-filter; never sum them |
 | `FILTER_LABEL_NOT_IN_FACETS` | warning | a filter value is not among the labels the query's facets returned |
+| `FACETS_TRUNCATED` | info | a facet had more than 20 buckets; only its 20 largest are listed |
+| `RECORDS_TRIMMED` | warning | the page would not fit in one tool call (20,000 characters); trailing records were left out, and the hint gives the `size` and `page` that continue |
 | `DATE_FILTER_FIRST_DATE_ONLY` | info | the window filtered on each record's first indexed date; an upper bound was closed out to its last day |
 | `NOT_FOUND` | warning | OAI `idDoesNotExist` for the record asked for |
 | `BAD_IDENTIFIER` | error | the input is not a JDCat id, OAI identifier or record URL; no request was made |

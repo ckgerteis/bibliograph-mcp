@@ -1,5 +1,5 @@
 """
-JDCat source (v0.1.1)
+JDCat source (v0.1.2)
 =====================
 Search and record retrieval over JDCat, 人文学・社会科学総合データカタログ (Japan
 Data Catalog for the Humanities and Social Sciences), the federated metadata
@@ -48,6 +48,7 @@ from __future__ import annotations
 
 import asyncio
 import calendar
+import json
 import logging
 import re
 import time
@@ -67,10 +68,18 @@ from ... import receipt_ids as _rids
 
 
 def _emit(env: dict) -> str:
-    """mediation.emit, after conforming the envelope to the family schema."""
-    return M.emit(_rids.finish(env))
+    """mediation.emit, after conforming the envelope to the family schema.
 
-__version__ = "0.1.1"
+    The text returned to the client is compact JSON, not mediation's indented
+    form. A default search of 20 records came to some 61,000 characters indented
+    (青年団, 5 December 2026), over what a client accepts from one tool call, and
+    the answer was set aside unread; about a third of that was indentation. The
+    ledger still records the envelope through M.emit, unchanged.
+    """
+    return json.dumps(json.loads(M.emit(_rids.finish(env))),
+                      ensure_ascii=False, separators=(",", ":"))
+
+__version__ = "0.1.2"
 
 logging.getLogger("httpx").setLevel(logging.WARNING)
 logging.getLogger("httpcore").setLevel(logging.WARNING)
@@ -80,6 +89,7 @@ logging.getLogger("httpcore").setLevel(logging.WARNING)
 # ==============================================================================
 
 SERVER_NAME = "jdcat"
+M.register_server(SERVER_NAME, __version__)
 SITE = "https://jdcat.jsps.go.jp"
 SEARCH_URL = f"{SITE}/api/records/"
 OAI_URL = f"{SITE}/oai"
@@ -92,6 +102,12 @@ USER_AGENT = (f"bibliograph-mcp jdcat/{__version__} (interactive scholarly use; 
 MIN_REQUEST_INTERVAL = 3.0
 BACKOFF_SECONDS = 15.0
 MAX_RECORDS = 50
+DEFAULT_RECORDS = 10  # 20 overflowed a client's per-call limit (5 Dec 2026)
+# A broad query's facets can outweigh its records: 朝鮮 (5 Dec 2026) returned 772
+# Time Period(s) buckets and 249 Topic buckets, 37,790 characters of facets beside
+# 22,161 of records. Each facet sent to the client keeps its largest buckets.
+MAX_FACET_BUCKETS = 20
+MAX_RESPONSE_CHARS = 20_000  # of compact JSON, before the receipt fields
 ABSTRACT_CHARS = 600
 
 MATCHING_MODE = "metadata_conjunction"
@@ -617,7 +633,9 @@ class SearchInput(BaseModel):
         "inclusive: date_to '1919' is sent as 1919-12-31."))
     date_to: Optional[str] = Field(None, pattern=r"^\d{4}(-\d{2}(-\d{2})?)?$",
                                    description="End of the date window; with date_from.")
-    size: int = Field(20, ge=1, le=MAX_RECORDS, description=f"Records to return, at most {MAX_RECORDS}.")
+    size: int = Field(DEFAULT_RECORDS, ge=1, le=MAX_RECORDS, description=(
+        f"Records to return, default {DEFAULT_RECORDS}, at most {MAX_RECORDS}. JDCat records "
+        "are long; read the facets first and page, rather than raising this."))
     page: int = Field(1, ge=1, description="Results page. There is no auto-pagination.")
 
     @model_validator(mode="after")
@@ -778,8 +796,61 @@ def search_envelope(p: SearchInput, payload: Optional[dict], diagnostics: list[d
     )
     env["endpoint"] = SEARCH_URL
     env["endpoint_provenance"] = PROVENANCE["search"]
-    env["facets"] = facets
+    env["facets"], cut = _trim_facets(facets)
+    if cut:
+        env["diagnostics"].append(M.diag(
+            "info", "FACETS_TRUNCATED",
+            "Facets list their " + str(MAX_FACET_BUCKETS) + " largest buckets only: " + "; ".join(
+                f"{name} {kept} of {total}" for name, kept, total in cut) + ".",
+            "other_count is JDCat's own figure and does not include the buckets left out. "
+            "Narrow the query or add a filter to see the rest."))
+    _fit(env, p)
     return env
+
+
+def _fit(env: dict, p: "SearchInput") -> None:
+    """Drop trailing records until the answer is within MAX_RESPONSE_CHARS.
+
+    Records vary a great deal in length, so a page that fits for one query does
+    not for another (default page, 5 December 2026: 青年団 22,872 characters,
+    朝鮮 28,217; 50 records of 朝鮮 118,151). An answer the client sets aside
+    unread is worth less than a shorter one that says where to continue.
+    """
+    def size() -> int:
+        return len(json.dumps(env, ensure_ascii=False, separators=(",", ":"), default=str))
+
+    items = env.get("items") or []
+    asked = len(items)
+    while len(items) > 1 and size() > MAX_RESPONSE_CHARS:
+        items.pop()
+    if len(items) < asked:
+        kept = len(items)
+        first = (p.page - 1) * p.size
+        env["diagnostics"].append(M.diag(
+            "warning", "RECORDS_TRIMMED",
+            f"Returned {kept} of the {asked} records on this page: the full page would not "
+            f"fit in one tool call (limit {MAX_RESPONSE_CHARS:,} characters). "
+            f"Records {first + kept + 1} to {first + asked} were left out, not missing.",
+            f"Ask again with size={kept}"
+            + (f" and page={first // kept + 2}" if first % kept == 0 else "")
+            + " to continue, or use jdcat_get_record for one record in full."))
+
+
+def _trim_facets(facets: dict) -> tuple[dict, list[tuple[str, int, int]]]:
+    """Each facet's MAX_FACET_BUCKETS largest buckets, and what was cut.
+
+    Applied after the filter-label check, which reads every bucket.
+    """
+    out: dict = {}
+    cut: list[tuple[str, int, int]] = []
+    for name, f in facets.items():
+        buckets = list(f.get("buckets") or [])
+        if len(buckets) > MAX_FACET_BUCKETS:
+            buckets.sort(key=lambda b: -(b.get("count") or 0))  # stable: ties keep JDCat's order
+            cut.append((name, MAX_FACET_BUCKETS, len(buckets)))
+            buckets = buckets[:MAX_FACET_BUCKETS]
+        out[name] = dict(f, buckets=buckets)
+    return out, cut
 
 
 def record_envelope(raw: str, oai_id: str, xml_text: Optional[str],

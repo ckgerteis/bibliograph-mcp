@@ -70,7 +70,10 @@ import uuid
 from datetime import datetime, timezone
 from typing import Any, Iterable, Mapping, Optional
 
-LEDGER_VERSION = "1.2.0"
+# 1.3.0 (bibliograph 1.12.1, 17 Dec 2026): envelope lines carry server_version, the
+# release that issued the receipt (mediation schema 2.4.0). Additive: earlier
+# lines lack the key and verify unchanged.
+LEDGER_VERSION = "1.3.0"
 
 _LOCK = threading.Lock()
 _GENESIS = "0" * 64
@@ -240,6 +243,7 @@ def record_envelope(env: Mapping[str, Any]) -> Optional[dict]:
             "coverage_note": bool(env.get("coverage_note")),
             "query_hash": rec.get("query_hash"),
             "issued_at": rec.get("issued_at"),
+            "server_version": rec.get("server_version"),
             "result_ids": rec.get("result_ids") or [],
         })
         return _write(line)
@@ -557,7 +561,7 @@ def to_csv(path: str, out: str) -> int:
     import csv
     cols = ["ts", "session", "kind", "server", "operation", "term", "script",
             "matching_mode", "total", "returned", "breadth", "diagnostics",
-            "error", "query_hash", "receipt_id"]
+            "error", "query_hash", "server_version", "receipt_id"]
     n = 0
     with open(out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")

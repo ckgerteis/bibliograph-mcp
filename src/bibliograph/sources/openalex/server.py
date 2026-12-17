@@ -37,6 +37,7 @@ from ... import receipt_ids as _rids
 from ... import namematch as NM
 
 __version__ = "2.1.5"
+M.register_server("openalex", __version__)
 
 # ==============================================================================
 # Configuration

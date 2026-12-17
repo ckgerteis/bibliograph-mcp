@@ -99,6 +99,7 @@ def _emit(env: dict) -> str:
     return M.emit(_rids.finish(env, _receipt_id))
 
 __version__ = "0.2.1"
+M.register_server("ndl-dl-mcp", __version__)
 
 logging.getLogger("httpx").setLevel(logging.WARNING)
 logging.getLogger("httpcore").setLevel(logging.WARNING)

@@ -91,7 +91,7 @@ Extensions UI; the app then owns the registration.
 **Why not a config entry.** It was tried on 17 September and it does not hold.
 An `ndl_dl` entry written directly into `claude_desktop_config.json` at 18:58
 was gone by 19:57, the file having been rewritten at 19:11 by the app; re-applied
-at 19:57, it was gone again after CG's restart, and no `mcp-server-ndl_dl.log`
+at 19:57, it was gone again after the author's restart, and no `mcp-server-ndl_dl.log`
 was ever created, so the app never attempted to start it. This build
 re-serialises that file from its own state and discards entries added underneath
 it. The bundle route is not a convenience here, it is the only durable one.

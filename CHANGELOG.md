@@ -6,6 +6,56 @@ cited with it. Before 2.0.0 the suite version fixed a set of six server release
 tags through its dependency pins. A count produced under one release is not
 reproducible under another.
 
+## 2.1.0 — 2026-12-17
+
+Built from the author's development platform (shoshi 1.12.1) by the same
+export as 2.0.0. Five new sources, fixes to six existing ones, and receipts
+that name the release that issued them. Nothing is removed and no tool is
+renamed.
+
+- **New sources.** `kokkai` 0.1.0: the minutes of the National Diet and the
+  Imperial Diet (`kokkai_search_speeches`, `kokkai_search_meetings`,
+  `kokkai_get_meeting`). `jpsearch` 0.1.0: Japan Search, the national
+  cross-search of Japanese digital archives (`jpsearch_search`,
+  `jpsearch_get_item`, `jpsearch_database`, `jpsearch_presets`). `iiif` 0.1.1:
+  `iiif_probe`, which reads a IIIF manifest and reports what images a holder
+  serves: the master's pixel size, the largest single request, whether full
+  resolution is reachable as tiles, and the licence. `irdb` 0.1.0: Japan's
+  institutional repositories through NII's IRDB (`irdb_search`, `irdb_get_record`). `crd` 0.1.0: the
+  NDL's Reference Kyōdō Database of library reference cases and research
+  guides (`crd_search`, `crd_get_record`); its terms permit use only where
+  no economic return is received. Each source's README under `docs/sources/`
+  gives its access terms and limits.
+- **Receipts name their release (envelope schema 2.4.0, ledger 1.3.0).** Every
+  receipt carries `server_version`, as `"cinii 3.4.0; bibliograph 2.1.0"`:
+  the source's own release and this package's. Lines in a receipts folder
+  carry the same field, and `bibliograph-mcp-ledger csv` adds a column for
+  it. The field is outside the query hash, so hashes stay comparable with
+  receipts made under 2.0.0, and earlier lines verify unchanged.
+- **`cinii` 3.4.0.** Searched records carry their DOI, read from
+  `dc:identifier` where CiNii leaves `prism:doi` empty (33 of 90 records in a
+  live test on 17 December 2026); receipts list such records by DOI. Record
+  lookups survive CiNii's browser challenge (HTTP 202, first seen 4 December
+  2026) by finding the record through the search API, flagged
+  `RECORD_FROM_SEARCH`; a lookup the search cannot satisfy is
+  `RECORD_PAGE_BLOCKED`, not an absence. NCIDs are accepted. The separate
+  cinii-mcp repository's 3.3.1 and this source's earlier 3.3.1 were different
+  releases; this source is numbered 3.4.0 to leave that collision behind.
+- **`ndl` 1.5.3.** A slow answer is waited for (60 s, one retry) and a second
+  HTTP 429 buys a second, longer backoff; no request is sent more than three
+  times. Measured against receipt ledgers in which about one NDL call in four
+  had failed.
+- **`warp` 0.3.1.** `warp_fetch_file` (0.3.0) reads a single archived file,
+  under the same WARP terms as the other tools. The User-Agent sent to WARP
+  gives this repository's address and no personal email address.
+- **`names` 0.2.2 and `jdcat` 0.1.2**: smaller repairs; see each source's
+  CHANGELOG under `docs/sources/`.
+- **korea-scholarship-mcp pinned at v0.7.2** (was v0.7.0): a failed
+  connection is tried a second time, OAK is addressed as `www.oak.go.kr`, and
+  an empty KCI harvest window is reported as `OAI_NO_RECORDS`, not as a parse
+  failure.
+- JDCat stays opt-in, as in 2.0.0.
+
 ## 2.0.0 — 2026-11-01
 
 **One server.** bibliograph-mcp is no longer a suite pinning six separate

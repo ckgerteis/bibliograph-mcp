@@ -4,6 +4,23 @@ Versions are the thing to cite. A result produced under one release is not
 reproducible against another, so the release actually used should be named in
 the text and, where a version DOI exists, cited by it.
 
+## 0.2.2 - 2026-12-05
+
+Released in bibliograph 1.7.1.
+
+- **`name_authority` ranks by kanji match.** Each heading carries
+  `match_basis.kanji_match`: `exact`, `variant` (another writing of the name,
+  or one differing only by a glyph the NDL normalises, 鷗/鴎, 龍/竜), `partial`
+  (the searched writing is the heading's surname, or the heading's name runs
+  on past it) or `reading-only`. Confidence follows from it. Life dates and
+  qualifiers in a heading (渡辺, 亨, 機械工学) are not part of the name. A name
+  typed as the NDL writes it (丸山, 真男) is accepted.
+- **`resolve_name_readings` answers unlisted full names per part.** The split
+  is inferred (`split_inferred`, `FULL_NAME_SPLIT`, with `alternative_splits`
+  when the dictionary allows more than one), or taken as typed when the name
+  has a space or comma (`split_as_typed`). Readings are never joined.
+  Surrounding spaces no longer defeat a lookup.
+
 ## 0.2.1 - 2026-11-01
 
 - **A tool that fails inside bibliograph says so.** Only a missing index was caught;

@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" version="2.0" xml:lang="ja">
+  <channel>
+    <title>IRDB OpenSearch | 引揚 引揚</title>
+    <link>https://irdb.nii.ac.jp/opensearch/search?q=%E5%BC%95%E6%8F%9A&amp;count=20&amp;start=1</link>
+    <description>「IRDBは国立情報学研究所が提供する日本の学術機関リポジトリポータルです。日本の学術機関リポジトリに蓄積された学術雑誌論文，学位論文，紀要論文，研究報告書等を検索することができます。」</description>
+    <language>ja</language>
+    <copyright>Copyright(C) National Institute of Informatics</copyright>
+    <pubDate>Sun, 13 Dec 2026 15:52:19 +0900</pubDate>
+    <opensearch:totalResults>297</opensearch:totalResults>
+    <opensearch:startIndex>1</opensearch:startIndex>
+    <opensearch:itemsPerPage>20</opensearch:itemsPerPage>
+    <item>
+      <title>出港地別引揚者数 (昭和20-32年) : 日本統計年鑑 9 (昭和33年) 表21</title>
+      <link>https://irdb.nii.ac.jp/06924/0007511552</link>
+      <author>厚生省援護局庶務課</author>
+      <author>Japan. Ministry of Health and Welfare. Relief Bureau. General Affairs Section</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2039127</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1959-03-30</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>出港地別引揚者数 (昭和20-31年) : 日本統計年鑑 8 (昭和32年) 表23</title>
+      <link>https://irdb.nii.ac.jp/06924/0007497038</link>
+      <author>厚生省引揚援護局引揚課</author>
+      <author>Japan. Ministry of Health and Welfare. Relief Bureau. Repatriation Section</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2038718</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1957-12-25</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>出港地別引揚者数 (昭和20-30年) : 日本統計年鑑 7 (昭和30-昭和31年) 表17</title>
+      <link>https://irdb.nii.ac.jp/06924/0007496613</link>
+      <author>厚生省引揚援護局引揚課</author>
+      <author>Japan. Ministry of Health and Welfare. Relief Bureau. Repatriation Section</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2038293</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1957-02-01</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>府県別引揚申告者数 (昭和25年) : 日本統計年鑑 7 (昭和30-昭和31年) 表18</title>
+      <link>https://irdb.nii.ac.jp/06924/0007496614</link>
+      <author>総理府統計局</author>
+      <author>Japan. Prime Minister's Office. Statistics Bureau</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2038294</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1957-02-01</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>引揚状況. 方面別引揚者数 (昭和20-28年) : 日本統計年鑑 6 (昭和29年) 表22A</title>
+      <link>https://irdb.nii.ac.jp/06924/0007467908</link>
+      <author>引揚援護庁援護局引揚課</author>
+      <author>Japan. Repatriation Relief Agency. Relief Bureau. Repatriation Section</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2037847</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1955-05-10</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>引揚状況. 府県別引揚申告者数及び職業別, 産業別14才以上就業中の引揚申告者数 (昭和25年) : 日本統計年鑑 6 (昭和29年) 表22B</title>
+      <link>https://irdb.nii.ac.jp/06924/0007467909</link>
+      <author>総理府統計局</author>
+      <author>Japan. Prime Minister's Office. Statistics Bureau</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2037848</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1955-05-10</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>引揚者状況. 方面別引揚者数 (昭和20-27年) : 日本統計年鑑 5 (昭和28年) 表21A</title>
+      <link>https://irdb.nii.ac.jp/06924/0007467548</link>
+      <author>引揚援護庁援護局引揚課</author>
+      <author>Japan. Repatriation Relief Agency. Relief Bureau. Repatriation Section</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2037487</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1954-05-20</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>引揚者状況. 府県別引揚申告者数及び職業別, 産業別14才以上就業中の引揚申告者数 (昭和25年) : 日本統計年鑑 5 (昭和28年) 表21B</title>
+      <link>https://irdb.nii.ac.jp/06924/0007467549</link>
+      <author>総理府統計局</author>
+      <author>Japan. Prime Minister's Office. Statistics Bureau</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2037488</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1954-05-20</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>陸海軍及一般居留民方面別引揚数 (昭和22年6月-23年3月) : 日本統計年鑑 1 (昭和24年) 表58</title>
+      <link>https://irdb.nii.ac.jp/06924/0007393092</link>
+      <author>外務省</author>
+      <author>Japan. Ministry of Foreign Affairs</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2035881</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1949-10-05</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>方面別引揚者数 (昭和21年6月-23年3月) : 日本統計年鑑 1 (昭和24年) 表59</title>
+      <link>https://irdb.nii.ac.jp/06924/0007393093</link>
+      <author>外務省</author>
+      <author>Japan. Ministry of Foreign Affairs</author>
+      <contributor>一橋大学経済研究所</contributor>
+      <subject>人口移動</subject>
+      <subject>統計</subject>
+      <subject>経済</subject>
+      <subject>Statistics</subject>
+      <subject>Economics</subject>
+      <subject>Migration</subject>
+      <subject>人口移動</subject>
+      <subject>Migration</subject>
+      <category>Data or Dataset</category>
+      <URI>https://d-repo.ier.hit-u.ac.jp/records/2035882</URI>
+      <description type="text">公的統計: 集計データ、統計表</description>
+      <pubDate>1949-10-05</pubDate>
+      <irname>一橋大学</irname>
+    </item>
+    <item>
+      <title>日本社会における「引揚者」に関する認識の考察 : 行政側と当事者側の相互交渉を手がかりに</title>
+      <link>https://irdb.nii.ac.jp/01484/0007372004</link>
+      <author>劉, 罡</author>
+      <category>Departmental Bulletin Paper</category>
+      <URI>http://hdl.handle.net/11133/4588</URI>
+      <description type="text">This paper examines how “repatriates” (hikiagesha) were perceived and treated in the early postwar years through an analysis of government policies and the responses of the repatriates themselves. Focusing on the implementation of repatriation policies as part of Japan’s postwar reconstruction, it clarifies how the state sought to reintegrate large numbers of returnees from former colonies into society while categorizing them administratively as “recipients of relief.” At the same time, many repatriates rejected this passive label and emphasized their contributions to the empire, demanding public recognition as competent and deserving citizens. By juxtaposing the administrative recognition of repatriates with the self-understandings of the returnees, this study reveals the dynamics between state and individual in early postwar Japan and highlights the tensions surrounding notions of welfare, merit, and responsibility. It also points to the risk that emphasizing victimhood or contribution may obscure the negative legacy of Japan’s colonial rule．</description>
+      <pubDate>2026-03-31</pubDate>
+      <irname>愛知工業大学</irname>
+    </item>
+    <item>
+      <title>戦後復興体験の語りによる高齢者教育の意義に関する研究 -南種子町長谷地区開拓事業における南方引揚者の生涯学習実践を通して-</title>
+      <link>https://irdb.nii.ac.jp/00835/0007367385</link>
+      <author>久保田, 治助</author>
+      <author>Kubota, Harusuke</author>
+      <category>Departmental Bulletin Paper</category>
+      <URI>https://waseda.repo.nii.ac.jp/records/2007853</URI>
+      <pubDate>2026-03-15</pubDate>
+      <irname>早稲田大学</irname>
+    </item>
+    <item>
+      <title>引揚港調査記 : 広島・大竹港</title>
+      <link>https://irdb.nii.ac.jp/01276/0007320066</link>
+      <author>西井, 麻里奈</author>
+      <category>Journal Article</category>
+      <URI>https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=KO32003001-20251200-0084</URI>
+      <description type="text">はじめに
+1. フィールドワーク報告
+2. 東栄地区港湾緑地の整備と、探知講堂の保存
+3. 「ストーンアート事業」の背景
+4. 大竹の歴史を描く
+おわりに</description>
+      <pubDate>2025-12</pubDate>
+      <irname>慶應義塾大学</irname>
+    </item>
+    <item>
+      <title>2025年度大会参加記② : 戦後の引揚港を媒介項とする戦争記憶・記念化の問い直し</title>
+      <link>https://irdb.nii.ac.jp/01276/0007320068</link>
+      <author>劉, 罡</author>
+      <category>Journal Article</category>
+      <URI>https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=KO32003001-20251200-0111</URI>
+      <pubDate>2025-12</pubDate>
+      <irname>慶應義塾大学</irname>
+    </item>
+    <item>
+      <title>戦後日本における引揚者人口の地域分布 : 統計資料にみる都道府県別の定着傾向の分析</title>
+      <link>https://irdb.nii.ac.jp/01040/0006928939</link>
+      <author>西崎, 純代</author>
+      <author>Nishizaki, Sumiyo</author>
+      <subject>引揚</subject>
+      <subject>人口移動</subject>
+      <subject>統計分析</subject>
+      <category>Departmental Bulletin Paper</category>
+      <URI>https://rikkyo.repo.nii.ac.jp/records/2001923</URI>
+      <description type="text">論文</description>
+      <pubDate>2025-07-25</pubDate>
+      <irname>立教大学</irname>
+    </item>
+    <item>
+      <title>戦時非常体制下における沖縄出身南洋移民女性の戦時引揚：性別役割分業の変容についての再考</title>
+      <link>https://irdb.nii.ac.jp/01075/0006788143</link>
+      <author>川島　淳</author>
+      <category>Departmental Bulletin Paper</category>
+      <URI>https://okiu1972.repo.nii.ac.jp/records/2000213</URI>
+      <pubDate>2025-03-31</pubDate>
+      <irname>沖縄国際大学</irname>
+    </item>
+    <item>
+      <title>地域における継承的アーカイブを活用した「次世代の平和教育」の構築⑶　－京都府舞鶴市を事例として－</title>
+      <link>https://irdb.nii.ac.jp/01474/0006843050</link>
+      <author>外池, 智</author>
+      <author>TONOIKE, Satoshi</author>
+      <subject>京都府舞鶴市</subject>
+      <subject>戦争遺跡</subject>
+      <subject>平和博物館</subject>
+      <subject>舞鶴引揚記念館</subject>
+      <category>Departmental Bulletin Paper</category>
+      <URI>https://air.repo.nii.ac.jp/records/2001567</URI>
+      <pubDate>2025-03-31</pubDate>
+      <irname>秋田大学</irname>
+    </item>
+    <item>
+      <title>吉田知子の文学における〈糞〉と〈幽霊〉 : 「終りのない夜」「引揚者収容所」「恩珠」を中心に</title>
+      <link>https://irdb.nii.ac.jp/00926/0006761013</link>
+      <author>長嶋, 皓太</author>
+      <category>Departmental Bulletin Paper</category>
+      <URI>https://repository.dl.itc.u-tokyo.ac.jp/records/2013510</URI>
+      <pubDate>2025-03-31</pubDate>
+      <irname>東京大学</irname>
+    </item>
+    <item>
+      <title>龍井からの引揚経験者の記憶  ―戦後70年目に書かれた回想記録より―</title>
+      <link>https://irdb.nii.ac.jp/01487/0006855141</link>
+      <author>大野, 絢也</author>
+      <author>オオノ, ジュンヤ</author>
+      <author>OHNO, Junya</author>
+      <category>Departmental Bulletin Paper</category>
+      <URI>https://u-shizuoka-ken.repo.nii.ac.jp/records/2000315</URI>
+      <description type="text">application/pdf</description>
+      <pubDate>2025-03-28</pubDate>
+      <irname>静岡県立大学</irname>
+    </item>
+    <item>
+      <title>｢米海軍第21工兵大隊 The blackjack の翻訳—沖縄最大の引揚港となった久場崎港の歴史(中)｣</title>
+      <link>https://irdb.nii.ac.jp/00846/0006715574</link>
+      <author>中村, 春菜</author>
+      <category>Departmental Bulletin Paper</category>
+      <URI>https://u-ryukyu.repo.nii.ac.jp/records/2021222</URI>
+      <pubDate>2025-03-21</pubDate>
+      <irname>琉球大学</irname>
+    </item>
+  </channel>
+</rss>

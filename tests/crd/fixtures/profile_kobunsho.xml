@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<hit_num>9</hit_num>
+	<results_get_position>1</results_get_position>
+	<results_num>20</results_num>
+	<results_cd>0</results_cd>
+<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>川崎市公文書館</lib-name>
+			<abbr>川崎市公文書館</abbr>
+			<pro-key>カワサキシコウブンショカン</pro-key>
+			<zip-code>211-0051</zip-code>
+			<add-pref>神奈川県</add-pref>
+			<add-city>川崎市中原区</add-city>
+			<add-street>宮内４丁目１番１号</add-street>
+			<tel1>044-733-3933</tel1>
+			<fax>044-733-2400</fax>
+			<lib-url>http://</lib-url>
+			<isil>JP-3000042</isil>
+			<system>
+				<reg-date>20261014101338</reg-date>
+				<lst-date>20261021190152</lst-date>
+				<lib-id>9000007</lib-id>
+				<lib-name>川崎市公文書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=9000007</url>
+		</profile>
+	</result>
+	<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>東京都公文書館</lib-name>
+			<abbr>東京都公文書館</abbr>
+			<pro-key>トウキョウトコウブンショカン</pro-key>
+			<zip-code>185-0024</zip-code>
+			<add-pref>東京都</add-pref>
+			<add-city>国分寺市</add-city>
+			<add-street>泉町2-2-21</add-street>
+			<tel1>042-313-8440</tel1>
+			<tel1-note>整理閲覧担当</tel1-note>
+			<tel2>042-313-8450</tel2>
+			<tel2-note>史料編さん担当</tel2-note>
+			<tel3>042-313-8460</tel3>
+			<tel3-note>庶務担当</tel3-note>
+			<fax>042-313-9105</fax>
+			<lib-url>https://www.soumu.metro.tokyo.lg.jp/01soumu/archives/</lib-url>
+			<open-info>月曜日～土曜日　９時～１７時
+休館日等・日曜日、国民の祝日および振替休日
+　　　　・毎月第３水曜日（祝日の場合は翌日）及び年度末日（日曜日の場合は前日）
+　　　　・年末年始（１２月２８日～１月４日）
+　　　　・臨時の休館日として公示した日</open-info>
+			<restriction>特にありません。</restriction>
+			<outline>昭和４３年１０月設置。前身は「都政史料館」。
+平成２４年４月、竹芝庁舎から玉川庁舎へ仮移転。
+令和２年３月、現在地へ本移転。令和２年４月新公文書館開館。</outline>
+			<feature>明治期以来の東京市・東京府・東京都の公文書等を収集・保存・公開する機関。
+江戸幕府からの引継史料も一部所蔵。</feature>
+			<notes>史料保存のため、原則としてマイクロフィルムおよび電子画像での閲覧をお願いしています。</notes>
+			<access>１　JR中央線・武蔵野線「西国分寺」駅　徒歩8分
+２　京王バス・寺85系統「いずみプラザ前」　徒歩4分
+３　ぶんバス・万葉・けやきルート、北町ルート、日吉町ルート「西国分寺駅東」　徒歩5分</access>
+			<system>
+				<reg-date>20050104094549</reg-date>
+				<lst-date>20240430115556</lst-date>
+				<lib-id>5000001</lib-id>
+				<lib-name>東京都公文書館</lib-name>
+				<file-num>1</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=5000001</url>
+		</profile>
+	</result>
+	<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>神奈川県立公文書館</lib-name>
+			<abbr>神奈川県立公文書館</abbr>
+			<pro-key>カナガワケンコウブンショカン</pro-key>
+			<zip-code>241-0815</zip-code>
+			<add-pref>神奈川県</add-pref>
+			<add-city>横浜市</add-city>
+			<add-street>旭区中尾1-6-1</add-street>
+			<tel1>045-364-4454</tel1>
+			<tel1-note>公文書館閲覧室</tel1-note>
+			<tel2>045-364-4461</tel2>
+			<tel2-note>(直通)</tel2-note>
+			<fax>045-364-4459</fax>
+			<lib-url>https://archives.pref.kanagawa.jp/www/index.html</lib-url>
+			<open-info>・開館時間：午前９時から午後５時まで
+ただし、会議室の利用は午前９時から午後９時まで
+・休館日：月曜日、国民の食実に関する法律の休日（月曜日と重なる場合はその翌日も休館）、年末年始（12月28日から１月４日まで）
+また、閲覧室は４月１日から４月15日まで、資料総点検・館内整備のため休室します（公文書館資料の閲覧もできません）。</open-info>
+			<restriction>・閲覧室：どなたでも利用できます。来館者登録は必要ありません。
+閲覧室内に開架している資料及びマイクロフィルムについては申込手続き不要でご覧いただけます。書庫にある資料については、収蔵資料検索システム（閲覧室内にも検索等パソコンあり）で検索いただき、閲覧申込をしていただく必要があります。閲覧料金は無料です。一部除き複写を行うことができます。
+・展示室：どなたでも利用できます。入室料金は無料です。</restriction>
+			<outline>昭和42年（1967）	『神奈川県史』編集事業開始
+昭和47年（1972）	県立文化資料館設置
+昭和57年（1982）	「神奈川県の情報公開制度に関する提言」で公文書館新設の検討を提言
+昭和58年（1983）	情報公開制度施行、県史編集事業終了
+昭和60年（1985）	公文書等の資料管理に関する検討委員会設置
+昭和62年（1987）	公文書館法公布
+昭和63年（1988）	公文書館（仮称）構想懇話会設置
+平成元年（1989）	公文書館（仮称）構想について（提言）
+平成3年（1991）	建設着工
+平成5年（1993）	公文書館開館（文化資料館廃止）
+詳しくはこちらをご覧ください→https://archives.pref.kanagawa.jp/www/contents/1548139527059/index.html</outline>
+			<feature>当館では神奈川県で作成された公文書（保存期間が満了したもの）を収集し、歴史的に重要な文書か選別をし、保存対象となったものを歴史的公文書として保存（保管）、公開を行っています。
+その他にも神奈川県と縁のある古文書・私文書、行政刊行物・図書などを収集しています。</feature>
+			<notes>・当館収蔵資料を閲覧したい場合は、来館前に収蔵資料検索を行っていただき、資料閲覧予約を行っていただくことをお勧めしています。
+当館収蔵資料検索のホームページはこちら→https://archives.pref.kanagawa.jp/archives/
+・当館収蔵資料の中には閲覧申込後、審査（資料の個人情報の有無等の確認）が必要となる資料があります。
+　資料の内容によっては、審査にお時間をいただく場合がございます。
+・当館収蔵資料の複写は一部を除き全て可能ですが、文書の特性上、電子複写（コピー）ができないものがあります。そのため、写真撮影できるもの（スマートフォン等も可）をお持ちいただくことをお勧めしています。
+
+当館収蔵資料の掲載利用等行う場合はあらかじめ当館に届出いただくことをお願いしています。
+その際は、上記連絡先までご連絡ください。</notes>
+			<access>電車の場合
+相鉄線「二俣川駅」下車（各線横浜駅から特急または急行で11分）
+二俣川駅北口より徒歩17分
+二俣川駅北口より相鉄バス「旭23運転免許センター循環二俣川北口」行きで「運転免許センター」停留所下車、徒歩3分
+
+車の場合
+「保土ヶ谷バイパス」本村インターから6分
+※駐車スペースが少ないため、できるだけ公共交通機関をご利用ください。</access>
+			<system>
+				<reg-date>20190123091455</reg-date>
+				<lst-date>20190710140519</lst-date>
+				<lib-id>9000004</lib-id>
+				<lib-name>神奈川県立公文書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=9000004</url>
+		</profile>
+	</result>
+	<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>独立行政法人　国立公文書館</lib-name>
+			<abbr>国立公文書館</abbr>
+			<pro-key>ドクリツギョウセイホウジン　コクリツコウブンショカン</pro-key>
+			<zip-code>102-0091</zip-code>
+			<add-pref>東京都</add-pref>
+			<add-city>千代田区</add-city>
+			<add-street>北の丸公園3-2</add-street>
+			<tel1>03-3214-0663</tel1>
+			<fax>03-3212-8807</fax>
+			<lib-url>https://www.archives.go.jp/</lib-url>
+			<open-info>開館時間：午前9時15分から午後5時まで。ただし、閲覧室への入室は、午後4時30分まで。休館日（東京本館）：日曜日、月曜日及び祝日、年末年始（12月28日から翌年の1月4日まで）、その他法令により休日に定められた日</open-info>
+			<outline>国の機関によって作成された公文書等を歴史の証拠あるいは参考資料として保存することは、どの国でも古くから行われてきました。 とくにヨーロッパ諸国では、１８世紀以来、近代的な公文書館制度が発達しました。今日では、公文書館は図書館、博物館とともに、文化施設として三本の柱の一つとなっています。
+我が国では、明治以来、各省の公文書はそれぞれの機関ごとに保存する方法をとってきました。しかし、戦後、公文書の散逸防止と公開のための施設の必要性についての認識が急速に高まり、昭和34年(1959)11月日本学術会議会長から内閣総理大臣に対し勧告が出されました。その趣旨は、国立公文書館を設置して、公文書の散逸防止とその一般利用のための有効で適切な措置を政府に講ずるよう要望したものでした。
+政府もその必要性を認めていたため、公文書の散逸防止を各省庁に呼びかけるとともに、国内の公文書の保存状況、散逸防止及び一般利用の方策、外国公文書館制度などの調査結果を踏まえ、『公文書等の保存、閲覧・展示などへの利用、公文書の調査研究を行う機関』を目的として、昭和46年(1971)7月に国立公文書館が設置されました。
+国立公文書館の設置に際し、その重要な一部門となった内閣文庫は、明治6年(1873)太政官に置かれた図書掛に始まり、同18年(1885)内閣制度創始と同時に内閣文庫となりました。以来、和漢の古典籍・古文書を所蔵する我が国屈指の専門図書館として内外の研究者に親しまれてきました。その蔵書の中には、江戸幕府の記録等の公文書に類する資料も多く含まれています。
+なお、国立公文書館の独立行政法人への移行に際し、内閣文庫の所蔵資料は引き続き国立公文書館で保存され、利用されています。
+平成10年(1998)7月にはつくば研究学園都市内に、つくば分館を設置して、書庫等の拡充を行いました。
+昭和62年(1987)制定された公文書館法と、平成11年(1999)に制定された国立公文書館法の規定により、国立公文書館は、その設置根拠と責務などについて法律上の責任を果たすことになりました。すなわち、国の各機関が所蔵している公文書などの保存と利用(閲覧・展示など)に関する責務を果たす施設として位置付けられ、国民の共通の財産である公文書を後世に継続して伝えるという重要な役割を担うこととなりました。平成13年（2001）4月に国の行政改革の一環として独立行政法人国立公文書館となりました。
+さらに、平成13年（2001）11月30日には「アジア歴史資料整備事業の推進について」（平成11年11月30日閣議決定）を受け、国立公文書館の組織としてアジア歴史資料センターを開設しました。
+アジア歴史資料センターでは、国立公文書館及び外務省外交史料館、防衛省防衛研究所図書館などの国の機関が保管するアジア歴史 資料をデータベース化し、インターネットなどを通じて情報提供を行っています。
+平成23年（2011）４月1日には、行政文書について、統一的な管理ルールを策定・実施し、レコードスケジュールを導入し、府省内の管理状況についての報告を義務付け、内閣府による実地調査・勧告制度を新設するほか、外部有識者の知見活用、歴史公文書等の利用促進などを規定した公文書等の管理に関する法律が施行されました。</outline>
+			<feature>国立公文書館の業務は、国立公文書館法第11条により、次のように定められています。
+
+1.特定歴史公文書等を保存し、及び一般の利用に供すること。
+2.行政機関（公文書等の管理に関する法律第二条第一項に規定する行政機関をいう。
+以下同じ。）からの委託を受けて、行政文書（同法第五条第五項の規定により移管の措置をとるべきことが定められているものに限る。）の保存を行うこと。
+3.歴史公文書等の保存及び利用に関する情報の収集、整理及び提供を行うこと。
+4.歴史公文書等の保存及び利用に関する専門的技術的な助言を行うこと。
+5.歴史公文書等の保存及び利用に関する調査研究を行うこと。
+6.歴史公文書等の保存及び利用に関する研修を行うこと。
+１～6に附帯する業務を行うこと。
+内閣総理大臣が必要と認めた場合に、行政機関の行政文書の管理について、状況の 報告、資料の徴収、実地調査を行うこと。
+なお、このほか、１～８の業務の遂行に支障のない範囲内で、次の業務を行うことができることとされています。
+・内閣総理大臣からの委託を受けて、公文書館法第7条に規定する技術上の指導又は助 言を行うこと。
+・行政機関からの委託を受けて、行政文書（公文書管理法第5条第5項の規定により移管又は廃棄の措置をとるべきことが定められているものを除く。）の保存を行うこと。</feature>
+			<access>東京メトロ東西線竹橋駅下車[ 1b出口]　徒歩5分</access>
+			<isil>JP-3000001</isil>
+			<system>
+				<reg-date>20250312154520</reg-date>
+				<lst-date>20250327100537</lst-date>
+				<lib-id>9000006</lib-id>
+				<lib-name>独立行政法人　国立公文書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=9000006</url>
+		</profile>
+	</result>
+	<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>尼崎市立歴史博物館 地域研究史料室 “あまがさきアーカイブズ”</lib-name>
+			<abbr>あまがさきアーカイブズ</abbr>
+			<pro-key>アマガサキシリツレキシハクブツカン チイキケンキュウシリョウシツ “アマガサキアーカイブズ”</pro-key>
+			<zip-code>660-0825</zip-code>
+			<add-pref>兵庫県</add-pref>
+			<add-city>尼崎市</add-city>
+			<add-street>南城内10番地の2</add-street>
+			<tel1>06-6482-5246</tel1>
+			<fax>06-6489-9800</fax>
+			<e-mail>ama-chiiki-shiryokan@city.amagasaki.hyogo.jp</e-mail>
+			<lib-url>https://www.city.amagasaki.hyogo.jp/manabu/bunkazai_0/1037433.html</lib-url>
+			<open-info>午前9時～午後5時
+休館日は月曜日（祝日の場合は直後の平日）、12月29日から1月3日</open-info>
+			<restriction>史料の閲覧、複写、一部貸し出し（入館・閲覧は無料）</restriction>
+			<outline>あまがさきアーカイブズの前身は、尼崎市が昭和50年（1975）1月に開設した地域研究史料館です。2020年（令和2）10月に歴史博物館のあまがさきアーカイブズとして再出発しました。</outline>
+			<feature>あまがさきアーカイブズは、尼崎市の公文書館機能です。歴史的公文書をはじめ、尼崎地域の様々な史料を収集・保存し、市民の皆さんの閲覧に供します。</feature>
+			<notes>複写サービス
+白黒コピー1枚10円、カラーコピー1枚30円。ただし、古文書類のコピーサービスはしておりませんので、複写を希望される場合はカメラをご持参のうえ、ご自身で撮影していただくようお願いします。
+
+分室収蔵図書・雑誌の利用
+当館収蔵資料のうち、収蔵の欄が「分室」となっている資料については予約が必要になります。
+利用予定日の5日前（史料館休館日を除く）までに、資料名と利用予定日を電話・FAX・メールのいずれかにてお知らせください。</notes>
+			<access>阪神尼崎駅南口から南東へ徒歩約10分</access>
+			<system>
+				<reg-date>20111108165241</reg-date>
+				<lst-date>20241004163110</lst-date>
+				<lib-id>5000006</lib-id>
+				<lib-name>尼崎市立歴史博物館 地域研究史料室 “あまがさきアーカイブズ”</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=5000006</url>
+		</profile>
+	</result>
+	<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>寒川文書館</lib-name>
+			<abbr>寒川文書館</abbr>
+			<pro-key>サムカワブンショカン</pro-key>
+			<zip-code>253-0106</zip-code>
+			<add-pref>神奈川県</add-pref>
+			<add-city>高座郡寒川町</add-city>
+			<add-street>宮山135-1</add-street>
+			<tel1>0467-75-3691</tel1>
+			<fax>0467-75-3758</fax>
+			<lib-url>https://www.town.samukawa.kanagawa.jp/soshiki/somu/somu/bunsho-kan/index.html</lib-url>
+			<open-info>https://www.town.samukawa.kanagawa.jp/soshiki/somu/somu/bunsho-kan/shiryo-riyo/index.html</open-info>
+			<restriction>https://www.town.samukawa.kanagawa.jp/soshiki/somu/somu/bunsho-kan/shiryo-riyo/index.html</restriction>
+			<outline>https://www.town.samukawa.kanagawa.jp/soshiki/somu/somu/bunsho-kan/shokai/index.html</outline>
+			<feature>神奈川県高座郡寒川町に所在する公文書館施設です。寒川総合図書館の4階にあり、寒川町の歴史、地理など町のあれこれを調べる際にご利用いただけます。</feature>
+			<access>https://www.town.samukawa.kanagawa.jp/soshiki/somu/somu/bunsho-kan/index.html</access>
+			<system>
+				<reg-date>20131209133425</reg-date>
+				<lst-date>20260107142343</lst-date>
+				<lib-id>4100002</lib-id>
+				<lib-name>寒川文書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=4100002</url>
+		</profile>
+	</result>
+	<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>茨城県立歴史館（閲覧室）</lib-name>
+			<abbr>茨城県立歴史館</abbr>
+			<pro-key>イバラキケンリツレキシカン</pro-key>
+			<zip-code>310-0034</zip-code>
+			<add-pref>茨城県</add-pref>
+			<add-city>水戸市</add-city>
+			<add-street>緑町2-1-15</add-street>
+			<tel1>029-225-4425</tel1>
+			<fax>029-228-4277</fax>
+			<e-mail>daihyou@rekishikan.museum.ibk.ed.jp</e-mail>
+			<lib-url>http://www.rekishikan-ibk.jp/</lib-url>
+			<open-info>閲覧時間：午前９時３０分～午後５時（土日祝日も同じ）
+
+休　室　日：月曜日（祝日の場合は翌日）
+　　　　　　　年末年始 １２／２９～１／１
+　　　　　　　館内整理日
+　　　　　　　 ※当館公式サイトの開館カレンダーでご確認ください。</open-info>
+			<restriction>特になし</restriction>
+			<outline>昭和４８年に職員組織が発足し，文書館と歴史博物館の機能を合わせ持つ施設として，昭和４９年９月３日に開館しました。
+文書館としては，現在，古文書や行政資料など３０万点以上を収蔵し，閲覧室を通じて，一般に公開しています。
+博物館としては，歴史・美術工芸・絵画・民俗・考古など各部門別のテーマ展や特別展，茨城県の歴史の流れを追う「歴史系総合展示」を常設展示としてご覧になれます。
+また，一橋徳川家から文書を含む資料が寄贈されたことに伴い，昭和６２年に一橋徳川家記念室が作られ，資料を展示公開しています。文書（５，４００点）については閲覧室にてご利用になれます。</outline>
+			<feature>歴史博物館と文書館の機能をあわせもつ施設で，茨城県の歴史に関する資料や公文書を収集・保存し，展示や閲覧に供しています。
+広い庭園(総敷地面積約72,000㎡)のなかには，移築された江戸時代の古民家や明治時代の洋風校舎などがあります。
+また樹木や草花にも恵まれ，季節によってさまざまな美しい装いを見せてくれます。</feature>
+			<notes>○資料保全のため筆記用具は鉛筆のご利用をお願いします。
+○書庫は閉架式です。ご覧になりたい資料を検索していただき，係員が出納いたします。当館のホームページから資料を検索できます。
+○資料の館外貸し出しは行なっていません。
+○12:00～13:00は資料の出納ができません（継続して閲覧することは可能です）。</notes>
+			<access>○水戸駅からバスをご利用の場合
+茨城交通バス（水戸駅北口４番のりば）「桜川西団地」など，偕楽園方面行き乗車「歴史館偕楽園入口」下車，徒歩２分
+○お車をご利用の場合
+常磐自動車道水戸ICから約７㎞，１５分・ＪＲ常磐線水戸駅（北口）から約３㎞，７分</access>
+			<system>
+				<reg-date>20110323164123</reg-date>
+				<lst-date>20150408155501</lst-date>
+				<lib-id>5000004</lib-id>
+				<lib-name>茨城県立歴史館（閲覧室）</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=5000004</url>
+		</profile>
+	</result>
+	<result>
+		<profile>
+			<lib-type>21</lib-type>
+			<lib-name>奈良県立図書情報館</lib-name>
+			<abbr>奈県図情</abbr>
+			<pro-key>ナラケンリツトショジョウホウカン</pro-key>
+			<zip-code>630-8135</zip-code>
+			<add-pref>奈良県</add-pref>
+			<add-city>奈良市</add-city>
+			<add-street>大安寺西1丁目1000番地</add-street>
+			<tel1>0742-34-2111</tel1>
+			<tel2>0742-34-3366</tel2>
+			<fax>0742-34-2777</fax>
+			<lib-url>http://www.library.pref.nara.jp</lib-url>
+			<open-info>開館時間　　 9：00～20：00
+休館日　　　 月曜日(祝日、振替休日に当たるときは、その次の平日)
+　　　　　　   毎月月末(土、日、月曜に当たるときは、その前の平日)
+　　　　　　   年末年始(12月28日～1月4日)
+　　　　　　   ※臨時休館は、当館ホームページでご確認ください</open-info>
+			<restriction>・図書、雑誌を借りるときは、利用者カードが必要です。利用者カード交付申込書にご記入のうえ、運転免許証・健康保険証・学生証など現住所の確認ができる証明書を添えて、お申し込みください。郵送による申し込みもできます。
+・図書、雑誌はあわせて10冊まで、30日間借りることができます。
+・貴重書、参考図書など一部貸し出しできない資料があります。</restriction>
+			<feature>・ふるさとコーナーでは、奈良県関係の資料が閲覧できます。
+また、一部の古文書、絵図は、ホームページ上「まほろばデジタルライブラリー」から、デジタル画像で閲覧することができます。
+・奈良県公文書を収集しています。閲覧を希望される方は、3階 調査相談カウンターへお申し込みください。
+・戦争体験文庫コーナーでは、戦争の体験を記録した図書など、約5万点の資料が閲覧できます。
+・3階資料スペースの医療・健康情報コーナーには、医学書や医療パンフレット等を配架するほか、闘病記を集め病名ごとに並べた闘病記コーナーを設けています。</feature>
+			<access>JRをご利用の場合
+JR奈良駅から奈良交通バスをご利用下さい。
+JR奈良駅東口バス停(6番のりば)から県立図書情報館行きに乗車し、終点。所要時間は20分程度です。
+
+近鉄をご利用の場合
+近鉄新大宮駅から奈良交通バスをご利用下さい。
+新大宮駅前(南口)バス停から四条大路南町行きに乗車し、県立図書情報館西口下車、徒歩5分。所要時間は15分程度です。
+
+近鉄奈良駅からの場合、奈良交通バスをご利用下さい。
+近鉄奈良駅バス停(8番のりば)から県立図書情報館行きに乗車し、終点。所要時間は20分程度です。
+
+自家用車利用の場合
+国道24号線の柏木町交差点を東に折れ、1つ目の信号を左折。約700メートル先の左手側です。
+
+駐車場案内
+駐車場には普通車約300台、バス5台の駐車スペースがあります。
+駐車料金は1時間まで無料で、それ以降は1時間毎に100円(バスは300円)です。</access>
+			<isil>JP-1002394</isil>
+			<system>
+				<reg-date>20040306172631</reg-date>
+				<lst-date>20261101150934</lst-date>
+				<lib-id>2110012</lib-id>
+				<lib-name>奈良県立図書情報館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=2110012</url>
+		</profile>
+	</result>
+	<result>
+		<profile>
+			<lib-type>90</lib-type>
+			<lib-name>福井県文書館</lib-name>
+			<abbr>福井県文書館</abbr>
+			<pro-key>フクイケンブンショカン</pro-key>
+			<zip-code>918-8113</zip-code>
+			<add-pref>福井県</add-pref>
+			<add-city>福井市</add-city>
+			<add-street>下馬町51-11</add-street>
+			<tel1>0776-33-8890</tel1>
+			<fax>0776-33-8891</fax>
+			<e-mail>bunshokan@pref.fukui.lg.jp</e-mail>
+			<lib-url>https://www.library-archives.pref.fukui.lg.jp/bunsho/index.html</lib-url>
+			<open-info>・開館日カレンダーはこちら。
+https://www.library-archives.pref.fukui.lg.jp/bunsho/contents/calendar/index.html
+・開館時間は、午前9時から午後5時。</open-info>
+			<restriction>どなたでも利用できます。</restriction>
+			<notes>歴史的公文書の閲覧は、事前申込みが必要です。
+https://www.library-archives.pref.fukui.lg.jp/bunsho/category/riyouannai/458.html</notes>
+			<access>福井駅前と福井県文書館・県立図書館等を結ぶ無料のフレンドリーバスが運行。
+https://www.library-archives.pref.fukui.lg.jp/tosyo/category/access/853.html</access>
+			<system>
+				<reg-date>20140612131315</reg-date>
+				<lst-date>20190411102733</lst-date>
+				<lib-id>9000002</lib-id>
+				<lib-name>福井県文書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=9000002</url>
+		</profile>
+	</result>
+</result_set>

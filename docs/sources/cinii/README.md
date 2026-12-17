@@ -59,7 +59,7 @@ receipts section below.
 | `cinii_search_data` | Research data (DataCite, JDCAT, IRDB, data archives, KAKEN research data) |
 | `cinii_search_projects_and_products` | KAKEN projects together with their research products |
 | `cinii_search_researchers` | Researcher profiles and affiliations |
-| `cinii_get_record` | Single record lookup by URL or CRID |
+| `cinii_get_record` | Single record lookup by CRID, NCID or CiNii URL |
 | `cinii_get_holdings` | Libraries holding a book or journal, by NCID (NACSIS-CAT) |
 | `cinii_search_libraries` | NACSIS-CAT member libraries by name, with their library IDs |
 
@@ -125,7 +125,7 @@ Results come from the CiNii Research OpenSearch v2 API as JSON-LD and are return
 
 ## Response format
 
-Every tool returns one JSON response envelope, built by `mediation.py` and defined in [`response-schema.json`](response-schema.json). Schema version 2.3.0. The same module and schema are vendored byte-identically across the server family, so an envelope from one server can be read by a consumer written for another.
+Every tool returns one JSON response envelope, built by `mediation.py` and defined in [`response-schema.json`](response-schema.json). Schema version 2.4.0. The same module and schema are vendored byte-identically across the server family, so an envelope from one server can be read by a consumer written for another.
 
 The envelope reports how the search was made, not only what it found:
 
@@ -149,6 +149,8 @@ Typed and closed. A diagnostic is never prose the client has to parse.
 | `LOOSE_NAME_MATCH` | info | `cinii_search_researchers`, or `cinii_search_articles`/`cinii_search_books` given an `author`: CiNii's author/researcher matching is loose (a substring match, or a researcher list with namesakes ahead of the right person), so at least one result does not match the queried name exactly. Each item carries `extra.name_match` (`exact`/`partial`/`none`); items are never filtered or reordered on it. |
 | `NRID_NOT_IN_SEARCH_RESULT` | info | `cinii_search_researchers`: CiNii's OpenSearch researcher item shape carries no Researcher Number (NRID) — checked live (2026-09-24, query "姜尚中"). Fetch the candidate's full record with `cinii_get_record` to get `extra.researcher_number`. |
 | `RECORD_SHAPE_UNEXPECTED` | warning | One or more records in the response could not be read and were left out; the message gives the number. `result.total` is the source's own count and still includes them. |
+| `RECORD_FROM_SEARCH` | warning | `cinii_get_record`: CiNii answered the record page with its browser challenge (HTTP 202; from 4 Dec 2026), which the tool does not answer, or the identifier is an NCID. The record is the search-result form of the same record, found by its identifier: fewer fields than the record page, no abstract and no `extra.researcher_number`. |
+| `RECORD_PAGE_BLOCKED` | error | `cinii_get_record`: the record page was challenged and a search on the CRID returned no record carrying it. Not evidence that the record is absent; open the address in a browser. (`RECORD_NOT_FOUND_BY_SEARCH` is the same outcome for an NCID.) |
 | `HOLDINGS_NONE_REGISTERED` | warning | `cinii_get_holdings` only. No library has registered a holding of this NCID in NACSIS-CAT, under the filters given. A statement about the union catalogue, not about the world's libraries. |
 | `LIBRARY_NONE_MATCHED` | warning | `cinii_search_libraries` only. No member library matched the name; names are catalogued in Japanese. |
 | `API_ERROR` | error | The API answered, and answered with an error. This includes an HTML page served with status 200, which CiNii sends for some malformed requests. |

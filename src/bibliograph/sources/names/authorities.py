@@ -150,6 +150,10 @@ def search_ndl_authorities(variants: dict, max_results: int = 40) -> list[dict]:
             m = _NDL_DATE_RE.search(label or "")
             if m:
                 birth, death = m.group(1), m.group(2)
+            else:  # "-1896", "1959- 音楽評論家": dates not at the end, or death only
+                m = re.search(r",\s*(\d{3,4})?\s*-\s*(\d{3,4})?(?=\s|,|$)", label or "")
+                if m and (m.group(1) or m.group(2)):
+                    birth, death = m.group(1), m.group(2)
             ndla_id = uri.rstrip("/").rsplit("/", 1)[-1]
             cand = {
                 "source": "ndl",
@@ -168,7 +172,8 @@ def search_ndl_authorities(variants: dict, max_results: int = 40) -> list[dict]:
                     "source": "ndl",
                     "key": "authority-label",
                     "value": label,
-                    "confidence": "high" if (birth or death) else "moderate",
+                    "kanji_match": None,   # set by rank_authorities
+                    "confidence": None,
                 },
             }
             by_uri[uri] = cand
@@ -177,4 +182,113 @@ def search_ndl_authorities(variants: dict, max_results: int = 40) -> list[dict]:
                 cand["reading"] = b["yomi"]["value"]
             if not cand["ids"]["viaf"] and b.get("viaf", {}).get("value"):
                 cand["ids"]["viaf"] = b["viaf"]["value"]
-    return list(by_uri.values())
+    return rank_authorities(list(by_uri.values()), variants)
+
+
+# Until 5 Dec 2026 confidence was "high" for any heading with life dates and
+# results kept NDL's order, so 丸山眞男 returned the right heading (丸山, 真男,
+# 1914-1996) seventh of nine, behind six other マルヤマ・マサオ headings also
+# marked "high". Confidence now says how well the heading's kanji match the
+# name asked for; life dates only break ties.
+_MATCH_ORDER = {"exact": 0, "variant": 1, "partial": 2, "reading-only": 3}
+
+
+def _bare(s: str | None) -> str:
+    """A heading or query reduced to its name characters: no commas, spaces or
+    trailing life dates."""
+    s = _NDL_DATE_RE.sub("", s or "")
+    return re.sub(r"[\s,、，・]", "", s)
+
+
+def _fields(s: str | None) -> tuple[str, str]:
+    """(surname, full name) of a heading or query, qualifiers dropped.
+
+    An NDL heading is "姓, 名" followed by optional fields: life dates
+    ("1914-1996", "-1896", "1959- 音楽評論家"), a field ("機械工学"), "pub. 2022".
+    Only the first two fields are the name. A string without commas is taken
+    whole, and its surname is not known.
+    """
+    parts = [re.sub(r"[\s・]", "", x) for x in re.split(r"[,，、]", s or "")]
+    parts = [x for x in parts if x]
+    if len(parts) >= 2:
+        return parts[0], parts[0] + parts[1]
+    one = _bare(s)
+    return "", one
+
+
+# Glyph pairs the NDL heading may normalise but name_query_variants keeps
+# apart, because as name choices they can mark different people (成田龍一 and
+# 成田竜一). Folded for comparison only: a heading that differs from the typed
+# name by nothing else is a "variant", at moderate confidence, never "high".
+_NDL_FOLD = str.maketrans({"鷗": "鴎", "龍": "竜", "澁": "渋", "閒": "間", "峯": "峰",
+                           "冨": "富", "嶋": "島", "嶌": "島", "髙": "高", "﨑": "崎",
+                           "嵜": "崎", "澤": "沢", "邊": "辺", "邉": "辺", "齋": "斎",
+                           "齊": "斉", "濵": "浜", "濱": "浜", "廣": "広", "眞": "真",
+                           "國": "国", "櫻": "桜", "龜": "亀", "鐵": "鉄", "彌": "弥"})
+
+
+def kanji_match(rec: dict, variants: dict) -> str:
+    """How a heading's kanji relate to the name asked for.
+
+    exact         the heading is the name as typed
+    variant       the heading is another writing name_query_variants gives
+                  (old/new forms, 眞/真, 澤/沢)
+                  or differs from the typed name only by a glyph the NDL
+                  normalises (鷗/鴎, 龍/竜)
+    partial       a searched writing is the heading's surname (林 matches
+                  林, 達夫, not 林田, 一郎 or 小林, 多喜二), or the heading's name
+                  runs on past it (渡辺亨 and 渡辺, 亨二)
+    reading-only  no searched writing occurs in it: it matched on the reading
+
+    Life dates and other qualifiers in the heading (渡辺, 亨, 機械工学) are not
+    part of the name and do not count against a match.
+    """
+    surname, head = _fields(rec.get("kanji_name"))
+    typed = _fields(variants.get("input"))[1]
+    writings = [w for w in (_fields(k)[1] for k in variants.get("kanji") or []) if w]
+    if not head:
+        return "reading-only"
+    if typed and head == typed:
+        return "exact"
+    if head in writings:
+        return "variant"
+    if typed and head.translate(_NDL_FOLD) == typed.translate(_NDL_FOLD):
+        return "variant"
+    for w in writings + ([typed] if typed else []):
+        if w == surname or (head.startswith(w) and len(w) > len(surname)):
+            return "partial"
+    return "reading-only"
+
+
+def _confidence(match: str, rec: dict, variants: dict) -> str:
+    if match == "exact":
+        return "high"
+    if match == "variant":
+        attested = {_bare(k) for k in variants.get("attested_full_names") or []}
+        # A writing JMnedict lists for a real person is as good as the typed
+        # form; a composed pairing is only a lead.
+        return "high" if _fields(rec.get("kanji_name"))[1] in attested else "moderate"
+    if match == "partial":
+        return "moderate"
+    return "low"
+
+
+def rank_authorities(records: list[dict], variants: dict) -> list[dict]:
+    """Set kanji_match and confidence on each heading and order the list:
+    best kanji match first, then headings with life dates, then NDLA id.
+    Error markers are kept, at the end."""
+    heads = [r for r in records if "error" not in r]
+    errors = [r for r in records if "error" in r]
+    for r in heads:
+        m = kanji_match(r, variants)
+        basis = r.setdefault("match_basis", {})
+        basis["kanji_match"] = m
+        basis["confidence"] = _confidence(m, r, variants)
+    # Within a match tier, follow the order name_query_variants ranked the
+    # writings in (attested names first), then life dates, then NDLA id.
+    order = {w: i for i, w in enumerate(_fields(k)[1] for k in variants.get("kanji") or [])}
+    heads.sort(key=lambda r: (_MATCH_ORDER[r["match_basis"]["kanji_match"]],
+                              order.get(_fields(r.get("kanji_name"))[1], len(order)),
+                              0 if (r.get("birth") or r.get("death")) else 1,
+                              (r.get("ids") or {}).get("ndla") or ""))
+    return heads + errors

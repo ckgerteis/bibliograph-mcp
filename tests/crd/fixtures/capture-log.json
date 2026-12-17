@@ -1,0 +1,127 @@
+{
+ "captured_at": "2026-12-13T07:49:32+00:00",
+ "user_agent": "shoshi-mcp crd fixture capture (interactive scholarly use; serial requests 2 s apart)",
+ "spacing_seconds": 2.0,
+ "requests": [
+  {
+   "file": "reference_hikiage_n20_p1.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20&results_get_position=1",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 79548,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20&results_get_position=1"
+  },
+  {
+   "file": "reference_hikiage_n20_p21.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20&results_get_position=21",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 74905,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20&results_get_position=21"
+  },
+  {
+   "file": "reference_question_hikiage_ryo.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=question+all+%22%E5%BC%95%E6%8F%9A%E8%80%85+%E5%AF%AE%22&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 16498,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=question+all+%22%E5%BC%95%E6%8F%9A%E8%80%85+%E5%AF%AE%22&results_num=20"
+  },
+  {
+   "file": "reference_hikiage_academic.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&lib-group=academic&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 86189,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&lib-group=academic&results_num=20"
+  },
+  {
+   "file": "reference_zero.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22zzqqxxjjvvkk%22&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 195,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22zzqqxxjjvvkk%22&results_num=20"
+  },
+  {
+   "file": "reference_beyond_end.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20&results_get_position=100001",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 202,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20&results_get_position=100001"
+  },
+  {
+   "file": "manual_hikiage.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=manual&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 959867,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=manual&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20"
+  },
+  {
+   "file": "collection_hikiage.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=collection&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 19631,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=collection&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20"
+  },
+  {
+   "file": "profile_kobunsho.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=profile&query=anywhere+all+%22%E5%85%AC%E6%96%87%E6%9B%B8%22&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 27468,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=profile&query=anywhere+all+%22%E5%85%AC%E6%96%87%E6%9B%B8%22&results_num=20"
+  },
+  {
+   "file": "reference_sysid_1000364268.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=sys-id+%3D+%221000364268%22",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 3700,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=sys-id+%3D+%221000364268%22"
+  },
+  {
+   "file": "reference_sysid_unknown.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=sys-id+%3D+%229999999999%22",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 196,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=sys-id+%3D+%229999999999%22"
+  },
+  {
+   "file": "error_unknown_field.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=nosuchfield+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 385,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=nosuchfield+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20"
+  },
+  {
+   "file": "error_all_with_field.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=all&query=question+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 440,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=all&query=question+all+%22%E5%BC%95%E6%8F%9A%22&results_num=20"
+  },
+  {
+   "file": "error_no_query.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&results_num=20",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 351,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&results_num=20"
+  },
+  {
+   "file": "rss_hikiage_n5.xml",
+   "url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=5&results_format=rss",
+   "status": 200,
+   "content_type": "text/xml; charset=utf-8",
+   "bytes": 30242,
+   "final_url": "https://crd.ndl.go.jp/api/refsearch?type=reference&query=anywhere+all+%22%E5%BC%95%E6%8F%9A%22&results_num=5&results_format=rss"
+  }
+ ]
+}

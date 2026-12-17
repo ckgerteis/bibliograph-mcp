@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<results_get_position>1</results_get_position>
+	<results_num>20</results_num>
+	<results_cd>1</results_cd>
+	<err_list>
+		<err_item>
+			<err_code>0101</err_code>
+			<err_fld></err_fld>
+			<err_msg>検索必須項目が指定されていません。</err_msg>
+		</err_item>
+	</err_list>
+</result_set>

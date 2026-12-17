@@ -3,9 +3,9 @@
   "manifest_version": "0.4",
   "name": "bibliograph-mcp",
   "display_name": "bibliograph (Japan studies)",
-  "version": "2.0.0",
-  "description": "Japan-studies bibliographic and archival search: NDL, WARP, CiNii Research, J-STAGE, JDCat, OpenAlex, Semantic Scholar and Japanese name/authority lookup, plus open-access PDF fetch with provenance, with typed envelopes and query receipts.",
-  "long_description": "One MCP server gathering the sources a Japan-studies search needs: the National Diet Library's catalogue, national bibliography, magazine index and Digital Collections (metadata and OCR full text), the WARP web archive, CiNii Research (articles, books, dissertations, KAKEN, researchers), J-STAGE, the JDCat humanities and social-science data catalogue, OpenAlex and the Semantic Scholar Academic Graph, plus Japanese name and authority resolution. Every tool answers with one typed JSON envelope: the term actually sent and its script, how the source matched it, how broad the set is, typed diagnostics, a receipt hash and the provider's attribution. Receipts can be deposited to an append-only, hash-chained ledger so a search behind a footnote can be named and re-run. Load a subset with the BIBLIOGRAPH_ONLY setting below. Needs no Python of its own: Claude Desktop builds the bundle's environment with uv (one on the PATH if present, otherwise a copy the app downloads) when the extension is installed (a Python 3.10 or later already on the machine is used; one is downloaded only if there is none), and every launch reuses it and takes under a second.",
+  "version": "2.1.0",
+  "description": "Japan-studies bibliographic and archival search: NDL, WARP, the Diet minutes, CiNii Research, J-STAGE, JDCat, Japan Search, OpenAlex, Semantic Scholar, Crossref, IIIF image probing and Japanese name/authority lookup, plus open-access PDF fetch with provenance, with typed envelopes and query receipts.",
+  "long_description": "One MCP server gathering the sources a Japan-studies search needs: the National Diet Library's catalogue, national bibliography, magazine index and Digital Collections (metadata and OCR full text), the WARP web archive, the minutes of the National Diet (1947 onward) and the Imperial Diet (1890-1947), CiNii Research (articles, books, dissertations, KAKEN, researchers), J-STAGE, the JDCat humanities and social-science data catalogue, Japan Search's partner archives, libraries and museums, OpenAlex, the Semantic Scholar Academic Graph and Crossref, a probe that reports what resolution a IIIF image server really serves, plus Japanese name and authority resolution. Every tool answers with one typed JSON envelope: the term actually sent and its script, how the source matched it, how broad the set is, typed diagnostics, a receipt hash and the provider's attribution. Receipts can be deposited to an append-only, hash-chained ledger so a search behind a footnote can be named and re-run. Load a subset with the BIBLIOGRAPH_ONLY setting below. Needs no Python of its own: Claude Desktop builds the bundle's environment with uv (one on the PATH if present, otherwise a copy the app downloads) when the extension is installed (a Python 3.10 or later already on the machine is used; one is downloaded only if there is none), and every launch reuses it and takes under a second.",
   "author": {
     "name": "Christopher Gerteis",
     "email": "christopher.gerteis@gmail.com",
@@ -28,7 +28,10 @@
     "query-receipts",
     "scholarly-metadata",
     "national-diet-library",
-    "cinii"
+    "cinii",
+    "diet-minutes",
+    "japan-search",
+    "iiif"
   ],
   "server": {
     "type": "uv",
