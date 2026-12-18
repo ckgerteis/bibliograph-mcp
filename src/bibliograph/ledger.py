@@ -70,7 +70,7 @@ import uuid
 from datetime import datetime, timezone
 from typing import Any, Iterable, Mapping, Optional
 
-# 1.3.0 (bibliograph 1.12.1, 17 Dec 2026): envelope lines carry server_version, the
+# 1.3.0 (shoshi 1.12.1, 17 Dec 2026): envelope lines carry server_version, the
 # release that issued the receipt (mediation schema 2.4.0). Additive: earlier
 # lines lack the key and verify unchanged.
 LEDGER_VERSION = "1.3.0"

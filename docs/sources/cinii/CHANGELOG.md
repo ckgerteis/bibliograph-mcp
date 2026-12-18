@@ -9,7 +9,7 @@ file begins where the record is precise enough to be worth writing down.
 
 ## 3.4.0 — 2026-12-17
 
-Released in bibliograph 1.12.1. Numbered 3.4.0 to leave the public cinii-mcp's
+Released in shoshi 1.12.1 (public in bibliograph 2.1.0). Numbered 3.4.0 to leave the public cinii-mcp's
 numbers alone: bibliograph's cinii 3.3.1 (30 Oct 2026) and the public cinii-mcp
 3.3.1 (27 Nov 2026) are different releases that share a number. From here the
 two series are separate. bibliograph's cinii carries the public 3.3.1's two changes
@@ -19,7 +19,7 @@ neither of bibliograph's 3.3.2 changes.
 - **Searched records carry their DOI.** CiNii puts a searched record's DOI in
   `dc:identifier` (`{"@type": "cir:DOI"}`) and leaves `prism:doi` empty, so
   `ids.doi` was null for those records and the receipt listed their CRID
-  instead. A live test against bibliograph 1.12.0 on 17 Dec 2026 found 33 of 90
+  instead. A live test against shoshi 1.12.0 on 17 Dec 2026 found 33 of 90
   records with a DOI that was missed. The DOI is now read from
   `dc:identifier` when `prism:doi` is empty, in search results and in
   `cinii_get_record`; `prism:doi` still wins where CiNii fills it. Ported from
@@ -27,11 +27,11 @@ neither of bibliograph's 3.3.2 changes.
   those records, so a receipt issued before and after this release for the
   same search lists different identifiers.
 - **Receipts name the release.** `receipt.server_version` (schema 2.4.0),
-  from bibliograph's shared envelope; see the bibliograph 1.12.1 entry.
+  from bibliograph's shared envelope; see the shoshi 1.12.1 entry.
 
 ## 3.3.2 — 2026-12-07
 
-Released in bibliograph 1.7.2.
+Released in shoshi 1.7.2 (public in bibliograph 2.1.0).
 
 - **`cinii_get_record` and CiNii's browser challenge.** CiNii Research began
   answering record pages with an AWS WAF challenge (HTTP 202, empty body,
@@ -56,7 +56,7 @@ Ports the public cinii-mcp 3.2.0 stress-test repairs (12 Oct 2026), which biblio
 
 ## 3.3.0 — 2026-10-30
 
-Ported from cinii-mcp PR #20 (public 3.3.0, unreleased at the time), released in bibliograph 1.5.0. One
+Ported from cinii-mcp PR #20 (public 3.3.0, unreleased at the time), released in shoshi 1.5.0 (public in bibliograph 2.0.0). One
 difference: holdings and library receipts name each library in `result_ids` as
 `nacsis-cat-library:<ID>`, through bibliograph's `receipt_ids`. The public 3.2.0 stress-test repairs
 (CRID path encoding, control-character refusal, shape checks on search pages and records) are
@@ -98,7 +98,7 @@ under 3.2.0, so its receipt hash is unchanged.
 
 ## 3.2.1 - 2026-10-07
 
-Repairs of 7 October 2026, released in bibliograph 1.2.0. See bibliograph's CHANGELOG for the detail.
+Repairs of 7 October 2026, released in shoshi 1.2.0 (public in bibliograph 2.0.0). See bibliograph's CHANGELOG for the detail.
 
 ## 3.2.0 — 2026-09-24
 

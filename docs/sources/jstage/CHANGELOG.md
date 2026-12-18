@@ -23,7 +23,7 @@ Ports the public jstage-mcp 3.1.3 stress-test repairs (12 Oct 2026).
 
 ## 3.2.0 - 2026-10-07
 
-Repairs of 7 October 2026, released in bibliograph 1.2.0. See bibliograph's CHANGELOG for the detail.
+Repairs of 7 October 2026, released in shoshi 1.2.0 (public in bibliograph 2.0.0). See bibliograph's CHANGELOG for the detail.
 
 ## 3.1.2 — 2026-09-12
 

@@ -210,7 +210,7 @@
         },
         "server_version": {
           "type": "string",
-          "description": "Release of the server that issued this receipt (added in schema 2.4.0). In bibliograph: the source release and the bibliograph release, as \"cinii 3.4.0; bibliograph 1.12.1\". Not part of query_hash."
+          "description": "Release of the server that issued this receipt (added in schema 2.4.0). In bibliograph: the source release and the bibliograph release, as \"cinii 3.4.0; bibliograph 2.1.0\". Not part of query_hash."
         },
         "result_ids": {
           "type": "array",

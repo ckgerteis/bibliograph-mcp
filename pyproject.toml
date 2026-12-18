@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
-    { name = "Christopher Gerteis", email = "christopher.gerteis@gmail.com" },
+    { name = "Christopher Gerteis", email = "christopher.gerteis@soas.ac.uk" },
 ]
 keywords = [
     "bibliographic-search",

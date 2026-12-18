@@ -100,7 +100,7 @@ def test_citation_release_date_is_a_date() -> None:
 def test_package_version_matches_pyproject() -> None:
     """bibliograph_status reports this; a stale value misnames the release a count was made under.
 
-    bibliograph 1.4.0 was committed on 2026-10-09 with __version__ still 1.3.0, because
+    shoshi 1.4.0 was committed on 2026-10-09 with __version__ still 1.3.0, because
     set_version.py did not touch it and nothing here read it.
     """
     pkg = _one(r'^__version__\s*=\s*"([^"]+)"', _read("src/bibliograph/__init__.py"),

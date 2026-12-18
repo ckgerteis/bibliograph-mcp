@@ -165,7 +165,7 @@ _NUMBER_WORDS = {10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fou
 def test_coverage_note_counts_the_declared_set():
     """The coverage note goes out in every response; its count must be the table's.
 
-    bibliograph 1.4.0 declared twelve sets and told every user it queried eleven.
+    shoshi 1.4.0 declared twelve sets and told every user it queried eleven.
     """
     word = _NUMBER_WORDS[len(S.DECLARED_DPIDS)]
     assert f"the {word} NDL-created sets it declares" in S.COVERAGE_NOTE

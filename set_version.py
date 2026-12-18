@@ -12,7 +12,7 @@ it mints the DOI; CITATION.cff, which GitHub parses for the "Cite this
 repository" button; src/bibliograph/__init__.py, whose __version__ is what the
 running server reports; and README.md, whose two pinned install lines name the
 tag a reader installs. Editing them by hand is how ndl-mcp v1.2.1 shipped with a
-CITATION.cff naming a release that did not exist, and how bibliograph 1.4.0 nearly
+CITATION.cff naming a release that did not exist, and how shoshi 1.4.0 nearly
 shipped reporting itself as 1.3.0: until 9 Oct 2026 this script covered only the
 first four. The sources under src/bibliograph/sources/ keep their own versions and
 are not touched. CHANGELOG.md is written by hand; tests/test_release_metadata.py

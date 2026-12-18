@@ -288,7 +288,7 @@ NDL Search clusters records, and the representative record of a cluster need not
 
 Every record carries NDL's own identifiers as `extra.ndl_bib_id` and `extra.jpno` (the
 values `ndl_get_record` takes). `ids.crid` and `ids.naid` are CiNii's slots and are null on
-NDL records; before bibliograph 1.2.0 the two NDL identifiers were placed there.
+NDL records; before shoshi 1.2.0 the two NDL identifiers were placed there.
 Receipts name a record without a DOI as `NDLBibID:<id>`, or `JPNO:<id>`.
 
 Search fields: `title`, `creator`, `publisher`, `subject`, `anywhere`, `ndc`, `isbn`, `issn`, `from_year`, `to_year`. They are combined with **AND**; title, creator, publisher and subject match partially, `ndc` by prefix, identifiers exactly.

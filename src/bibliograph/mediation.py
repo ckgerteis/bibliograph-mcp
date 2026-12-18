@@ -44,7 +44,7 @@ SCHEMA_VERSION = "2.4.0"
 # and shares this module, so a single global would carry whichever source was
 # imported last. Each source registers its own release under the `server` name
 # it passes to build_envelope, and the receipt names both that release and the
-# bibliograph release, as "cinii 3.4.0; bibliograph 1.12.1". The value is outside the
+# bibliograph release, as "cinii 3.4.0; bibliograph 2.1.0". The value is outside the
 # query hash, so a hash stays comparable across releases.
 _SERVER_VERSIONS: dict[str, str] = {}
 

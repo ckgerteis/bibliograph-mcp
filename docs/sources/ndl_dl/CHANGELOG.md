@@ -5,7 +5,7 @@ project uses semantic versioning.
 
 ## 0.2.1 - 2026-10-07
 
-Repairs of 7 October 2026, released in bibliograph 1.2.0. See bibliograph's CHANGELOG for the detail.
+Repairs of 7 October 2026, released in shoshi 1.2.0 (public in bibliograph 2.0.0). See bibliograph's CHANGELOG for the detail.
 
 ## [0.2.0] — 2026-09-25
 

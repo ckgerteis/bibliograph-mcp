@@ -2,14 +2,14 @@
 
 ## 0.1.2 - 2026-12-05
 
-Answers sized for one tool call, released in bibliograph 1.7.1: compact JSON, a default page of 10
+Answers sized for one tool call, released in shoshi 1.7.1 (public in bibliograph 2.1.0): compact JSON, a default page of 10
 records, and at most 20 buckets per facet (`FACETS_TRUNCATED` says which were cut). A page that
 still exceeds 20,000 characters loses its trailing records, with a `RECORDS_TRIMMED` warning that
 says how to continue.
 
 ## 0.1.1 - 2026-10-07
 
-Repairs of 7 October 2026, released in bibliograph 1.2.0. See bibliograph's CHANGELOG for the detail.
+Repairs of 7 October 2026, released in shoshi 1.2.0 (public in bibliograph 2.0.0). See bibliograph's CHANGELOG for the detail.
 
 ## 0.1.0 — 2026-10-07
 

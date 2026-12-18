@@ -6,7 +6,7 @@ the text and, where a version DOI exists, cited by it.
 
 ## 0.2.2 - 2026-12-05
 
-Released in bibliograph 1.7.1.
+Released in shoshi 1.7.1 (public in bibliograph 2.1.0).
 
 - **`name_authority` ranks by kanji match.** Each heading carries
   `match_basis.kanji_match`: `exact`, `variant` (another writing of the name,

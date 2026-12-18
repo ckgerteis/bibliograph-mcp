@@ -6,7 +6,7 @@ the text.
 
 ## 0.1.0 — 2026-11-01
 
-First release, inside bibliograph 1.7.0. `cr_search_works`, `cr_get_work` and
+First release, inside shoshi 1.7.0 (public in bibliograph 2.0.0). `cr_search_works`, `cr_get_work` and
 `cr_match_citation` over the Crossref REST API; polite pool by
 `CROSSREF_MAILTO` (falling back to `OPENALEX_EMAIL`); requests serialised and
 spaced by Crossref's own rate headers; markup and entities stripped from

@@ -7,8 +7,10 @@ and Korea first. It gathers Japan-studies bibliographic and archival search: the
 national bibliography, magazine index and Digital Collections (metadata and
 OCR full text), the WARP web archive, the minutes of the National Diet and
 the Imperial Diet, CiNii Research (articles, books, dissertations, KAKEN and
-researchers), J-STAGE, the JDCat humanities and social-science data
-catalogue, Japan Search, OpenAlex, Semantic Scholar, Crossref, a IIIF image
+researchers), J-STAGE, IRDB (what Japan's institutional repositories
+deposit), the Reference Kyōdō Database of library reference answers, the
+JDCat humanities and social-science data catalogue, Japan Search, OpenAlex,
+Semantic Scholar, Crossref, a IIIF image
 probe, and Japanese name and authority resolution; and, through
 korea-scholarship-mcp, the Korea Citation Index (KCI) and Open Access Korea.
 

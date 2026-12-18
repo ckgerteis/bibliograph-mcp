@@ -755,7 +755,7 @@ def _resource_to_item(res: ET.Element, dl_items: Optional[list[ET.Element]] = No
     # issue as dcndl:issue and the pages as dcndl:pageRange; book records use
     # dcterms:extent and dcndl:volume. Read both layouts.
     pages = _squash(_first(res, "dcterms:extent") or _first(res, "dcndl:pageRange"))
-    # NDLBibID and JPNO are NDL's identifiers, not CiNii's: until bibliograph 1.2.0 they rode in
+    # NDLBibID and JPNO are NDL's identifiers, not CiNii's: until shoshi 1.2.0 they rode in
     # ids.crid and ids.naid, which name CiNii Research and CiNii Articles records.
     extra = _extra(res, dl_items or [])
     bib_id, jpno = _identifier(res, "NDLBibID"), _identifier(res, "JPNO")
@@ -901,7 +901,7 @@ class BooksInput(SearchInput):
         description="On by default: search 蔵書（巻号以外） (iss-ndl-opac-bib), the holdings "
         "without the serial-issue-level records 蔵書 has carried since January 2024; a "
         "serial's title-level record is kept. Set false to search 蔵書 (iss-ndl-opac) "
-        "with every issue record, as bibliograph 1.3.0 and earlier did. Ignored with "
+        "with every issue record, as shoshi 1.3.0 and earlier did. Ignored with "
         "japan_related_foreign_language_only.",
     )
 

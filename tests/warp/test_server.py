@@ -274,4 +274,4 @@ async def test_receipt_written(tmp_path, monkeypatch):
 def test_ledger_is_family_copy():
     import hashlib, pathlib
     h = hashlib.sha256(pathlib.Path(ledger.__file__).read_bytes()).hexdigest()
-    assert h == "b2b63d6ac022a9a6087a8d341351b9bc48aa69300981cabf86d0adfc0ae1b852"
+    assert h == "9ca78981c19ae8a02d09afe0be85c0add47274a02ebcab9a61008db9acb1c1a2"

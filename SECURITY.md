@@ -31,7 +31,7 @@ reports; open an ordinary issue.
 ## Reporting
 
 Use GitHub's private vulnerability reporting on this repository (Security → Report a vulnerability),
-or email christopher.gerteis@gmail.com with "bibliograph-mcp security" in the subject. Say which version,
+or email christopher.gerteis@soas.ac.uk with "bibliograph-mcp security" in the subject. Say which version,
 how to reproduce, and what you saw. Please do not open a public issue for something that exposes a
 credential until a fix is released.
 

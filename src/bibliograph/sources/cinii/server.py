@@ -503,7 +503,7 @@ def _doi_from_identifier(raw: dict) -> Optional[str]:
     reader of prism:doi alone reported searched articles as having no DOI.
     Ported from the public cinii-mcp 3.3.1 (27 Nov 2026), where all 90 records
     of a live search for 在日コリアン アイデンティティ lacked one; a live test
-    against bibliograph 1.12.0 on 17 Dec 2026 found 33 of 90 records with a DOI that
+    against shoshi 1.12.0 on 17 Dec 2026 found 33 of 90 records with a DOI that
     bibliograph missed. prism:doi still wins where CiNii fills it."""
     ids = raw.get("dc:identifier")
     for e in ids if isinstance(ids, list) else []:

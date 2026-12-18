@@ -235,7 +235,7 @@ The envelope reports how the search was made, not only what it found:
 - **`matching_mode`** — `relevance_ranked` for term searches (title, abstract and venue, ranked; `result.total` is the API's estimate); `filter_exact` for citation and authorship traversals; `identifier_lookup` for fetches and batch; `similarity_ranked` for the recommender.
 - **`result.breadth`** — `none`, `narrow` (1–50), `broad` (51–1000), `very_broad` (>1000).
 - **`items[]`** — the family's item shape. Semantic Scholar reports no language, so script decides the typed title slot: kana or Hangul place a title in `ja` or `ko`, Latin script in `en`, and a han-only title is left untyped rather than guessed; `extra.title` always carries the text. S2 and Corpus IDs, ArXiv and PubMed IDs, citation and influential-citation counts, fields of study, TL;DR and the abstract sit in `extra`; the DOI in `ids.doi`; the S2 page in `ids.url_en`; an open-access PDF in `ids.fulltext_url`. Author records use `record_type` `author`.
-- **`receipt`** — an ISO 8601 timestamp, a SHA-256 over the normalised query and its parameters, and the DOIs returned. Papers without a DOI are identified only in `extra.s2_paper_id`, which the receipt's `result_ids` now reads, as `s2:<id>` (bibliograph 1.2.0).
+- **`receipt`** — an ISO 8601 timestamp, a SHA-256 over the normalised query and its parameters, and the DOIs returned. Papers without a DOI are identified only in `extra.s2_paper_id`, which the receipt's `result_ids` now reads, as `s2:<id>` (shoshi 1.2.0).
 - **`attribution`** — the required credit line, in every response.
 
 ### Diagnostic codes

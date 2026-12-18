@@ -2,7 +2,7 @@
 bibliograph fetch: open-access PDFs into a folder you name, with provenance
 =====================================================================
 
-Two tools, added in bibliograph 1.3.0:
+Two tools, added in shoshi 1.3.0:
 
   fetch_pdf        download one open-access PDF that a source names, save it to
                    BIBLIOGRAPH_DOWNLOAD_DIR beside a provenance file, and report
