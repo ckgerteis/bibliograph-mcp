@@ -433,7 +433,9 @@ def test_requests_are_serial_and_spaced(monkeypatch):
     async def two():
         await asyncio.gather(S._get(S.SEARCH_URL), S._get(S.SEARCH_URL))
     asyncio.run(two())
-    assert len(stamps) == 2 and stamps[1] - stamps[0] >= 0.19
+    # Windows on Python <= 3.12 ticks time.monotonic() at 15.6 ms, so allow two ticks.
+    tol = 2 * max(_t.get_clock_info("monotonic").resolution, 0.001)
+    assert len(stamps) == 2 and stamps[1] - stamps[0] >= 0.2 - tol
 
 
 def test_transport_failures_are_not_zeros(monkeypatch):
