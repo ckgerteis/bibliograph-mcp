@@ -6,6 +6,24 @@ cited with it. Before 2.0.0 the suite version fixed a set of six server release
 tags through its dependency pins. A count produced under one release is not
 reproducible under another.
 
+## 2.1.1 — 2026-12-18
+
+A maintenance release; no source, tool or envelope changes.
+
+- **Contact.** The author and contact address in the package metadata, the
+  Claude Desktop bundle manifest, SECURITY.md and CODE_OF_CONDUCT.md is now
+  christopher.gerteis@soas.ac.uk. 2.1.0's wheel, sdist and bundle carried a
+  personal address.
+- **Version references.** Source changelogs, READMEs and code comments no
+  longer cite bibliograph 1.2.0 to 1.12.1, releases that never existed. They
+  name the development platform's version (shoshi X.Y.Z) and, where a change
+  was released, the public release that first carried it (2.0.0 or 2.1.0).
+- **README.** The opening paragraph names IRDB and the Reference Kyōdō
+  Database.
+- **Tests.** The request-spacing tests (`irdb`, `crd`) allow two ticks of the
+  monotonic clock, which runs at 15.6 ms on Windows with Python 3.12 and
+  earlier; the 2.1.0 push to main failed there on a 0.187 s gap.
+
 ## 2.1.0 — 2026-12-17
 
 Built from the author's development platform (shoshi 1.12.1) by the same

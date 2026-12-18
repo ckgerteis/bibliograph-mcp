@@ -1,6 +1,6 @@
 [project]
 name = "bibliograph-mcp"
-version = "2.1.0"
+version = "2.1.1"
 description = "Scholarly search for AI assistants, Japan and Korea first: one MCP server gathering NDL, WARP, CiNii, J-STAGE, JDCat, KCI and Open Access Korea, OpenAlex, Semantic Scholar, Crossref and Japanese name/authority lookup, with one typed envelope and one receipts ledger."
 readme = "README.md"
 requires-python = ">=3.10"

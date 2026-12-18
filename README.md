@@ -125,7 +125,7 @@ The `names` source needs a locally built dictionary index — see
 Pinned to a tag (recommended: a citable, reproducible install):
 
 ```
-pip install "bibliograph-mcp @ git+https://github.com/ckgerteis/bibliograph-mcp@v2.1.0"
+pip install "bibliograph-mcp @ git+https://github.com/ckgerteis/bibliograph-mcp@v2.1.1"
 ```
 
 This installs the console scripts `bibliograph-mcp` (the server), `bibliograph`
@@ -133,7 +133,7 @@ This installs the console scripts `bibliograph-mcp` (the server), `bibliograph`
 `bibliograph install` registers the server in Claude Desktop, asking once for
 each credential and for a receipts folder; `bibliograph doctor` starts it and
 lists its tools. For the `names` source also install the `names`
-extra: `pip install "bibliograph-mcp[names] @ git+...@v2.1.0"`.
+extra: `pip install "bibliograph-mcp[names] @ git+...@v2.1.1"`.
 
 Or, from a release's assets: the `.mcpb` bundle for Claude Desktop
 (Extensions → Install from file), which builds its own environment with
