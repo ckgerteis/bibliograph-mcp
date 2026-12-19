@@ -528,7 +528,9 @@ async def test_requests_never_overlap_and_keep_their_spacing(folder, monkeypatch
     # nine requests if every fetch asks for the file, seven if the later two find it saved
     assert peak == 1 and 7 <= len(starts) <= 9
     gaps = [b - a for a, b in zip(starts, starts[1:])]
-    assert min(gaps) >= 0.05, gaps
+    # Windows on Python <= 3.12 ticks time.monotonic() at 15.6 ms, so allow two ticks.
+    tol = 2 * max(time.get_clock_info("monotonic").resolution, 0.001)
+    assert min(gaps) >= 0.05 - tol, gaps
     assert len(data_files(folder)) == 1
 
 

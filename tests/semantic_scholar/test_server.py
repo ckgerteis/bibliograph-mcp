@@ -9,6 +9,7 @@ from __future__ import annotations
 import asyncio
 import json
 import os
+import time
 from pathlib import Path
 
 import pytest
@@ -245,7 +246,9 @@ def test_rate_limiter_serialises_concurrent_calls(monkeypatch):
 
     _run(go())
     gaps = [b - a for a, b in zip(times, times[1:])]
-    assert len(times) == 4 and all(g >= 0.045 for g in gaps), gaps
+    # Windows on Python <= 3.12 ticks time.monotonic() at 15.6 ms, so allow two ticks.
+    tol = 2 * max(time.get_clock_info("monotonic").resolution, 0.001)
+    assert len(times) == 4 and all(g >= 0.05 - tol for g in gaps), gaps
 
 
 def test_non_json_200_is_api_error(monkeypatch):
