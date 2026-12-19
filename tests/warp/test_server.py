@@ -256,7 +256,9 @@ async def test_serialised_and_spaced(monkeypatch):
     t0 = time.monotonic()
     S._last_request_at = 0.0
     await asyncio.gather(*(S.list_captures("https://www.mhlw.go.jp/") for _ in range(3)))
-    assert time.monotonic() - t0 >= 0.4  # three requests, two enforced gaps
+    # Windows on Python <= 3.12 ticks time.monotonic() at 15.6 ms, so allow two ticks.
+    tol = 2 * max(time.get_clock_info("monotonic").resolution, 0.001)
+    assert time.monotonic() - t0 >= 0.4 - tol  # three requests, two enforced gaps
 
 
 async def test_receipt_written(tmp_path, monkeypatch):
